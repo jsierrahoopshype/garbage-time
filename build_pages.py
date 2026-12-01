@@ -11,7 +11,7 @@ import os
 import random
 import re
 import unicodedata
-from datetime import date, datetime
+from datetime import date, datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_PATH = os.path.join(HERE, "data", "garbage_time_for_web.json")
@@ -298,6 +298,215 @@ def garbage_pct_color(pct):
     return "hsl(%d, 85%%, 80%%)" % hue
 
 
+# ---------------------------------------------------------------- teams + prose
+# Team per player per season (data/player_teams.json, written by update_teams.py
+# from the play-by-play lineups). Names are the franchise names of 2016-17 on;
+# none was renamed or moved since, so every season shows the name it played
+# under. Each name links to that team's HoopsMatic lineups page for the season.
+TEAMS_PATH = os.path.join(HERE, "data", "player_teams.json")
+TEAMS = {
+    "ATL": ("Atlanta Hawks", "hawks"), "BOS": ("Boston Celtics", "celtics"),
+    "BKN": ("Brooklyn Nets", "nets"), "CHA": ("Charlotte Hornets", "hornets"),
+    "CHI": ("Chicago Bulls", "bulls"), "CLE": ("Cleveland Cavaliers", "cavaliers"),
+    "DAL": ("Dallas Mavericks", "mavericks"), "DEN": ("Denver Nuggets", "nuggets"),
+    "DET": ("Detroit Pistons", "pistons"), "GSW": ("Golden State Warriors", "warriors"),
+    "HOU": ("Houston Rockets", "rockets"), "IND": ("Indiana Pacers", "pacers"),
+    "LAC": ("LA Clippers", "clippers"), "LAL": ("Los Angeles Lakers", "lakers"),
+    "MEM": ("Memphis Grizzlies", "grizzlies"), "MIA": ("Miami Heat", "heat"),
+    "MIL": ("Milwaukee Bucks", "bucks"), "MIN": ("Minnesota Timberwolves", "timberwolves"),
+    "NOP": ("New Orleans Pelicans", "pelicans"), "NYK": ("New York Knicks", "knicks"),
+    "OKC": ("Oklahoma City Thunder", "thunder"), "ORL": ("Orlando Magic", "magic"),
+    "PHI": ("Philadelphia 76ers", "76ers"), "PHX": ("Phoenix Suns", "suns"),
+    "POR": ("Portland Trail Blazers", "trail-blazers"), "SAC": ("Sacramento Kings", "kings"),
+    "SAS": ("San Antonio Spurs", "spurs"), "TOR": ("Toronto Raptors", "raptors"),
+    "UTA": ("Utah Jazz", "jazz"), "WAS": ("Washington Wizards", "wizards"),
+}
+LINEUPS_URL = "https://hoopsmatic.com/lineups/%s/%s/"
+TEAMS_OF = {}  # season -> {player id: [abbr, ...]}
+
+
+def team_link(abbr, season):
+    name, slug = TEAMS.get(abbr, (abbr, None))
+    if not slug:
+        return esc(name)
+    return '<a href="%s">%s</a>' % (esc(LINEUPS_URL % (slug, season)), esc(name))
+
+
+def teams_cell(pid, season):
+    teams = TEAMS_OF.get(season, {}).get(str(pid), [])
+    return ", ".join(team_link(t, season) for t in teams) or "—"
+
+
+def career_teams(player):
+    """[(abbr, last season with him)] newest stint first, each team once."""
+    out = {}
+    for s in sorted(player["seasons"]):
+        for t in TEAMS_OF.get(s, {}).get(str(player["id"]), []):
+            out[t] = s
+    return sorted(out.items(), key=lambda kv: kv[1], reverse=True)
+
+
+NUM_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight",
+             "nine", "ten", "11", "12"]
+
+
+def n_word(n):
+    return NUM_WORDS[n] if 0 <= n < len(NUM_WORDS) else str(n)
+
+
+def teams_phrase(player):
+    ct = career_teams(player)
+    if not ct:
+        return ""
+    if len(ct) == 1:
+        return "with the %s" % team_link(*ct[0])
+    if len(ct) == 2:
+        return "with the %s and the %s" % (team_link(*ct[0]), team_link(*ct[1]))
+    return "with %s teams, most recently the %s" % (n_word(len(ct)), team_link(*ct[0]))
+
+
+def peak_season(player):
+    """(season, share %) of his most garbage-heavy season (5+ official points), or None."""
+    best = None
+    for s, o in player["seasons"].items():
+        if o["pts"][0] >= 5 and o["pts"][2] > 0:
+            share = o["pts"][2] / o["pts"][0] * 100
+            if best is None or share > best[1]:
+                best = (s, share)
+    return best
+
+
+# Eight plain phrasings of the same two facts; a page's phrasing is fixed by its
+# player id, so it never changes from one build to the next. {T} is the team
+# phrase, {PS}/{PT}/{PP} the peak season, its team(s) and its share.
+PHRASINGS = [
+    "{N} has scored {GAR} of his {OFF} points in garbage time, {SH}% of his total over {G} "
+    "games {T}. Strip those out and he averages {REAL} real points per game instead of {OPPG} "
+    "official, and {C}% of his combined points, rebounds, assists, steals and blocks came in blowouts.",
+    "Garbage time accounts for {SH}% of {NP} scoring: {GAR} of {OFF} points across {S} {T}. "
+    "His real average is {REAL} points per game, {AD} below the {OPPG} in the box score, while "
+    "the garbage share of his full stat line (points, rebounds, assists, steals, blocks) is {C}%.",
+    "Of the {OFF} points {N} has scored in {G} games {T}, {GAR} came after the result was already "
+    "settled ({SH}%). His most garbage-heavy season was {PS} with the {PT}, at {PP}% of his points, "
+    "and over his career {C}% of his combined box-score production came in garbage time.",
+    "Once lopsided fourth quarters are removed, {N} averages {REAL} points per game rather than "
+    "{OPPG}. The gap comes from {GAR} garbage-time points over {G} games {T}, and adding rebounds, "
+    "assists, steals and blocks puts his garbage share at {C}%.",
+    "{NP} box score says {OPPG} points per game; without garbage time it is {REAL}. Across {S} "
+    "{T}, {SH}% of his scoring ({GAR} points) came in blowouts, as did {C}% of his points, "
+    "rebounds, assists, steals and blocks combined.",
+    "In {G} games {T}, {N} has scored {GAR} garbage-time points, or {SH}% of his {OFF} total. "
+    "{PS} with the {PT} was his most garbage-heavy season, at {PP}%, and his combined garbage "
+    "share across points, rebounds, assists, steals and blocks is {C}%.",
+    "{N} gets {SH}% of his points in garbage time, measured over {G} games {T}. His real "
+    "average of {REAL} points per game compares with {OPPG} official, and {C}% of his total "
+    "points, rebounds, assists, steals and blocks were piled up with the game already decided.",
+    "Take away the minutes after games were decided and {N} loses {GAR} of his {OFF} points "
+    "({SH}%). That leaves his real scoring at {REAL} per game {T}, against an official {OPPG}, "
+    "with {C}% of his combined points, rebounds, assists, steals and blocks in garbage time.",
+]
+NO_PEAK = {2: 1, 5: 0}  # phrasings that need a peak season -> fallback
+
+
+def possessive(name):
+    """AP style: Jokić's, but Ponds'."""
+    return name + ("'" if name.endswith("s") else "'s")
+
+
+def summary_html(player):
+    car = player["career"]
+    gp = car["gp"]
+    name = esc(player["name"])
+    t = teams_phrase(player)
+    if not car["pts"][0]:
+        other = sum(car[k][0] for k in ("reb", "ast", "stl", "blk"))
+        other_gar = sum(car[k][2] for k in ("reb", "ast", "stl", "blk"))
+        text = ("%s has played %s game%s %s without scoring a point, so there is no garbage-time "
+                "share of his scoring to measure yet. His other production so far adds up to %d "
+                "rebounds, %d assists, %d steals and %d blocks, and %d of those %d came in garbage "
+                "time, as the season and career tables below show."
+                % (name, n_word(gp), "" if gp == 1 else "s", t, car["reb"][0], car["ast"][0],
+                   car["stl"][0], car["blk"][0], other_gar, other))
+        if not other:
+            text = ("%s has played %s game%s %s without scoring a point or recording a rebound, "
+                    "assist, steal or block, so there is no garbage-time share to measure yet. "
+                    "The season and career tables below fill in with official, real and "
+                    "garbage-time numbers as soon as he does."
+                    % (name, n_word(gp), "" if gp == 1 else "s", t))
+        return " ".join(text.split())
+    off_ppg, real_ppg = pg(car["pts"][0], gp), pg(car["pts"][1], gp)
+    idx = int(player["id"]) % len(PHRASINGS)
+    peak = peak_season(player)
+    if not peak:
+        idx = NO_PEAK.get(idx, idx)
+    vals = {
+        "N": name, "G": "{:,}".format(gp), "S": "%s season%s" % (
+            n_word(len(player["seasons"])), "" if len(player["seasons"]) == 1 else "s"),
+        "T": t, "GAR": fmt_total(car["pts"][2]), "OFF": fmt_total(car["pts"][0]),
+        "SH": "%.1f" % (car["pts"][2] / car["pts"][0] * 100),
+        "REAL": "%.1f" % real_ppg, "OPPG": "%.1f" % off_ppg,
+        "AD": "%.1f" % abs(real_ppg - off_ppg),
+        "C": "%.1f" % (sum(car[k][2] for k in COMBINE_STATS) * 100.0
+                       / max(1, sum(car[k][0] for k in COMBINE_STATS))),
+        "NP": possessive(name),
+    }
+    if peak:
+        ps = peak[0]
+        pt = TEAMS_OF.get(ps, {}).get(str(player["id"]), [])
+        vals.update(PS=ps, PP="%.1f" % peak[1],
+                    PT=" and the ".join(team_link(x, ps) for x in pt) or "league")
+    text = PHRASINGS[idx]
+    for k, v in vals.items():
+        text = text.replace("{%s}" % k, v)
+    return " ".join(text.split()).replace(" .", ".").replace(" ,", ",")
+
+
+# ---------------------------------------------------------------- index keep rule
+# A player page stays in Google (no noindex, in the sitemap) if ANY of:
+#   visits    1+ visit in the HoopsMatic traffic file (data/keep_visits.json,
+#             a snapshot written by keep_visits.py)
+#   all-star  an All-Star, i.e. on the section's Stars in Garbage Time board
+#   roster    on an NBA roster this season: NBA.com's current player index
+#             (data/nba_rosters.json, update_teams.py) or any game this season
+# Every other player page gets <meta name="robots" content="noindex, follow">,
+# leaves the sitemap and stays live and linked. data/index_keep.json records
+# the decision per URL. New players follow the all-star and roster rules.
+KEEP_VISITS_PATH = os.path.join(HERE, "data", "keep_visits.json")
+ROSTERS_PATH = os.path.join(HERE, "data", "nba_rosters.json")
+INDEX_KEEP_PATH = os.path.join(HERE, "data", "index_keep.json")
+NOINDEX = "noindex, follow"
+
+
+def _load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
+def keep_reasons(player, slug, visited, roster_ids, current_season):
+    reasons = []
+    if slug in visited:
+        reasons.append("visits")
+    if is_allstar(player["slug"]):
+        reasons.append("all-star")
+    if str(player["id"]) in roster_ids or (current_season and current_season in player["seasons"]):
+        reasons.append("roster")
+    return reasons
+
+
+def write_index_keep(rows):
+    with open(INDEX_KEEP_PATH, "w", encoding="utf-8") as f:
+        json.dump({"_about": "Index keep rule per player page (build_pages.py): kept pages "
+                             "are in the sitemap; the rest carry noindex, follow. Reasons: "
+                             "visits (1+ visit), all-star, roster (NBA roster this season).",
+                   "kept": sum(1 for r in rows if r["kept"]),
+                   "pruned": sum(1 for r in rows if not r["kept"]),
+                   "pages": rows}, f, indent=1)
+        f.write("\n")
+
+
 def season_label(season):
     return "Career" if season == "career" else season
 
@@ -365,7 +574,7 @@ def compute_neighbors(players, k=6):
 SECTION_CARD = "https://hoopsmatic.com/og-images/sections/garbage-time.jpg?v=1"
 
 
-def page_head(title, description, canonical_path, og_image=None, og_type="website"):
+def page_head(title, description, canonical_path, og_image=None, og_type="website", robots=None):
     canonical = CANONICAL_BASE + "/" + canonical_path
     img = og_image or SECTION_CARD
     # The card is 1200x630: its size, a large twitter card and twitter:image.
@@ -385,6 +594,7 @@ def page_head(title, description, canonical_path, og_image=None, og_type="websit
         '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1">',
         "<title>%s</title>" % esc(title),
+    ] + (['<meta name="robots" content="%s">' % esc(robots)] if robots else []) + [
         '<meta name="description" content="%s">' % esc(description),
         '<link rel="canonical" href="%s">' % esc(canonical),
         '<meta property="og:type" content="%s">' % og_type,
@@ -447,7 +657,7 @@ OTHERS_BLOCK = re.compile(rb"<!--others-->.*?<!--/others-->\n?", re.S)
 OTHERS_MARKERS = re.compile(rb"<!--/?others-->\n")
 
 
-def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updated):
+def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updated, robots=None):
     name = player["name"]
     car = player["career"]
     gp = car["gp"]
@@ -470,17 +680,20 @@ def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updat
             "over %d games." % (name, car_share, real_ppg, off_ppg, signed(d_ppg), gp))
 
     head = page_head(title, desc, "p/%s.html" % slug, og_image=headshot(player["id"]),
-                     og_type="profile")
+                     og_type="profile", robots=robots)
 
     parts = [head]
     parts.append(nav_tabs(None))
 
     parts.append('<div class="ehead">')
     parts.append(face(player, "hs eimg", alt=name, big=True))
+    teams_line = ", ".join(team_link(t, ls) for t, ls in career_teams(player))
     parts.append('<div><h1>%s</h1><div class="esub">Garbage-time splits · '
-                 '%d season%s · %d career GP</div></div>'
-                 % (esc(name), len(seasons), "" if len(seasons) == 1 else "s", gp))
+                 '%d season%s · %d career GP%s</div></div>'
+                 % (esc(name), len(seasons), "" if len(seasons) == 1 else "s", gp,
+                    (" · " + teams_line) if teams_line else ""))
     parts.append("</div>")
+    parts.append('<p class="gt-summary">%s</p>' % summary_html(player))
 
     parts.append('<div class="stat-cards compact">')
     parts.append('<div class="stat-card"><div class="lbl">Official PPG</div>'
@@ -509,9 +722,9 @@ def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updat
     parts.append("</div>")
 
     parts.append('<div class="section">')
-    parts.append('<div class="section-head"><h2>Scoring by season — per game</h2></div>')
+    parts.append('<div class="section-head"><h2>%s scoring by season — per game</h2></div>' % esc(name))
     parts.append('<div class="table-wrap"><table class="lb"><thead><tr>'
-                 '<th class="left">Season</th><th>GP</th><th>Official PPG</th>'
+                 '<th class="left">Season</th><th class="left">Team</th><th>GP</th><th>Official PPG</th>'
                  '<th>Real PPG</th><th>Garbage PPG</th><th class="dcol">Garbage %</th>'
                  '<th>Δ PPG</th></tr></thead><tbody>')
 
@@ -522,11 +735,12 @@ def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updat
         d = o_real - o_off
         share = (o["pts"][2] / o["pts"][0] * 100) if o["pts"][0] else 0.0
         cls = " career-row" if career else ""
-        return ('<tr class="%s"><td class="left">%s</td><td>%d</td><td>%.1f</td>'
+        team = "" if career else teams_cell(player["id"], label)
+        return ('<tr class="%s"><td class="left">%s</td><td class="left team">%s</td><td>%d</td><td>%.1f</td>'
                 '<td>%.1f</td><td>%.1f</td>'
                 '<td class="gpct" style="background:%s">%.2f%%</td>'
                 '<td class="delta deemph %s">%s</td></tr>'
-                % (cls.strip(), esc(label), o["gp"], o_off, o_real, o_gar,
+                % (cls.strip(), esc(label), team, o["gp"], o_off, o_real, o_gar,
                    garbage_pct_color(share), share, delta_cls(d), signed(d)))
 
     for s in seasons:
@@ -535,7 +749,7 @@ def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updat
     parts.append("</tbody></table></div></div>")
 
     parts.append('<div class="section">')
-    parts.append('<div class="section-head"><h2>Career splits — per game</h2></div>')
+    parts.append('<div class="section-head"><h2>%s career splits — per game</h2></div>' % esc(name))
     parts.append('<div class="hint">Official = real + garbage. Garbage % is garbage as a share '
                  'of the official total; Δ is real minus official.</div>')
     parts.append('<div class="table-wrap"><table class="lb"><thead><tr>'
@@ -568,7 +782,11 @@ def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updat
     if neighbors:
         parts.append('<div class="section">')
         parts.append('<div class="section-head"><h2>Similar garbage-time profiles</h2></div>')
-        parts.append('<div class="hint">Players with a comparable career garbage % of points.</div>')
+        closest = min(neighbors, key=lambda q: abs(gpct_of[q["id"]] - gpct_of[player["id"]]))
+        parts.append('<div class="hint">Players with a comparable career garbage %% of points. '
+                     'The closest match to %s is <a href="%s.html">%s</a>, at %.1f%%.</div>'
+                     % (esc(name), slug_of[closest["id"]], esc(closest["name"]),
+                        gpct_of[closest["id"]]))
         parts.append('<div class="egrid">')
         for nb in neighbors:
             share = gpct_of[nb["id"]]
@@ -949,7 +1167,7 @@ def write_sitemap(urls, fallback_lastmod):
                 committed[html.unescape(loc)] = lm
     except OSError:
         pass
-    today = datetime.utcnow().date().isoformat()
+    today = datetime.now(timezone.utc).date().isoformat()
     new_store, lines = {}, ['<?xml version="1.0" encoding="UTF-8"?>',
                             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
@@ -1056,12 +1274,24 @@ def main():
 
     urls = [CANONICAL_BASE + "/", CANONICAL_BASE + "/p/index.html", CANONICAL_BASE + "/leaderboards/index.html"]
 
+    TEAMS_OF.update(_load_json(TEAMS_PATH, {}).get("seasons", {}))
+    visited = set(_load_json(KEEP_VISITS_PATH, {}).get("slugs", []))
+    roster_ids = set(_load_json(ROSTERS_PATH, {}).get("players", {}))
+    current_season = max(seasons) if seasons else None
+    keep_rows = []
     for p in players:
         slug = slug_of[p["id"]]
+        url = "%s/p/%s.html" % (CANONICAL_BASE, slug)
+        reasons = keep_reasons(p, slug, visited, roster_ids, current_season)
+        keep_rows.append({"url": url, "kept": bool(reasons),
+                          "reason": "+".join(reasons) if reasons else "none"})
         write("p/%s.html" % slug,
               render_player(p, slug, slug_of, neighbors_by_id[p["id"]], gpct_by_id,
-                            allstar_pool, updated))
-        urls.append("%s/p/%s.html" % (CANONICAL_BASE, slug))
+                            allstar_pool, updated, robots=None if reasons else NOINDEX))
+        if reasons:
+            urls.append(url)
+    keep_rows.sort(key=lambda r: r["url"])
+    write_index_keep(keep_rows)
     write("p/index.html", render_players_index(players, slug_of, gpct_by_id, updated))
 
     season_keys = ["career"] + seasons
@@ -1087,9 +1317,10 @@ def main():
     write_sitemap(urls, lastmod)
     write_robots()
 
-    print("Generated %d player pages, %d leaderboard pages (+%d stat-padders aliases), "
-          "sitemap (%d urls), robots.txt"
-          % (len(players), lb_pages, alias_pages, len(urls)))
+    print("Generated %d player pages (%d kept in Google, %d noindex), %d leaderboard pages "
+          "(+%d stat-padders aliases), sitemap (%d urls), robots.txt"
+          % (len(players), sum(r["kept"] for r in keep_rows),
+             sum(not r["kept"] for r in keep_rows), lb_pages, alias_pages, len(urls)))
 
 
 if __name__ == "__main__":

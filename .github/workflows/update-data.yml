@@ -1,5 +1,6 @@
 name: Daily garbage-time update
-# Adds the current season's new games (update_data.py), rebuilds the pages
+# Adds the current season's new games (update_data.py), refreshes teams and
+# rosters (update_teams.py), rebuilds the pages
 # (build_pages.py) and commits them to main, which GitHub Pages publishes.
 # Runs at about 08:00 Madrid all year: GitHub cron is UTC, so there is one line
 # for summer time (06:07 UTC) and one for winter time (07:07 UTC); the "Madrid
@@ -47,9 +48,15 @@ jobs:
       - name: Add new games
         if: steps.gate.outputs.go == 'yes'
         run: python update_data.py
+      - name: Teams and rosters
+        if: steps.gate.outputs.go == 'yes'
+        run: python update_teams.py
       - name: Build pages
         if: steps.gate.outputs.go == 'yes'
         run: python build_pages.py
+      - name: Check pages
+        if: steps.gate.outputs.go == 'yes'
+        run: python -m unittest discover tests
       - name: Commit
         id: commit
         if: steps.gate.outputs.go == 'yes'
