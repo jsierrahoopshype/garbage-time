@@ -1,0 +1,7647 @@
+{
+ "_about": "Index keep rule per player page (build_pages.py): kept pages are in the sitemap; the rest carry noindex, follow. Reasons: visits (1+ visit), all-star, roster (NBA roster this season).",
+ "kept": 679,
+ "pruned": 849,
+ "pages": [
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/a-j-lawson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aaron-brooks.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aaron-gordon.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aaron-harrison.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aaron-henry.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aaron-holiday.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aaron-jackson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aaron-nesmith.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aaron-wiggins.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/abdel-nader.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ace-bailey.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/adam-flagler.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/adam-mokoka.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/adama-bal.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/adama-sanogo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aday-mara.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/adem-bona.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/admiral-schofield.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/adou-thiero.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/adreian-payne.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ahmad-caver.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aj-dybantsa.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aj-green.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aj-griffin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aj-hammons.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aj-johnson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ajay-mitchell.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/al-farouq-aminu.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/al-horford.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/al-jefferson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alan-anderson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alan-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alec-burks.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alec-peters.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aleem-ford.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aleksej-pokusevski.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alen-smailagic.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-abrines.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-antetokounmpo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-caruso.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-ducas.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-fudge.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-karaban.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-len.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-morales.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-poythress.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-reese.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alex-sarr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alexis-ajinca.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alfonzo-mckinnie.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alijah-martin.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alize-johnson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/allen-crabbe.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/allen-graves.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/allonzo-trier.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alondes-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alonzo-gee.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alperen-sengun.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/alpha-diallo.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/amari-bailey.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/amari-williams.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/amen-thompson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/amida-brimah.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/amile-jefferson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/amir-coffey.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/amir-johnson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anderson-varejao.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andersson-garcia.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andre-drummond.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andre-iguodala.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andre-ingram.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andre-jackson-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andre-roberson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andrew-bogut.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andrew-funk.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andrew-harrison.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andrew-nembhard.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andrew-nicholson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andrew-white-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/andrew-wiggins.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anfernee-simons.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/angel-delgado.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ante-zizic.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anthony-bennett.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anthony-black.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anthony-brown.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anthony-davis.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anthony-edwards.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anthony-gill.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anthony-lamb.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anthony-morrow.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anthony-tolliver.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anton-watson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/antonio-blakeney.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/antonio-reeves.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/antonius-cleveland.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/anzejs-pasecniks.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/archie-goodwin.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ariel-hukporti.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/arinze-onuaku.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/armel-traore.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/armoni-brooks.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/arnoldas-kulboka.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/aron-baynes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/arron-afflalo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/asa-newell.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ashton-hagans.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ausar-thompson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/austin-reaves.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/austin-rivers.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/avery-bradley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/axel-toupane.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ayo-dosunmu.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/baba-miller.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bam-adebayo.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/baylor-scheierman.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ben-bentil.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ben-mclemore.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ben-moore.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ben-saraf.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ben-sheppard.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ben-simmons.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bennedict-mathurin.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bennett-stirtz.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/beno-udrih.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bez-mbeng.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bilal-coulibaly.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/billy-garrett.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bismack-biyombo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bj-johnson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/blake-griffin.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/blake-hinson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/blake-wesley.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/boban-marjanovic.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bobby-brown.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bobby-portis.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bobi-klintman.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bogdan-bogdanovic.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bogoljub-markovic.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bojan-bogdanovic.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bol-bol.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bones-hyland.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bonzie-colson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/boris-diaw.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brad-wanamaker.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/braden-smith.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bradley-beal.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandan-wright.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/branden-carlson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandin-podziemski.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-bass.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-boston-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-clarke.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-goodwin.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-ingram.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-jennings.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-knight.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-miller.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-paul.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-rush.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-sampson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brandon-williams.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/braxton-key.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brayden-burries.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brian-bowen-ii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brian-roberts.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/briante-weber.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brice-johnson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brice-sensabaugh.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brodric-thomas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bronny-james.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brook-lopez.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/brooks-barnhizer.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bruce-brown.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bruce-thornton.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bruno-caboclo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bruno-fernando.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bryce-hopkins.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bryce-mcgowens.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bryn-forbes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/bub-carrington.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/buddy-boeheim.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/buddy-hield.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/c-j-watson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/c-j-wilcox.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/c-j-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cade-cunningham.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/caleb-houstan.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/caleb-love.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/caleb-martin.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/caleb-swanigan.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/caleb-wilson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cam-christie.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cam-reddish.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cam-spencer.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cam-thomas.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cam-whitmore.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cameron-boozer.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cameron-carr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cameron-johnson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cameron-mcgriff.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cameron-oliver.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cameron-payne.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cameron-reynolds.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/caris-levert.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/carlik-jones.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/carmelo-anthony.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/carsen-edwards.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/carson-cooper.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/carter-bryant.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cason-wallace.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cassius-stanley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cassius-winston.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cat-barber.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cedi-osman.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cedric-coward.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chance-comanche.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chandler-hutchison.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chandler-parsons.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chaney-johnson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/channing-frye.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/charles-bassey.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/charles-cooke.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/charlie-brown-jr.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chasson-randle.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chaundee-brown-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chaz-lanier.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cheick-diallo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chet-holmgren.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chima-moneke.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chimezie-metu.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chinanu-onuaku.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-andersen.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-boucher.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-cenac-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-chiozza.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-clemons.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-duarte.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-livingston.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-manon.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-mccullough.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-paul.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-silva.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chris-youngblood.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/christian-anderson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/christian-braun.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/christian-koloko.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/christian-wood.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chucky-hepburn.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/chuma-okeke.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cj-elleby.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cj-huntley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cj-mccollum.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cj-miles.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/clint-capela.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/coby-white.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cody-martin.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cody-williams.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cody-zeller.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/colby-jones.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cole-aldrich.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cole-anthony.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cole-swider.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/colin-castleton.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/collin-gillespie.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/collin-murray-boyles.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/collin-sexton.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cooper-flagg.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/corey-brewer.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/corey-kispert.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cormac-ryan.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cory-joseph.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/courtney-lee.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/craig-porter-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/craig-sword.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cristiano-felicio.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/cui-yongxi.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/curtis-jones.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/d-angelo-russell.html",
+   "kept": true,
+   "reason": "visits+all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/d-j-augustin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/d-j-carton.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/d-j-wilson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/d-moi-hodge.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daeqwon-plowden.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dahntay-jones.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dailyn-swain.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dairis-bertans.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daishen-nix.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dakari-johnson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dakota-mathias.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dalano-banton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dalen-terry.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dalton-knecht.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/damian-jones.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/damian-lillard.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/damien-wilkins.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/damion-baugh.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/damion-lee.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/damjan-rudez.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/damyean-dotson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daniel-gafford.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daniel-hamilton.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daniel-ochefu.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daniel-oturu.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daniel-theis.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/danilo-gallinari.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daniss-jenkins.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/danny-green.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/danny-wolf.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dante-cunningham.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dante-exum.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/danuel-house-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daquan-jeffries.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dario-saric.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dariq-whitehead.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/darius-acuff-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/darius-bazley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/darius-brown.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/darius-days.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/darius-garland.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/darius-miller.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daron-holmes-ii.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/darrell-arthur.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/darren-collison.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/darrun-hilliard.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/darryn-peterson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/daryl-macon.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/david-duke-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/david-johnson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/david-jones-garcia.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/david-lee.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/david-nwaba.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/david-roddy.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/david-stockton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/david-west.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/davion-mitchell.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/davis-bertans.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/davon-reed.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/day-ron-sharpe.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/de-aaron-fox.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/de-andre-hunter.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/de-anthony-melton.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dean-wade.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/deandre-ayton.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/deandre-bembry.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/deandre-jordan.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/deandre-liggins.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/deividas-sirvydis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dejon-jarreau.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dejounte-murray.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/delon-wright.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/demar-derozan.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/demarcus-cousins.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/demarre-carroll.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/demetrius-jackson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/deng-adel.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/deni-avdija.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dennis-schroder.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dennis-smith-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/denzel-valentine.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/deonte-burton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dereck-lively-ii.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dereon-seabron.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/derik-queen.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/deron-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/derrick-favors.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/derrick-jones-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/derrick-rose.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/derrick-walton-jr.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/derrick-white.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/derrick-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/desmond-bane.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devaughn-akoon-purcell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devin-booker.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devin-cannady.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devin-carter.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devin-harris.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devin-robinson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devin-vassell.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devon-dotson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devon-hall.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devontae-cacok.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/devonte-graham.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dewan-hernandez.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dewayne-dedmon.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dexter-dennis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/deyonta-davis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/diamond-stone.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/didi-louzada.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dillon-brooks.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dillon-jones.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dion-waiters.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dirk-nowitzki.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dj-stephens.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dmytro-skapintsev.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/domantas-sabonis.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dominick-barlow.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/donatas-motiejunas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/donovan-clingan.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/donovan-mitchell.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/donovan-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/donta-hall.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/donte-divincenzo.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/donte-grantham.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dorian-finney-smith.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/doug-mcdermott.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dragan-bender.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/drake-powell.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/draymond-green.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/drew-eubanks.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/drew-peterson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/drew-timme.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dru-smith.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/duane-washington-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/duncan-robinson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/duop-reath.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dusty-hannahs.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dwayne-bacon.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dwight-buycks.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dwight-howard.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dwight-powell.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dwyane-wade.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dylan-cardwell.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dylan-harper.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dylan-windler.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dyson-daniels.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/dzanan-musa.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/e-j-liddell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/e-twaun-moore.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ebuka-okorie.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ed-davis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/edmond-sumner.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/edy-tavares.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/egor-demin.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ekpe-udoh.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/elfrid-payton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/elie-okobo.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/elijah-bryant.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/elijah-harkless.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/elijah-hughes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/elijah-millsap.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/emanuel-miller.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/emanuel-sharp.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/emanuel-terry.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/emeka-okafor.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/emmanuel-mudiay.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/emoni-bates.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/enes-freedom.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/enrique-freeman.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/eric-bledsoe.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/eric-gordon.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/eric-mika.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/eric-moreland.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/eric-paschall.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/erik-mccree.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ersan-ilyasova.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ethan-thompson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/eugene-omoruyi.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/evan-fournier.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/evan-mobley.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/evan-turner.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/facundo-campazzo.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/felix-okpara.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/feron-hunt.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/filip-petrusev.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/frank-jackson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/frank-kaminsky.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/frank-mason-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/frank-ntilikina.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/franz-wagner.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/fred-vanvleet.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/freddie-gillespie.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/furkan-korkmaz.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gabe-vincent.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gabe-york.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gabriel-deck.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gabriel-lundberg.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/garrett-temple.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/garrison-mathews.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gary-clark.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gary-harris.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gary-neal.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gary-payton-ii.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gary-trent-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/george-hill.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/george-king.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/georges-niang.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/georgios-kalaitzakis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/georgios-papagiannis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gerald-green.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gerald-henderson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gg-jackson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gian-clavell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/giannis-antetokounmpo.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/glenn-robinson-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/goga-bitadze.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/goran-dragic.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gordon-hayward.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gorgui-dieng.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gradey-dick.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/graham-ike.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/grant-nelson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/grant-riller.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/grant-williams.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/grayson-allen.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/greg-brown-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/greg-monroe.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/greg-whittington.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/greivis-vasquez.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/guerschon-yabusele.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/gui-santos.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/hamidou-diallo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/hannes-steinbach.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/harrison-barnes.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/harrison-ingram.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/harry-giles-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/hassan-whiteside.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/hassani-gravett.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/hayden-gray.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/haywood-highsmith.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/henri-drell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/henry-ellenson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/herbert-jones.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/hollis-thompson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/hugo-gonzalez.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/hunter-dickinson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/hunter-sallis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/hunter-tyson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ian-clark.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ian-mahinmi.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ibou-badji.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ignas-brazdeikis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ike-anigbogu.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/iman-shumpert.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/immanuel-quickley.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaac-bonga.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaac-humphries.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaac-jones.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaac-okoro.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-briscoe.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-canaan.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-collier.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-crawford.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-evans.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-hartenstein.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-hicks.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-jackson.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-joe.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-livers.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-mobley.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-roby.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-stevens.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-stewart.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-taylor.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-thomas.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-todd.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-whitehead.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/isaiah-wong.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ish-smith.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ish-wainright.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ivan-rabb.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ivica-zubac.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/izaiah-brockington.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/j-j-barea.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/j-p-macura.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ja-kobe-walter.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ja-kobi-gillespie.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ja-morant.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jabari-bird.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jabari-parker.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jabari-smith-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jabari-walker.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jack-cooley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jack-mcveigh.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jack-white.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jackson-rowe.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jacob-evans.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jacob-gilyard.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jacob-pullen.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jacob-toppin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jacob-wiley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaden-bradley.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaden-hardy.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaden-ivey.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaden-mcdaniels.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaden-springer.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jae-crowder.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jae-sean-tate.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jahlil-okafor.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jahmai-mashack.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jahmi-us-ramsey.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jahmir-young.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jahmyl-telfort.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaime-jaquez-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jakarr-sampson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jake-laravia.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jake-layman.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jakob-poeltl.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-bridges.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-brunson.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-crutcher.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-duren.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-green.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-harris.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-hood-schifino.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-johnson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-jones.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-lecque.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-mcdaniels.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-pickett.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-slawson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-smith.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-suggs.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-williams.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jalen-wilson.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamal-cain.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamal-crawford.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamal-murray.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamal-shead.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamaree-bouyea.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jameel-warney.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jameer-nelson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamel-artis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/james-bouknight.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/james-ennis-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/james-harden.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/james-johnson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/james-jones.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/james-michael-mcadoo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/james-nunnally.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/james-webb-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/james-wiseman.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/james-young.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamil-wilson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamir-watkins.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamison-battle.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamorko-pickett.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jamychal-green.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaquori-mclaughlin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarace-walker.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jared-butler.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jared-dudley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jared-harper.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jared-mccain.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jared-rhoden.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jared-sullinger.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jared-terrell.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarell-eddie.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarell-martin.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaren-jackson-jr.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarnell-stokes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaron-blossomgame.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaron-pierre-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarred-vanderbilt.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarrell-brantley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarrett-allen.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarrett-culver.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarrett-jack.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarrod-uthoff.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jarron-cumberland.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jase-richardson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jason-preston.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jason-smith.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jason-terry.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/javale-mcgee.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/javin-delaurier.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/javon-freeman-liberty.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/javon-small.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/javonte-cooke.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/javonte-green.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/javonte-smart.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jawun-evans.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaxson-hayes.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jay-huff.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jay-scrubb.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylen-adams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylen-brown.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylen-clark.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylen-hoard.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylen-martin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylen-morris.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylen-nowell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylen-sims.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylen-wells.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylin-sellers.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylin-williams.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaylon-tyson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaysean-paige.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jayson-kent.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jayson-tatum.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jazian-gortman.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jd-davison.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeff-dowtin-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeff-green.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeff-teague.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeff-withey.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jemerrio-jones.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jerami-grant.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeremiah-fears.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeremiah-martin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeremiah-robinson-earl.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeremy-evans.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeremy-lamb.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeremy-lin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeremy-pargo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jeremy-sochan.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jerian-grant.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jericho-sims.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jermaine-samuels-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jerome-robinson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jerryd-bayless.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jesse-edwards.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jett-howard.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jevon-carter.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jimmer-fredette.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jimmy-butler-iii.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jj-redick.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joakim-noah.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joan-beringer.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jock-landale.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jodie-meeks.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joe-chealey.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joe-harris.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joe-ingles.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joe-johnson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joe-wieskamp.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joe-young.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joel-anthony.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joel-ayayi.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joel-bolomboy.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joel-embiid.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joffrey-lauvergne.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-butler-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-collins.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-henson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-holland.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-jenkins.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-konchar.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-lucas-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-poulakidas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-tonje.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-wall.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/johnathan-motley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/johnathan-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/johni-broome.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/johnny-davis.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/johnny-furphy.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/johnny-juzang.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/johnny-o-bryant-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jon-leuer.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jon-teske.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jonah-bolden.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jonas-aidoo.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jonas-jerebko.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jonas-valanciunas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jonathan-gibson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jonathan-isaac.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jonathan-kuminga.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jonathan-mogbo.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jonathon-simmons.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jontay-porter.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-bell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-bone.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-clarkson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-crawford.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-farmar.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-ford.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-goodwin.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-hall.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-hawkins.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-hill.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-loyd.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-mclaughlin.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-mcrae.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-mickey.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-miller.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-nwora.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-poole.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-schakel.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-sibert.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jordan-walsh.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jose-alvarado.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jose-calderon.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-christopher.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-dix.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-giddey.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-gray.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-green.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-hall.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-hart.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-huestis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-jackson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-magette.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-mcroberts.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-minott.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-oduro.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-okogie.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-reaves.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-richardson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/josh-smith.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joshua-jefferson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/joshua-primo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jr-smith.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jrue-holiday.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jt-thor.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/juan-toscano-anderson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/juancho-hernangomez.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jules-bernard.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/julian-champagnie.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/julian-phillips.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/julian-reese.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/julian-strawther.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/julian-washburn.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/julius-randle.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/julyan-stone.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-anderson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-champagnie.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-edwards.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-hamilton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-harper.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-holiday.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-jackson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-james.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-minaya.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-patton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-robinson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justin-wright-foreman.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/justise-winslow.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jusuf-nurkic.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/juwan-morgan.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kadary-richmond.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kadeem-allen.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kai-jones.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kaiser-gates.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kalin-lucas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kam-jones.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/karim-lopez.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/karim-mane.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/karl-anthony-towns.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/karlo-matkovic.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kasparas-jakucionis.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kawhi-leonard.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kay-felder.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keaton-wagler.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keaton-wallace.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keegan-murray.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keifer-sykes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keion-brooks-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keita-bates-diop.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kel-el-ware.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kelan-martin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keldon-johnson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keljin-blevins.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kelly-olynyk.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kelly-oubre-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kemba-walker.html",
+   "kept": true,
+   "reason": "visits+all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kendall-brown.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kendrick-nunn.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kendrick-perkins.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kennedy-chandler.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kenneth-faried.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kenneth-lofton-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kenrich-williams.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kent-bazemore.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kentavious-caldwell-pope.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keon-ellis.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keon-johnson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keshad-johnson.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keshon-gilbert.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kessler-edwards.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevin-durant.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevin-hervey.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevin-huerter.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevin-knox-ii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevin-love.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevin-mccullar-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevin-pangos.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevin-porter-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevin-seraphin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevon-harris.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kevon-looney.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keyontae-johnson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/keyonte-george.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/khaman-maluach.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/khem-birch.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/khris-middleton.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/khyri-thomas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/killian-hayes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/killian-tillie.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kingston-flemings.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kira-lewis-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kj-martin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kj-mcdaniels.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kj-simpson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/klay-thompson.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/koa-peat.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kobe-brown.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kobe-bufkin.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kobe-sanders.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kobi-simmons.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/koby-brea.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kon-knueppel.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kosta-koufos.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kostas-antetokounmpo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kris-dunn.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kris-humphries.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kris-murray.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kristaps-porzingis.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ky-bowman.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-alexander.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-anderson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-collinsworth.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-filipowski.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-guy.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-korver.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-kuzma.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-lowry.html",
+   "kept": true,
+   "reason": "visits+all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-o-quinn.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-singler.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyle-wiltjer.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kylor-kelley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyrie-irving.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kyshawn-george.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/kz-okpala.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/labaron-philon-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lachlan-olbrich.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lamar-patterson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lamar-stevens.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lamarcus-aldridge.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lamelo-ball.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lance-stephenson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lance-thomas.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/landry-shamet.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/langston-galloway.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/larry-drew-ii.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/larry-nance-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/larry-sanders.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lauri-markkanen.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lavoy-allen.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lawson-lovering.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/leaky-black.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/leandro-barbosa.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/leandro-bolmaro.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lebron-james.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/leonard-miller.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lester-quinones.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/liam-mcneeley.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/liam-robbins.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lindell-wigginton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lindy-waters-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lj-cryer.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/london-perrantes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lonnie-walker-iv.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lonzo-ball.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lorenzo-brown.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lou-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/louis-king.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luc-mbah-a-moute.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luca-vildoza.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lucas-nogueira.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/lucas-williamson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luguentz-dort.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luis-montero.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luis-scola.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luka-doncic.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luka-garza.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luka-samanic.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luke-babbitt.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luke-kennard.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luke-kornet.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luke-travers.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/luol-deng.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mac-mcclung.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malachi-flynn.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malachi-richardson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malachi-smith.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malaki-branham.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malcolm-brogdon.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malcolm-delaney.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malcolm-hill.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malcolm-miller.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malevy-leons.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malik-beasley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malik-dia.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malik-fitts.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malik-monk.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malik-newman.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/malik-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/maliq-brown.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mamadi-diakite.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mangok-mathiang.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/manny-harris.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/manu-ginobili.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/maozinha-pereira.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marc-gasol.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcelo-huertas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcin-gortat.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marco-belinelli.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcus-bagley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcus-derrickson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcus-garrett.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcus-georges-hunt.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcus-morris-sr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcus-paige.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcus-sasser.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcus-smart.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marcus-thornton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marial-shayok.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mario-chalmers.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mario-hezonja.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marjon-beauchamp.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mark-sears.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mark-williams.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/markel-brown.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/markelle-fultz.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/markieff-morris.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marko-guduric.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marko-simonovic.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/markquis-nowell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/markus-howard.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marques-bolden.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marquese-chriss.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marquis-teague.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marreese-speights.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marshall-plumlee.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marshon-brooks.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marvin-bagley-iii.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/marvin-williams.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mason-jones.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mason-plumlee.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/matas-buzelis.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/matisse-thybulle.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/matt-barnes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/matt-costello.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/matt-hurt.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/matt-mooney.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/matt-ryan.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/matt-thomas.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/matt-williams-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/matthew-dellavedova.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/maurice-harkless.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/maurice-ndour.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/max-christie.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/max-shulga.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/max-strus.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/maxi-kleber.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/maxime-raynaud.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/maxwell-lewis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mckinley-wright-iv.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/meleek-thomas.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/melvin-frazier-jr.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/metta-world-peace.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/meyers-leonard.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mfiondu-kabengele.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/micah-peavy.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/micah-potter.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/michael-beasley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/michael-carter-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/michael-frazier-ii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/michael-gbinije.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/michael-kidd-gilchrist.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/michael-porter-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mikal-bridges.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mike-conley.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mike-dunleavy.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mike-james.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mike-miller.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mike-muscala.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mike-scott.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mike-tobey.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mikel-brown-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/miles-bridges.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/miles-kelly.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/miles-mcbride.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/miles-norris.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/miles-plumlee.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/milos-teodosic.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/milton-doyle.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mindaugas-kuzminskas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mirza-teletovic.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mitchell-creek.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mitchell-robinson.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/miye-oni.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mj-walker.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mo-bamba.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mohamed-diawara.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/monta-ellis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/monte-morris.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/montrezl-harrell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/morez-johnson-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/moritz-wagner.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/moses-brown.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/moses-moody.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/moses-wright.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mouhamadou-gueye.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mouhamed-gueye.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/moussa-cisse.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/moussa-diabate.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/mychal-mulder.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/myke-henry.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/myles-powell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/myles-turner.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/myron-gardner.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/n-faly-dante.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nae-qwan-tomlin.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/naji-marshall.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nassir-little.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nate-ament.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nate-darling.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nate-hinton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nate-williams.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nate-wolters.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nathan-knight.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nathan-mensah.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/naz-mitrou-long.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/naz-reid.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/neemias-queta.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nemanja-bjelica.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nene.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nerlens-noel.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nic-claxton.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nick-collison.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nick-martinelli.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nick-richards.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nick-smith-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nick-young.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nickeil-alexander-walker.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nico-mannion.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nicolas-batum.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nicolas-brussino.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nicolas-laprovittola.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nicolo-melli.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nigel-hayes-davis.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nigel-williams-goss.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nik-stauskas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nikola-jokic.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nikola-jovic.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nikola-mirotic.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nikola-topic.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nikola-vucevic.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nique-clifford.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/noa-essengue.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/noah-clowney.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/noah-penda.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/noah-vonleh.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/nolan-traore.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/norchad-omier.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/norman-powell.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/norris-cole.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/norvel-pelle.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/obi-toppin.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ochai-agbaji.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/og-anunoby.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/okaro-white.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/olivier-maxence-prosper.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/olivier-sarr.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/omari-johnson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/omari-spellman.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/omer-asik.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/omer-yurtseven.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/omri-casspi.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/onuralp-bitim.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/onyeka-okongwu.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/orlando-robinson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/oscar-tshiebwe.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/oshae-brissett.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/oso-ighodaro.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/otto-porter-jr.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ousmane-dieng.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/p-j-tucker.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/p-j-washington.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/pacome-dadiet.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/paolo-banchero.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/paris-bass.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/pascal-siakam.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/pat-connaughton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/pat-spencer.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/patricio-garino.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/patrick-baldwin-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/patrick-beverley.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/patrick-mccaw.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/patrick-patterson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/patrick-williams.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/patty-mills.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/pau-gasol.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/paul-george.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/paul-millsap.html",
+   "kept": true,
+   "reason": "visits+all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/paul-pierce.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/paul-reed.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/paul-watson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/paul-zipser.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/payton-pritchard.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/payton-sandfort.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/pelle-larsson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/pete-nance.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/petr-cornelie.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/peyton-watson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/phillip-wheeler.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/pierre-jackson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/pj-dozier.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/pj-hall.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/precious-achiuwa.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/quentin-grimes.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/quenton-jackson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/quincy-acy.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/quincy-olivari.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/quincy-pondexter.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/quinn-cook.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/quinndary-weatherspoon.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/quinten-post.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/r-j-hampton.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/raiquan-gray.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rajon-rondo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rakeem-christmas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ramon-sessions.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/randy-foye.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rashad-vaughn.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rasheer-fleming.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/raul-neto.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rawle-alkins.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ray-spalding.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rayan-rupert.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rayj-dennis.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rayjon-tucker.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/raymond-felton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/reece-beekman.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/reed-sheppard.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/reggie-bullock-jr.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/reggie-hearn.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/reggie-jackson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/reggie-perry.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/reggie-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/richard-jefferson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/richaun-holmes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ricky-council-iv.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ricky-rubio.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/riley-minix.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rj-barrett.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rj-hunter.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rj-nembhard-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rob-dillingham.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rob-edwards.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/robert-covington.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/robert-franks.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/robert-williams-iii.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/robert-woodard-ii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/robin-lopez.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rocco-zikarsky.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rodions-kurucs.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rodney-hood.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rodney-mcgruder.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rodney-purvis.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rodney-stuckey.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/romeo-langford.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ron-baker.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ron-harper-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ronald-holland-ii.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rondae-hollis-jefferson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ronnie-price.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/roy-hibbert.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/royce-o-neale.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rudy-gay.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rudy-gobert.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rui-hachimura.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/russell-westbrook.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ryan-anderson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ryan-arcidiacono.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ryan-broekhoff.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ryan-conwell.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ryan-dunn.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ryan-kalkbrenner.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ryan-kelly.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ryan-nembhard.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ryan-rollins.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/saben-lee.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/saddiq-bey.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/salah-mejri.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sam-dekker.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sam-hauser.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sam-merrill.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sandro-mamukelashvili.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/santi-aldama.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sasha-vezenkov.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sasha-vujacic.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/scoot-henderson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/scott-machado.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/scottie-barnes.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/scottie-lewis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/scotty-hopson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/scotty-pippen-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sean-kilpatrick.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sean-mcdermott.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sean-pedulla.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sekou-doumbouya.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/semaj-christon.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/semi-ojeleye.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/serge-ibaka.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sergio-de-larrea.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sergio-rodriguez.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/seth-curry.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/seth-lundy.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shabazz-muhammad.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shabazz-napier.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shaedon-sharpe.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shai-gilgeous-alexander.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shake-milton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shamorie-ponds.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shane-larkin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shaq-buchanan.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shaquille-harrison.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sharife-cooper.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shaun-livingston.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shawn-long.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sheldon-mac.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/shelvin-mack.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sidy-cissoko.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/simone-fontecchio.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sindarius-thornwell.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sion-james.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/skal-labissiere.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/skylar-mays.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/solomon-hill.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/spencer-dinwiddie.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/spencer-hawes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/spencer-jones.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/stanley-johnson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/stanley-umude.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/stanton-kidd.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/stephen-curry.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/stephen-zimmerman.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/stephon-castle.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/sterling-brown.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/steve-novak.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/steven-adams.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/svi-mykhailiuk.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/t-j-leaf.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/t-j-mcconnell.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/t-j-warren.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tacko-fall.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/taelon-peter.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tahjere-mccall.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/taj-gibson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/talen-horton-tucker.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tari-eason.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tarik-black.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tariq-owens.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tarris-reed-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/taurean-prince.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/taylor-hendricks.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/taze-moore.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/terance-mann.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/terence-davis.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/terquavion-smith.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/terrance-ferguson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/terrence-jones.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/terrence-ross.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/terrence-shannon-jr.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/terry-rozier.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/terry-taylor.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/thabo-sefolosha.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/thaddeus-young.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/thanasis-antetokounmpo.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/theo-maledon.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/theo-pinson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/thomas-bryant.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/thomas-robinson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/thomas-welsh.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/thon-maker.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tiago-splitter.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tidjane-salaun.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tim-frazier.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tim-hardaway-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tim-quarterman.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/timmy-allen.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/timofey-mozgov.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/timothe-luwawu-cabarrot.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tobe-awaka.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tobi-lawal.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tobias-harris.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/toby-okani.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tolu-smith.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tomas-satoransky.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/toney-douglas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tony-allen.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tony-bradley.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tony-parker.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tony-snell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/torrey-craig.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tosan-evbuomwan.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/toumani-camara.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trae-young.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/travis-wear.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trayce-jackson-davis.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trayvon-palmer.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tre-donaldson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tre-johnson.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tre-jones.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tre-mann.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tremont-waters.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trendon-watford.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trent-forrest.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trentyn-flowers.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trevelin-queen.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/treveon-graham.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trevon-brazile.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trevon-duval.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trevon-scott.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trevor-ariza.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trevor-booker.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trevor-hudgins.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trevor-keels.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trey-alexander.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trey-burke.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trey-jemison-iii.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trey-lyles.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/trey-murphy-iii.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tristan-da-silva.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tristan-enaruna.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tristan-thompson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tristan-vukcevic.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tristen-newton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/troy-brown-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/troy-caupain.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/troy-daniels.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/troy-williams.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ty-jerome.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ty-lawson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ty-shon-alexander.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-bey.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-burton.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-cavanaugh.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-cook.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-davis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-dorsey.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-ennis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-herro.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-johnson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-kolek.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-lydon.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-nickel.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-smith.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-ulis.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-zeller.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyreke-evans.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyrell-terry.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyrese-haliburton.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyrese-martin.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyrese-maxey.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyrese-proctor.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyrone-wallace.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyson-chandler.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyson-etienne.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyty-washington-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyus-jones.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/udoka-azubuike.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/udonis-haslem.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ulrich-chomche.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/usman-garuba.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vander-blue.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vasilije-micic.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vernon-carey-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vic-law.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/victor-oladipo.html",
+   "kept": true,
+   "reason": "all-star"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/victor-wembanyama.html",
+   "kept": true,
+   "reason": "visits+all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vince-carter.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vince-williams-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vincent-edwards.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vincent-hunter.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vincent-poirier.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vit-krejci.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vj-edgecombe.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vladislav-goldin.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/vlatko-cancar.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/wade-baldwin-iv.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/walker-kessler.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/walt-lemon-jr.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/walter-clayton-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/wayne-ellington.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/wayne-selden.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/wendell-carter-jr.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/wendell-moore-jr.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/wenyen-gabriel.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/wes-iwundu.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/wesley-johnson.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/wesley-matthews.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/will-barton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/will-magnay.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/will-richard.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/will-riley.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/william-howard.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/willie-cauley-stein.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/willie-reed.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/willy-hernangomez.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/wilson-chandler.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/xavier-cooks.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/xavier-moon.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/xavier-munford.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/xavier-rathan-mayes.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/xavier-silas.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/xavier-sneed.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/xavier-tillman.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/yang-hansen.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/yanic-konan-niederhauser.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/yante-maten.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/yaxel-lendeborg.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/yogi-ferrell.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/yuki-kawamura.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/yuri-collins.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/yuta-watanabe.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/yves-missi.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/yves-pons.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zaccharie-risacher.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zach-collins.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zach-edey.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zach-lavine.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zach-lofton.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zach-norvell-jr.html",
+   "kept": true,
+   "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zach-randolph.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zavier-simpson.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zaza-pachulia.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zeke-nnaji.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zhaire-smith.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zhou-qi.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/ziaire-williams.html",
+   "kept": true,
+   "reason": "visits+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zion-williamson.html",
+   "kept": true,
+   "reason": "all-star+roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zuby-ejiofor.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zylan-cheatham.html",
+   "kept": false,
+   "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zyon-pullin.html",
+   "kept": true,
+   "reason": "roster"
+  }
+ ]
+}

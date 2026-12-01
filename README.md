@@ -27,6 +27,21 @@ until his file has them), run daily at about 08:00 Madrid by
 `.github/workflows/update-data.yml`, which then runs `build_pages.py` and commits.
 The rule and the stat definitions are documented at the top of `update_data.py`.
 
+## Index keep rule (December 2026)
+
+A player page stays in Google if ANY of: (a) 1+ visit in the HoopsMatic traffic file
+(`data/keep_visits.json`, a snapshot made by hand with `python3 keep_visits.py
+<hoopsmatic-seo-audit>/data/traffic/daily.json`); (b) an All-Star, i.e. on the Stars in
+Garbage Time board; (c) on an NBA roster this season (NBA.com's player index in
+`data/nba_rosters.json`, or any game this season). Every other player page gets
+`<meta name="robots" content="noindex, follow">`, leaves the sitemap and stays live and
+linked. `build_pages.py` writes the decision per URL to `data/index_keep.json`; new
+players follow (b) and (c) automatically. Kept pages carry a two-sentence summary
+(eight phrasings, fixed per player) and a Team column; team names link to the
+HoopsMatic lineups page of that team and season (`data/player_teams.json`, written by
+`update_teams.py` from the play-by-play lineups). `python3 -m unittest discover tests`
+checks the built pages.
+
 ## Deploying on GitHub Pages
 
 Settings → Pages → Source: Deploy from a branch, branch `main`, folder `/ (root)`.
