@@ -231,3 +231,13 @@ tr.career-row:hover td{background:var(--accent-dim)}
   table.lb.sortable td.empty{justify-content:center;color:var(--text-secondary)}
   table.lb.sortable td.empty::before{content:none}
 }
+
+/* Phones: the three stat cards share the width equally and wrap their text, so
+   a long line ("419 garbage pts · Δ -0.6 PPG") no longer pushes the page
+   sideways at 390px (December 2026). */
+@media(max-width:560px){
+  .stat-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stat-card{min-width:0}
+  .stat-card .lbl,.stat-card .sub{overflow-wrap:anywhere}
+  .stat-cards.compact .num{font-size:1.2rem;white-space:nowrap}
+}
