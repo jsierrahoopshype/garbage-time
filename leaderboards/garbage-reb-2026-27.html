@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NBA Garbage-Time Rebounds — 2026-27 | HoopsMatic</title>
+<meta name="description" content="NBA garbage-time rebounds leaderboard, 2026-27. Min 30 games.">
+<link rel="canonical" href="https://hoopsmatic.com/garbage-time/leaderboards/garbage-reb-2026-27.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HoopsMatic">
+<meta property="og:title" content="NBA Garbage-Time Rebounds — 2026-27 | HoopsMatic">
+<meta property="og:description" content="NBA garbage-time rebounds leaderboard, 2026-27. Min 30 games.">
+<meta property="og:url" content="https://hoopsmatic.com/garbage-time/leaderboards/garbage-reb-2026-27.html">
+<meta property="og:image" content="https://hoopsmatic.com/og-images/sections/garbage-time.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hoopsmatic.com/og-images/sections/garbage-time.jpg?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="container">
+<div class="tabs"><a href="../index.html">Search &amp; Drilldown</a><a href="../leaderboards/index.html" class="active">Leaderboards</a><a href="../p/index.html">All Players</a></div>
+<div class="hdr"><h1>Garbage-Time Rebounds · 2026-27</h1><span class="brand">HoopsMatic</span></div>
+<div class="subtitle">Players ranked by their garbage-time rebounds — production accrued once the game was already decided. Minimum 30 games.</div>
+<div class="chips"><a class="chip" href="garbage-pts-2026-27.html">Garbage PTS</a><a class="chip active" href="garbage-reb-2026-27.html">Garbage REB</a><a class="chip" href="garbage-ast-2026-27.html">Garbage AST</a><a class="chip" href="garbage-stl-2026-27.html">Garbage STL</a><a class="chip" href="garbage-blk-2026-27.html">Garbage BLK</a><a class="chip" href="biggest-droppers-2026-27.html">Biggest Droppers</a><a class="chip" href="star-stat-padders-2026-27.html">Stars in Garbage Time</a></div>
+<div class="chips" style="margin:.6rem 0 1rem"><a class="chip" href="garbage-reb-career.html">Career</a><a class="chip active" href="garbage-reb-2026-27.html">2026-27</a><a class="chip" href="garbage-reb-2025-26.html">2025-26</a><a class="chip" href="garbage-reb-2024-25.html">2024-25</a><a class="chip" href="garbage-reb-2023-24.html">2023-24</a><a class="chip" href="garbage-reb-2022-23.html">2022-23</a><a class="chip" href="garbage-reb-2021-22.html">2021-22</a><a class="chip" href="garbage-reb-2020-21.html">2020-21</a><a class="chip" href="garbage-reb-2019-20.html">2019-20</a><a class="chip" href="garbage-reb-2018-19.html">2018-19</a><a class="chip" href="garbage-reb-2017-18.html">2017-18</a><a class="chip" href="garbage-reb-2016-17.html">2016-17</a></div>
+<div class="table-wrap"><table class="lb sortable"><thead><tr><th class="rank">#</th><th class="left sortable-th">Player</th><th class="sortable-th">GP</th><th class="sortable-th">Official REB /g</th><th class="dcol sortable-th sort-desc">Garbage REB /g</th><th class="sortable-th">Garbage REB</th><th class="sortable-th">Garbage % of REB</th></tr></thead><tbody>
+<tr><td colspan="7" class="empty">No players meet the filters for 2026-27.</td></tr>
+</tbody></table></div>
+<script>
+(function () {
+  function val(td) {
+    var raw = td.getAttribute("data-sort");
+    if (raw === null) raw = td.textContent;
+    raw = raw.trim();
+    var num = raw.replace(/,/g, "").replace(/\s*pp$/, "").replace(/[%+]/g, "").trim();
+    if (num !== "" && /^[-+]?[0-9]*\.?[0-9]+$/.test(num)) return { n: parseFloat(num), s: null };
+    return { n: null, s: raw.toLowerCase() };
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("table.lb.sortable"), function (table) {
+    var head = table.tHead && table.tHead.rows[0];
+    if (!head) return;
+    Array.prototype.forEach.call(head.cells, function (th, idx) {
+      if (th.classList.contains("rank")) return;
+      th.classList.add("sortable-th");
+      th.addEventListener("click", function () {
+        var cur = th.classList.contains("sort-desc") ? "desc"
+                : th.classList.contains("sort-asc") ? "asc" : null;
+        var dir = cur === "desc" ? "asc"
+                : cur === "asc" ? "desc"
+                : th.classList.contains("left") ? "asc" : "desc";
+        Array.prototype.forEach.call(head.cells, function (h) {
+          h.classList.remove("sort-asc", "sort-desc");
+        });
+        th.classList.add(dir === "asc" ? "sort-asc" : "sort-desc");
+        var body = table.tBodies[0];
+        var rows = Array.prototype.slice.call(body.rows).filter(function (r) {
+          return !r.querySelector("td.empty");
+        });
+        rows.sort(function (a, b) {
+          var x = val(a.cells[idx]), y = val(b.cells[idx]), c;
+          if (x.n !== null && y.n !== null) c = x.n - y.n;
+          else c = (x.s || "").localeCompare(y.s || "");
+          return dir === "asc" ? c : -c;
+        });
+        rows.forEach(function (r) { body.appendChild(r); });
+        var rk = 1;
+        rows.forEach(function (r) {
+          var c = r.querySelector("td.rank");
+          if (c) c.textContent = rk++;
+        });
+      });
+    });
+  });
+})();
+</script>
+</div>
+</body>
+</html>

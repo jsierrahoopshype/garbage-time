@@ -1,0 +1,76 @@
+name: Daily garbage-time update
+# Adds the current season's new games (update_data.py), rebuilds the pages
+# (build_pages.py) and commits them to main, which GitHub Pages publishes.
+# Runs at about 08:00 Madrid all year: GitHub cron is UTC, so there is one line
+# for summer time (06:07 UTC) and one for winter time (07:07 UTC); the "Madrid
+# 08:00" step lets only the right one through. No PC, no secrets.
+on:
+  schedule:
+    - cron: '7 6 * * *'
+    - cron: '7 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: garbage-time-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Madrid 08:00
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          off=$(TZ=Europe/Madrid date +%z)
+          go=no
+          if [ "$EVENT" != "schedule" ]; then go=yes
+          elif [ "$off" = "+0200" ] && [ "$CRON" = "7 6 * * *" ]; then go=yes
+          elif [ "$off" = "+0100" ] && [ "$CRON" = "7 7 * * *" ]; then go=yes
+          fi
+          echo "Madrid offset $off, cron '$CRON', run: $go"
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.go == 'yes'
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go == 'yes'
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install
+        if: steps.gate.outputs.go == 'yes'
+        run: pip install -r requirements.txt
+      - name: Add new games
+        if: steps.gate.outputs.go == 'yes'
+        run: python update_data.py
+      - name: Build pages
+        if: steps.gate.outputs.go == 'yes'
+        run: python build_pages.py
+      - name: Commit
+        id: commit
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          git config user.name "garbage-time-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data index.html p leaderboards sitemap.xml robots.txt
+          if git diff --cached --quiet; then echo "nothing new"; echo "pushed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "Daily update: games through $(python -c "import json;print(json.load(open('data/garbage_time_for_web.json'))['updated'])")"
+          ok=no
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then ok=yes; break; fi
+            sleep 10
+          done
+          [ "$ok" = yes ] || { echo "push failed"; exit 1; }
+          echo "pushed=yes" >> "$GITHUB_OUTPUT"
+      # The site is GitHub's branch deploy; ask for a build in case a push made
+      # with this workflow's token doesn't start one by itself.
+      - name: Request Pages build
+        if: steps.commit.outputs.pushed == 'yes'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

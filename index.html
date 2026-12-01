@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>NBA Garbage-Time Stats: Garbage-Time Leaders & Real vs Official | HoopsMatic</title>
-<meta name="description" content="Search any NBA player's real vs official production once garbage time is stripped out, plus garbage-time leaders for points, rebounds, assists, steals and blocks, 2016-17 to 2025-26." />
+<meta name="description" content="Search any NBA player's real vs official production once garbage time is stripped out, plus garbage-time leaders for points, rebounds, assists, steals and blocks, 2016-17 to 2026-27." />
 <link rel="canonical" href="https://hoopsmatic.com/garbage-time/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="HoopsMatic" />
@@ -32,8 +32,8 @@
   </div>
   <div class="subtitle">
     Official vs real production, once garbage minutes are stripped — search a player to
-    drill down, or browse the leaderboards. Seasons 2016-17 through 2025-26.
-    <span class="stamp" id="stamp"></span>
+    drill down, or browse the leaderboards. Seasons 2016-17 through 2026-27.
+    <span class="stamp" id="stamp">· Updated Nov. 30, 2026</span>
   </div>
 
   <div class="rule" id="rule"></div>
@@ -199,7 +199,8 @@ function init(data) {
 
   document.getElementById("rule").innerHTML =
     '<span class="lbl">Garbage time</span>' + escapeHtml(data.garbage_rule || "");
-  if (data.updated) {
+  // build_pages.py writes "· Updated <date>" into the HTML; fill it only if it is missing
+  if (data.updated && !document.getElementById("stamp").textContent.trim()) {
     const d = new Date(data.updated);
     document.getElementById("stamp").textContent =
       "· updated " + (isNaN(d) ? data.updated : d.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }));

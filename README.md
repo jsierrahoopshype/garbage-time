@@ -17,8 +17,15 @@ A single-page site that splits NBA box-score production into **official**, **rea
 
 ## Data
 
-Reads `data/garbage_time_for_web.json`, produced by an external pipeline. Every stat
-(except `gp`) is a `[official, real, garbage]` triple where `official = real + garbage`.
+Reads `data/garbage_time_for_web.json`. Every stat (except `gp`) is a
+`[official, real, garbage]` triple where `official = real + garbage`.
+
+Seasons through 2025-26 came from an external pipeline and are never recomputed.
+The current season is added game by game by `update_data.py` (same source: Ramiro
+Bentes' public play-by-play files; NBA.com's play-by-play bridges last night's games
+until his file has them), run daily at about 08:00 Madrid by
+`.github/workflows/update-data.yml`, which then runs `build_pages.py` and commits.
+The rule and the stat definitions are documented at the top of `update_data.py`.
 
 ## Deploying on GitHub Pages
 

@@ -306,14 +306,22 @@ def stat_obj(player, season):
     return player["career"] if season == "career" else player["seasons"].get(season)
 
 
-def build_slug_map(players):
+def build_slug_map(players, newest=None):
     counts = {}
     for p in players:
         counts[p["slug"]] = counts.get(p["slug"], 0) + 1
     dup = {s for s, n in counts.items() if n > 1}
+    # A newcomer (only the newest season) who shares a slug with exactly one
+    # established player must not move that player's page: the established one
+    # keeps the plain slug, the newcomer gets slug-id (December 2026).
+    est = {}
+    for p in players:
+        if p["slug"] in dup and any(s != newest for s in p["seasons"]):
+            est.setdefault(p["slug"], []).append(p["id"])
     slug_of = {}
     for p in players:
-        slug_of[p["id"]] = ("%s-%s" % (p["slug"], p["id"])) if p["slug"] in dup else p["slug"]
+        keep = len(est.get(p["slug"], [])) == 1 and est[p["slug"]][0] == p["id"]
+        slug_of[p["id"]] = ("%s-%s" % (p["slug"], p["id"])) if p["slug"] in dup and not keep else p["slug"]
     return slug_of
 
 
@@ -787,7 +795,7 @@ def render_full_board(board_key, season, players, slug_of, seasons, updated, dis
 def render_players_index(players, slug_of, gpct_by_id, updated):
     title = "All NBA Players — Garbage-Time Stats | HoopsMatic"
     desc = ("Browse garbage-time real-vs-official stats for every NBA player, %d in all, "
-            "seasons 2016-17 through 2025-26." % len(players))
+            "seasons %s through %s." % (len(players), SEASON_SPAN[0], SEASON_SPAN[1]))
     head = page_head(title, desc, "p/index.html")
     parts = [head]
     parts.append(nav_tabs("players"))
@@ -835,7 +843,7 @@ def render_leaderboards_index(players, slug_of, seasons, updated):
     title = "NBA Garbage-Time Leaderboards | HoopsMatic"
     desc = ("Garbage-time leaderboards: points, rebounds, assists, steals and blocks leaders, "
             "plus biggest droppers and stars in garbage time — career and every season from "
-            "2016-17 to 2025-26.")
+            "%s to %s." % SEASON_SPAN)
     parts = [page_head(title, desc, "leaderboards/index.html")]
     parts.append(nav_tabs("lb"))
     parts.append('<div class="hdr"><h1>Leaderboards</h1><span class="brand">HoopsMatic</span></div>')
@@ -931,6 +939,35 @@ def write_robots():
         f.write(body)
 
 
+# First and last season on the site, e.g. ("2016-17", "2026-27"); set in main().
+SEASON_SPAN = ("2016-17", "2025-26")
+
+MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.",
+          "Oct.", "Nov.", "Dec."]
+
+
+def ap_date(iso):
+    """2026-11-30 -> Nov. 30, 2026 (AP style)."""
+    d = datetime.strptime(iso[:10], "%Y-%m-%d").date()
+    return "%s %d, %d" % (MONTHS[d.month - 1], d.day, d.year)
+
+
+def update_index_html(updated):
+    """index.html is hand-written: refresh its season span and its 'Updated <date>'
+    stamp (plain text in the HTML, read by the HoopsMatic freshness check; the
+    script no longer overwrites it). Only these two bits change."""
+    path = os.path.join(HERE, "index.html")
+    with open(path, encoding="utf-8") as f:
+        page = f.read()
+    page = re.sub(r"2016-17 (to|through) \d{4}-\d{2}",
+                  lambda m: "%s %s %s" % (SEASON_SPAN[0], m.group(1), SEASON_SPAN[1]), page)
+    if updated:
+        page = re.sub(r'<span class="stamp" id="stamp">[^<]*</span>',
+                      '<span class="stamp" id="stamp">· Updated %s</span>' % ap_date(updated), page)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(page)
+
+
 def write(path, content):
     full = os.path.join(HERE, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -951,6 +988,11 @@ def main():
     except Exception:
         lastmod = date.today().isoformat()
 
+    global SEASON_SPAN
+    if seasons:
+        SEASON_SPAN = (min(seasons), max(seasons))
+    update_index_html(updated)
+
     FACE_STEM.update(load_face_stems())
     NBA_PHOTO.update(load_nba_photos(str(p["id"]) for p in players))
     # id -> stem for the players on the site, read by index.html (search + table)
@@ -960,7 +1002,7 @@ def main():
                    if str(p["id"]) in FACE_STEM}, f, separators=(",", ":"))
         f.write("\n")
 
-    slug_of = build_slug_map(players)
+    slug_of = build_slug_map(players, max(seasons) if seasons else None)
     neighbors_by_id, gpct_by_id = compute_neighbors(players)
 
     # full All-Star pool; each player page samples its own 6 (seeded by id)
