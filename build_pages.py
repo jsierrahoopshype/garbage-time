@@ -438,6 +438,15 @@ def season_tabs(stem, seasons, active_season):
     return '<div class="chips" style="margin:.6rem 0 1rem">' + "".join(chips) + "</div>"
 
 
+# Markers around a player page's "Similar garbage-time profiles" and "Suggested
+# NBA stars" blocks (other players' numbers, which change whenever those players
+# play). page_hash skips what is between them (December 2026).
+OTHERS_START = "<!--others-->"
+OTHERS_END = "<!--/others-->"
+OTHERS_BLOCK = re.compile(rb"<!--others-->.*?<!--/others-->\n?", re.S)
+OTHERS_MARKERS = re.compile(rb"<!--/?others-->\n")
+
+
 def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updated):
     name = player["name"]
     car = player["career"]
@@ -553,6 +562,9 @@ def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updat
                      % (rlabel, fmt_pct(r_off), fmt_pct(r_real), fmt_pct(r_gar)))
     parts.append("</tbody></table></div></div>")
 
+    # The two blocks below show other players' numbers only: OTHERS_START/END
+    # leave them out of the page's sitemap hash (page_hash).
+    parts.append(OTHERS_START)
     if neighbors:
         parts.append('<div class="section">')
         parts.append('<div class="section-head"><h2>Similar garbage-time profiles</h2></div>')
@@ -587,6 +599,7 @@ def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updat
                          % (slug_of[a["id"]], face(a), esc(a["name"]),
                             garbage_pct_color(share), share))
         parts.append("</div></div>")
+    parts.append(OTHERS_END)
 
     parts.append('<p style="margin:.2rem 0 1rem"><a class="chip" href="../index.html">'
                  '← Search other players</a></p>')
@@ -595,11 +608,26 @@ def render_player(player, slug, slug_of, neighbors, gpct_of, allstar_pool, updat
     return "\n".join(parts)
 
 
+# Minimum games per board. Career and finished seasons: MIN_GAMES (30). The season
+# in progress uses the prorated minimum update_data.py writes to the JSON
+# ("min_games": 30 scaled by the share of the regular season played), and its
+# boards say so in plain words (December 2026).
+SEASON_MIN = {}
+
+
+def min_games(season):
+    return SEASON_MIN.get(season, MIN_GAMES)
+
+
+def so_far(season):
+    return " so far this season" if season in SEASON_MIN else ""
+
+
 def leaderboard_rows(players, season):
     rows = []
     for p in players:
         o = stat_obj(p, season)
-        if not o or o["gp"] < MIN_GAMES:
+        if not o or o["gp"] < min_games(season):
             continue
         gp = o["gp"]
         rows.append({
@@ -619,7 +647,7 @@ def garbage_stat_rows(players, season, stat):
     rows = []
     for p in players:
         o = stat_obj(p, season)
-        if not o or o["gp"] < MIN_GAMES:
+        if not o or o["gp"] < min_games(season):
             continue
         gp = o["gp"]
         off = bucket(o, stat, 0)
@@ -671,6 +699,8 @@ def _stars_cols():
 
 def board_data(board_key, season, players):
     slabel = season_label(season)
+    MIN_GAMES = min_games(season)  # noqa: N806 (this board's minimum)
+    sofar = so_far(season)
     if board_key.startswith("garbage-"):
         stat = board_key.split("-", 1)[1]
         label, name, full = STAT_LABEL[stat], STAT_NAME[stat], STAT_FULL[stat]
@@ -678,14 +708,14 @@ def board_data(board_key, season, players):
         disp = "Garbage-Time %s" % name
         if rows:
             desc = ("NBA players ranked by garbage-time %s per game, %s. %s leads at %.2f garbage "
-                    "%s per game (%s total). Min %d games."
+                    "%s per game (%s total). Min %d games%s."
                     % (full, slabel, rows[0]["p"]["name"], rows[0]["gar_pg"], full,
-                       fmt_total(rows[0]["gar_tot"]), MIN_GAMES))
+                       fmt_total(rows[0]["gar_tot"]), MIN_GAMES, sofar))
         else:
-            desc = "NBA garbage-time %s leaderboard, %s. Min %d games." % (full, slabel, MIN_GAMES)
+            desc = "NBA garbage-time %s leaderboard, %s. Min %d games%s." % (full, slabel, MIN_GAMES, sofar)
         blurb = ("Players ranked by their garbage-time %s — production accrued once the game "
                  "was already decided." % full)
-        subtitle = "%s %s" % (esc(blurb), esc("Minimum %d games." % MIN_GAMES))
+        subtitle = "%s %s" % (esc(blurb), esc("Minimum %d games%s." % (MIN_GAMES, sofar)))
         title = "NBA %s — %s | HoopsMatic" % (disp, slabel)
         cols = _garbage_cols(label)
     else:
@@ -695,26 +725,26 @@ def board_data(board_key, season, players):
             rows = rows[:TOP_N]
             cols = _droppers_cols()
             disp = SCORING_TITLE[board_key]
-            note = "Minimum %d games." % MIN_GAMES
+            note = "Minimum %d games%s." % (MIN_GAMES, sofar)
             if rows:
                 desc = ("NBA players whose scoring drops most once garbage time is removed, %s. "
-                        "%s leads at %s real-minus-official PPG. Min %d games."
-                        % (slabel, rows[0]["p"]["name"], signed(rows[0]["d_ppg"]), MIN_GAMES))
+                        "%s leads at %s real-minus-official PPG. Min %d games%s."
+                        % (slabel, rows[0]["p"]["name"], signed(rows[0]["d_ppg"]), MIN_GAMES, sofar))
             else:
-                desc = "NBA garbage-time biggest droppers leaderboard, %s. Min %d games." % (slabel, MIN_GAMES)
+                desc = "NBA garbage-time biggest droppers leaderboard, %s. Min %d games%s." % (slabel, MIN_GAMES, sofar)
         else:
             rows = [r for r in rows if is_allstar(r["p"]["slug"])]
             rows.sort(key=lambda r: r["gar_pts"], reverse=True)
             rows = rows[:TOP_N]
             cols = _stars_cols()
             disp = SCORING_TITLE[board_key]
-            note = "Minimum %d games · 2017–2025 All-Star selections." % MIN_GAMES
+            note = "Minimum %d games%s · 2017–2025 All-Star selections." % (MIN_GAMES, sofar)
             if rows:
                 desc = ("NBA All-Stars (2017–2025 selections) ranked by garbage-time points, %s. "
-                        "%s tops it with %s garbage points. Min %d games."
-                        % (slabel, rows[0]["p"]["name"], fmt_total(rows[0]["gar_pts"]), MIN_GAMES))
+                        "%s tops it with %s garbage points. Min %d games%s."
+                        % (slabel, rows[0]["p"]["name"], fmt_total(rows[0]["gar_pts"]), MIN_GAMES, sofar))
             else:
-                desc = "NBA All-Star garbage-time leaderboard, %s. Min %d games." % (slabel, MIN_GAMES)
+                desc = "NBA All-Star garbage-time leaderboard, %s. Min %d games%s." % (slabel, MIN_GAMES, sofar)
         subtitle = "%s %s" % (esc(SCORING_BLURB[board_key]), esc(note))
         title = "NBA Garbage-Time %s — %s | HoopsMatic" % (disp, slabel)
 
@@ -890,9 +920,19 @@ FACE_MARKUP = re.compile(
     rb'<span class="hs(?: eimg)?"(?: data-ini="[^"]*")?>(?:<img [^>]*>|[^<]*)</span>')
 
 
-def page_hash(url):
+HASH_VERSION = 2  # 2: the page's own content only (no other players' blocks)
+
+
+def page_hash(url, version=HASH_VERSION):
+    """sha256 of the page without headshot markup and, from version 2, without
+    the blocks that only show other players' numbers. version 1 is the old
+    hash (those blocks included), used once to carry dates over (write_sitemap)."""
     with open(page_file_for(url), "rb") as f:
         data = f.read().replace(b"\r\n", b"\n")
+    if version >= 2:
+        data = OTHERS_BLOCK.sub(b"", data)
+    else:
+        data = OTHERS_MARKERS.sub(b"", data)
     return hashlib.sha256(FACE_MARKUP.sub(b"", data)).hexdigest()
 
 
@@ -915,13 +955,18 @@ def write_sitemap(urls, fallback_lastmod):
     for u in urls:
         h = page_hash(u)
         old = store.get(u)
+        if old and old.get("v", 1) < HASH_VERSION:
+            # first build with the new hash: same date if the page is unchanged
+            # by the old measure, so switching hashes moves no <lastmod> itself
+            if old.get("hash") == page_hash(u, old.get("v", 1)):
+                old = {"hash": h, "lastmod": old["lastmod"]}
         if old and old.get("hash") == h:
             lm = old["lastmod"]
         elif old:
             lm = today
         else:
             lm = committed.get(u) or fallback_lastmod or today
-        new_store[u] = {"hash": h, "lastmod": lm}
+        new_store[u] = {"hash": h, "lastmod": lm, "v": HASH_VERSION}
         lines.append("  <url><loc>%s</loc><lastmod>%s</lastmod></url>" % (esc(u), lm))
     lines.append("</urlset>\n")
     with open(os.path.join(HERE, "sitemap.xml"), "w", encoding="utf-8") as f:
@@ -992,6 +1037,7 @@ def main():
     if seasons:
         SEASON_SPAN = (min(seasons), max(seasons))
     update_index_html(updated)
+    SEASON_MIN.update(data.get("min_games") or {})
 
     FACE_STEM.update(load_face_stems())
     NBA_PHOTO.update(load_nba_photos(str(p["id"]) for p in players))

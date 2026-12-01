@@ -328,7 +328,10 @@ def season_totals(games):
     return out
 
 
-def merge_into_web(web, season, totals, names, newest):
+REGULAR_SEASON_GAMES = 1230  # 30 teams x 82 / 2
+
+
+def merge_into_web(web, season, totals, names, newest, games_of_season):
     if season not in web["seasons"]:
         web["seasons"].append(season)
     by_id = {p["id"]: p for p in web["players"]}
@@ -351,6 +354,14 @@ def merge_into_web(web, season, totals, names, newest):
         p["seasons"] = dict(sorted(p["seasons"].items(), reverse=True))
     if newest:
         web["updated"] = newest
+    # Leaderboard minimum while the regular season is in progress: 30 games scaled
+    # by the share of its 1,230 games played, rounded up (about 8 in early
+    # December). Gone once the regular season is complete: every board then uses 30.
+    reg = sum(1 for g in games_of_season.values() if g.get("t") == "regular")
+    if reg < REGULAR_SEASON_GAMES:
+        web["min_games"] = {season: max(1, min(30, -(-30 * reg // REGULAR_SEASON_GAMES)))}
+    else:
+        web.pop("min_games", None)
 
 
 def main():
@@ -408,7 +419,7 @@ def main():
 
     newest = max(g["d"] for g in games.values())
     save_games(season, games, names)
-    merge_into_web(web, season, season_totals(games), names, newest)
+    merge_into_web(web, season, season_totals(games), names, newest, games)
 
     # guard: no finished season may change
     for s, snap in frozen.items():

@@ -225,10 +225,19 @@ function init(data) {
 function wireControls() {
   document.getElementById("season").addEventListener("change", e => {
     state.season = e.target.value;
+    // The season in progress uses a prorated minimum (data.min_games, about 8 in
+    // early December, 30 by season's end); past seasons and Career keep 30.
+    // Only while the visitor hasn't typed a value of their own.
+    if (!state.minEdited) {
+      const mg = (state.data.min_games || {})[state.season];
+      state.minGames = mg != null ? mg : 30;
+      document.getElementById("minGames").value = state.minGames;
+    }
     renderAll();
   });
   document.getElementById("minGames").addEventListener("input", e => {
     state.minGames = Math.max(0, parseInt(e.target.value || "0", 10));
+    state.minEdited = true;
     renderLeaderboard();
   });
   setupSearch();
@@ -375,7 +384,9 @@ function leaderboardSpec(lb) {
 function renderLeaderboard() {
   const spec = leaderboardSpec(state.lb);
   document.getElementById("lbTitle").textContent = spec.title;
-  document.getElementById("lbDesc").textContent = spec.desc;
+  const soFar = (state.data.min_games || {})[state.season];
+  document.getElementById("lbDesc").textContent = spec.desc +
+    (soFar != null && state.minGames === soFar ? " Minimum " + soFar + " games so far this season." : "");
   document.getElementById("lbFull").href = lbPagePath();
 
   let rows = [];
