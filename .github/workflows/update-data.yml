@@ -2,17 +2,24 @@ name: Daily garbage-time update
 # Adds the current season's new games (update_data.py), refreshes teams and
 # rosters (update_teams.py), rebuilds the pages
 # (build_pages.py) and commits them to main, which GitHub Pages publishes.
-# Runs at about 08:00 Madrid all year: GitHub cron is UTC, so there is one line
-# for summer time (06:07 UTC) and one for winter time (07:07 UTC); the "Madrid
-# 08:00" step lets only the right one through. No PC, no secrets.
+# Runs at about 08:00 Madrid all year. GitHub cron is UTC and best-effort (it
+# dropped both 08:00 slots on Dec. 2, 2026), so there are backup slots until
+# about 10:40 Madrid. The "Madrid 08:00" step lets a scheduled run through only
+# between 08:00 and 10:59 Madrid and only if no update has succeeded yet that
+# Madrid day: one update a day, the first slot that fires. No PC, no secrets.
 on:
   schedule:
     - cron: '7 6 * * *'
     - cron: '7 7 * * *'
+    - cron: '37 7 * * *'
+    - cron: '7 8 * * *'
+    - cron: '37 8 * * *'
+    - cron: '7 9 * * *'
   workflow_dispatch:
 permissions:
   contents: write
   pages: write
+  actions: read
 concurrency:
   group: garbage-time-data
   cancel-in-progress: false
@@ -25,15 +32,31 @@ jobs:
         id: gate
         env:
           EVENT: ${{ github.event_name }}
-          CRON: ${{ github.event.schedule }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
         run: |
-          off=$(TZ=Europe/Madrid date +%z)
+          hour=$(TZ=Europe/Madrid date +%H)
+          day=$(TZ=Europe/Madrid date +%F)
           go=no
           if [ "$EVENT" != "schedule" ]; then go=yes
-          elif [ "$off" = "+0200" ] && [ "$CRON" = "7 6 * * *" ]; then go=yes
-          elif [ "$off" = "+0100" ] && [ "$CRON" = "7 7 * * *" ]; then go=yes
+          elif [ "$hour" -ge 8 ] && [ "$hour" -le 10 ]; then
+            # successful runs of this workflow that started this Madrid day (00:00 Madrid
+            # is 22:00 or 23:00 UTC the day before, so look back 26 hours and compare dates)
+            since=$(date -u -d '26 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+            # (a run this step let through: its "Add new games" step succeeded; runs this
+            # step stopped also end as "success", so they don't count)
+            done_today=0
+            for r in $(gh api "repos/$REPO/actions/workflows/update-data.yml/runs?status=success&created=>$since&per_page=50" \
+                --jq '.workflow_runs[] | select(.id != '"$RUN_ID"') | "\(.id),\(.created_at)"' || true); do
+              [ "$(TZ=Europe/Madrid date -d "${r#*,}" +%F)" = "$day" ] || continue
+              ran=$(gh api "repos/$REPO/actions/runs/${r%%,*}/jobs" \
+                --jq '[.jobs[].steps[] | select(.name == "Add new games" and .conclusion == "success")] | length' || echo 0)
+              [ "${ran:-0}" -gt 0 ] && done_today=$((done_today + 1))
+            done
+            [ "${done_today:-0}" -eq 0 ] && go=yes
           fi
-          echo "Madrid offset $off, cron '$CRON', run: $go"
+          echo "Madrid $day ${hour}h, event $EVENT, run: $go"
           echo "go=$go" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
         if: steps.gate.outputs.go == 'yes'
