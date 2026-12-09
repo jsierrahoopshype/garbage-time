@@ -23,8 +23,9 @@ Reads `data/garbage_time_for_web.json`. Every stat (except `gp`) is a
 Seasons through 2025-26 came from an external pipeline and are never recomputed.
 The current season is added game by game by `update_data.py` (same source: Ramiro
 Bentes' public play-by-play files; NBA.com's play-by-play bridges last night's games
-until his file has them), run daily at about 08:00 Madrid by
-`.github/workflows/update-data.yml`, which then runs `build_pages.py` and commits.
+until his file has them), run once a day from about 08:00 Madrid (first cron slot
+GitHub actually fires, up to midnight Madrid) by `.github/workflows/update-data.yml`,
+which then runs `build_pages.py` and commits. A failed download fails the run (red X).
 The rule and the stat definitions are documented at the top of `update_data.py`.
 
 ## Index keep rule (December 2026)

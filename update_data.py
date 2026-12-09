@@ -10,6 +10,9 @@ year the season ends). His current-season file lands around 11:40 UTC, after our
 08:00 Madrid run, so a final game it doesn't have yet is read from NBA.com's own
 play-by-play (cdn.nba.com, the feed his files are built from), with the same rule.
 The next run swaps in his version of that game as soon as his file has it.
+A failed download (his file or NBA.com) exits with an error, so the Actions run
+goes red instead of committing nothing. NBA.com games of the current ET day are
+skipped until the next day's run.
 
 GARBAGE-TIME RULE (reverse-engineered from the published JSON on 2026-12-01: this
 code reproduces every 2025-26 garbage-time number, all 582 players x 10 stats):
@@ -43,6 +46,7 @@ import time
 import unicodedata
 import urllib.error
 import urllib.request
+from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_PATH = os.path.join(HERE, "data", "garbage_time_for_web.json")
@@ -387,21 +391,29 @@ def main():
     games.update(ram)
     print("Ramiro: %d games of %s" % (len(ram), season))
 
-    # 2) NBA.com: final games his files don't have yet.
-    try:
-        finals = final_games(season)
-    except Exception as e:  # NBA.com down: Ramiro's games alone still update the site
-        print("NBA.com schedule unavailable (%s); Ramiro's games only" % e)
-        finals = []
+    # 2) NBA.com: final games his files don't have yet. A failed fetch stops the
+    # run with an error (red X in Actions) instead of quietly publishing nothing
+    # new; the workflow's next slot retries. Games of the current ET day are left
+    # for tomorrow's run, so the site never shows a half-played day.
+    finals = final_games(season)  # raises if cdn.nba.com is down
+    today_et = dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    finals = [(gid, d, k) for gid, d, k in finals if d and d < today_et]
+    # (early in a season his file may not exist yet and NBA.com carries it alone;
+    # 100+ finals without it means the download is broken, not late)
+    if not ram and sum(1 for _, _, k in finals if k == "regular") >= 100:
+        sys.exit("refusing to write: Ramiro's %s regular-season file is missing, but NBA.com "
+                 "has %d final games" % (season, len(finals)))
     missing = [(gid, d, k) for gid, d, k in finals if gid not in ram]
     added = 0
+    failed = []
     for gid, d, k in missing:
         if gid in games and games[gid].get("s") == "n":
             continue  # already read from NBA.com on an earlier run
         try:
             g, n = game_from_nbacom(gid, d, k)
         except Exception as e:
-            print("  %s: NBA.com failed (%s), skipped" % (gid, e))
+            print("  %s: NBA.com failed (%s)" % (gid, e))
+            failed.append(gid)
             continue
         if g:
             games[gid] = g
@@ -410,6 +422,8 @@ def main():
                 if nm:
                     names.setdefault(pid, nm)
     print("NBA.com: %d final games not in Ramiro's files, %d read now" % (len(missing), added))
+    if failed:
+        sys.exit("NBA.com play-by-play failed for %d game(s): %s" % (len(failed), ", ".join(failed)))
 
     if not games:
         print("No %s games yet; nothing to add." % season)
