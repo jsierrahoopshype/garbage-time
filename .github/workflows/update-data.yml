@@ -2,11 +2,15 @@ name: Daily garbage-time update
 # Adds the current season's new games (update_data.py), refreshes teams and
 # rosters (update_teams.py), rebuilds the pages
 # (build_pages.py) and commits them to main, which GitHub Pages publishes.
-# Runs at about 08:00 Madrid all year. GitHub cron is UTC and best-effort (it
-# dropped both 08:00 slots on Dec. 2, 2026), so there are backup slots until
-# about 10:40 Madrid. The "Madrid 08:00" step lets a scheduled run through only
-# between 08:00 and 10:59 Madrid and only if no update has succeeded yet that
-# Madrid day: one update a day, the first slot that fires. No PC, no secrets.
+# Runs from about 08:00 Madrid. GitHub cron is UTC and best-effort: in
+# December 2026 it fired these slots 8 to 15 hours late almost every day, so
+# there are slots across the whole day. The "Madrid 08:00" step lets a scheduled
+# run through any time from 08:00 to midnight Madrid, but only if no update has
+# succeeded yet that Madrid day: one update a day, the first slot that fires.
+# (Until Dec. 9, 2026 the window closed at 10:59, so every late run was skipped
+# and the site stopped at Dec. 2.) update_data.py ignores NBA.com games of the
+# current ET day, so an evening run never publishes a half-played day.
+# A failed download fails the run (red X) and the next slot retries. No secrets.
 on:
   schedule:
     - cron: '7 6 * * *'
@@ -15,6 +19,11 @@ on:
     - cron: '7 8 * * *'
     - cron: '37 8 * * *'
     - cron: '7 9 * * *'
+    - cron: '7 11 * * *'
+    - cron: '7 13 * * *'
+    - cron: '7 15 * * *'
+    - cron: '7 17 * * *'
+    - cron: '7 19 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -40,7 +49,7 @@ jobs:
           day=$(TZ=Europe/Madrid date +%F)
           go=no
           if [ "$EVENT" != "schedule" ]; then go=yes
-          elif [ "$hour" -ge 8 ] && [ "$hour" -le 10 ]; then
+          elif [ "$((10#$hour))" -ge 8 ]; then
             # successful runs of this workflow that started this Madrid day (00:00 Madrid
             # is 22:00 or 23:00 UTC the day before, so look back 26 hours and compare dates)
             since=$(date -u -d '26 hours ago' +%Y-%m-%dT%H:%M:%SZ)
