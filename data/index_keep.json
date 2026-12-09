@@ -1,7 +1,7 @@
 {
  "_about": "Index keep rule per player page (build_pages.py): kept pages are in the sitemap; the rest carry noindex, follow. Reasons: visits (1+ visit), all-star, roster (NBA roster this season).",
- "kept": 680,
- "pruned": 849,
+ "kept": 683,
+ "pruned": 850,
  "pages": [
   {
    "url": "https://hoopsmatic.com/garbage-time/p/a-j-lawson.html",
@@ -2279,6 +2279,11 @@
    "reason": "none"
   },
   {
+   "url": "https://hoopsmatic.com/garbage-time/p/ernest-udeh-jr.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
    "url": "https://hoopsmatic.com/garbage-time/p/ersan-ilyasova.html",
    "kept": false,
    "reason": "none"
@@ -4419,6 +4424,11 @@
    "reason": "roster"
   },
   {
+   "url": "https://hoopsmatic.com/garbage-time/p/khalifa-diop.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
    "url": "https://hoopsmatic.com/garbage-time/p/khaman-maluach.html",
    "kept": true,
    "reason": "visits+roster"
@@ -6135,8 +6145,8 @@
   },
   {
    "url": "https://hoopsmatic.com/garbage-time/p/reece-beekman.html",
-   "kept": true,
-   "reason": "roster"
+   "kept": false,
+   "reason": "none"
   },
   {
    "url": "https://hoopsmatic.com/garbage-time/p/reed-sheppard.html",
@@ -7154,6 +7164,11 @@
    "reason": "none"
   },
   {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyler-bilodeau.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
    "url": "https://hoopsmatic.com/garbage-time/p/tyler-burton.html",
    "kept": true,
    "reason": "visits"
@@ -7597,6 +7612,11 @@
    "url": "https://hoopsmatic.com/garbage-time/p/zach-randolph.html",
    "kept": false,
    "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/zack-austin.html",
+   "kept": true,
+   "reason": "roster"
   },
   {
    "url": "https://hoopsmatic.com/garbage-time/p/zavier-simpson.html",
