@@ -1,7 +1,7 @@
 {
  "_about": "Index keep rule per player page (build_pages.py): kept pages are in the sitemap; the rest carry noindex, follow. Reasons: visits (1+ visit), all-star, roster (NBA roster this season).",
- "kept": 683,
- "pruned": 850,
+ "kept": 684,
+ "pruned": 849,
  "pages": [
   {
    "url": "https://hoopsmatic.com/garbage-time/p/a-j-lawson.html",
@@ -2055,8 +2055,8 @@
   },
   {
    "url": "https://hoopsmatic.com/garbage-time/p/drew-peterson.html",
-   "kept": false,
-   "reason": "none"
+   "kept": true,
+   "reason": "roster"
   },
   {
    "url": "https://hoopsmatic.com/garbage-time/p/drew-timme.html",
