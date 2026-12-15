@@ -1,6 +1,6 @@
 {
  "_about": "Index keep rule per player page (build_pages.py): kept pages are in the sitemap; the rest carry noindex, follow. Reasons: visits (1+ visit), all-star, roster (NBA roster this season).",
- "kept": 684,
+ "kept": 686,
  "pruned": 849,
  "pages": [
   {
@@ -1959,6 +1959,11 @@
    "reason": "none"
   },
   {
+   "url": "https://hoopsmatic.com/garbage-time/p/dillon-mitchell.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
    "url": "https://hoopsmatic.com/garbage-time/p/dion-waiters.html",
    "kept": true,
    "reason": "visits"
@@ -3710,6 +3715,11 @@
   },
   {
    "url": "https://hoopsmatic.com/garbage-time/p/john-tonje.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/john-ukomadu.html",
    "kept": true,
    "reason": "roster"
   },
