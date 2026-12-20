@@ -1,6 +1,6 @@
 {
  "_about": "Players on an NBA roster now (NBA.com player index). Written by update_teams.py; read by build_pages.py's index keep rule.",
- "fetched": "2026-12-17",
+ "fetched": "2026-12-20",
  "players": {
   "1626145": "DEN",
   "1626157": "NYK",
@@ -277,7 +277,6 @@
   "1641747": "DEN",
   "1641750": "CHA",
   "1641751": "LAL",
-  "1641755": "TOR",
   "1641757": "LAC",
   "1641759": "BOS",
   "1641761": "BKN",
@@ -361,6 +360,7 @@
   "1642502": "GSW",
   "1642504": "MIL",
   "1642578": "WAS",
+  "1642615": "TOR",
   "1642843": "DAL",
   "1642844": "SAS",
   "1642845": "PHI",
