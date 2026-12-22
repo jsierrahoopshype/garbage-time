@@ -1,6 +1,6 @@
 {
  "_about": "Index keep rule per player page (build_pages.py): kept pages are in the sitemap; the rest carry noindex, follow. Reasons: visits (1+ visit), all-star, roster (NBA roster this season).",
- "kept": 685,
+ "kept": 686,
  "pruned": 850,
  "pages": [
   {
@@ -2917,6 +2917,11 @@
    "url": "https://hoopsmatic.com/garbage-time/p/jacob-wiley.html",
    "kept": false,
    "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/jaden-akins.html",
+   "kept": true,
+   "reason": "roster"
   },
   {
    "url": "https://hoopsmatic.com/garbage-time/p/jaden-bradley.html",
