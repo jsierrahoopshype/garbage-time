@@ -2,8 +2,8 @@
  "_about": "Content hash and <lastmod> per sitemap URL. Written by build_pages.py; commit it with sitemap.xml.",
  "urls": {
   "https://hoopsmatic.com/garbage-time/": {
-   "hash": "ee93e34efa4ec2ed7df12004f9dc2b2792df333df697e21f1a418c904a0c8c91",
-   "lastmod": "2026-12-23",
+   "hash": "3b93e44759b115593d8a2239d5169f0407a5dc81f9aff191e2ac956a3222b2b7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/biggest-droppers-2016-17.html": {
@@ -57,13 +57,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/biggest-droppers-2026-27.html": {
-   "hash": "6671856e01ae9b42775fe4b20b0fd27213240363b0f492aeb8ef98e8949d6cae",
-   "lastmod": "2026-12-23",
+   "hash": "858ddefea0e28a2ff9ec702bf6c50eea476e50726ed111a3bf46e30ae8943366",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/biggest-droppers-career.html": {
-   "hash": "c029a1dc240dbc6c772396217f23b3facb67a3edcfdc26afc8190a228cffda63",
-   "lastmod": "2026-12-23",
+   "hash": "4c3e6b0192b611ab07c81addf2fa617fd1afe28abee85d923fa371fade996265",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-ast-2016-17.html": {
@@ -117,13 +117,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-ast-2026-27.html": {
-   "hash": "2d40db4e53015bd8a9e6ec43e2f6b5245c2b02140d8cc23108e84cfc6e142a00",
-   "lastmod": "2026-12-23",
+   "hash": "2f0b8a6c905ef79e1a7b7eb60ea3de3c2001331780692139432b31bfbad09afe",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-ast-career.html": {
-   "hash": "2e136aaea33d5d50b203a508253dac30c42095ca991a6fa9909e107845b4c31e",
-   "lastmod": "2026-12-23",
+   "hash": "96ce208f46ac736453b9aaad2bd5d1b8985d02ecb1f0c657e4ee6c588be8971c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-blk-2016-17.html": {
@@ -177,13 +177,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-blk-2026-27.html": {
-   "hash": "916df7ffc8f6242e897e140dc5d0bb136804a665b44f85d3c16f42bc54966749",
-   "lastmod": "2026-12-23",
+   "hash": "843059c0322fc9d0e8a5703c8786dc9dc1918d547ba99790f48d616174310b5e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-blk-career.html": {
-   "hash": "ae150ee8ce9e5db744130ca1fd57f8478bc9571a2148884c20c207bdd527d9c9",
-   "lastmod": "2026-12-23",
+   "hash": "94f50a16dfe28ec8883ac5926b6b62e010bdbcd83aaa4439724d2b31597b5c56",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-pts-2016-17.html": {
@@ -237,13 +237,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-pts-2026-27.html": {
-   "hash": "28efed54a5b7dc08632170114c07bcb11083e2ee4616097cf9ed1bbdcf05cf62",
-   "lastmod": "2026-12-23",
+   "hash": "d8051ce9733dffb619fa94861e84aefb431c6b5f649f2f404be3c29bed503c2b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-pts-career.html": {
-   "hash": "9753773236561bf687a97cdcd97073a886cd134795dd2682b543e92962a08ab2",
-   "lastmod": "2026-12-23",
+   "hash": "ded6a2fb0e31e4eee654cffa0971e049c59c0f9266fb9f5be0869c2804c4487e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-reb-2016-17.html": {
@@ -297,13 +297,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-reb-2026-27.html": {
-   "hash": "d7e2902f8d1d665f83b796a257d472455d93b60467e60e6843f7ffaed554a111",
-   "lastmod": "2026-12-23",
+   "hash": "d4c94d5afce465b5c055b3bc912fffd9fa78139bb9f7475ee4f5f5dc4ece8d5a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-reb-career.html": {
-   "hash": "495059802af8b5f424d97fe3fbc67db1a42539becdeb583a346556bf9a60c0b4",
-   "lastmod": "2026-12-23",
+   "hash": "46b570e5179bba290438ee7896803703f8faf07caa0d0d4a1a359551834b03ab",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-stl-2016-17.html": {
@@ -357,18 +357,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-stl-2026-27.html": {
-   "hash": "f4bf9652c38224356cd3603c602949becda2bc091be04eb597370f8cafb6d5f6",
-   "lastmod": "2026-12-23",
+   "hash": "7d3c3e50458695574aa2cb40ea57686bf7e533b7f3358ed380753f69ef26f038",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/garbage-stl-career.html": {
-   "hash": "5e52d3787109e02c8aeaf1b390d248058a4052d596e5322a7b3898bfee1db817",
-   "lastmod": "2026-12-23",
+   "hash": "b1d778007f20c86df5bbca41101fbefbe41bd4aa43d9992f0af64b0cf73372b9",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/index.html": {
-   "hash": "8a08b379098acc6359a77ecdf475a9c9b51dca13c880ceeef74eabaac92acefd",
-   "lastmod": "2026-12-23",
+   "hash": "2f0e929cc42c976eefa42945e01f461f2d4bbc5d1d3263e8d2bb663da836728e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/star-stat-padders-2016-17.html": {
@@ -422,18 +422,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/star-stat-padders-2026-27.html": {
-   "hash": "84c22f9901de7ed7a66f0e9f37bd5377ce0ecf15ea36d5ef77a1699a229f920a",
-   "lastmod": "2026-12-23",
+   "hash": "34a62863bbed65864cbf747838ea8150a6d63078cc087b610bd46b8e2b771281",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/leaderboards/star-stat-padders-career.html": {
-   "hash": "538d179c547beb7cf565e57432f8c77a24125bed2bcb75fb3e481a1753d44523",
-   "lastmod": "2026-12-23",
+   "hash": "098508e36c6734ec193aaffa999989db263ab91f8832e33a85e963b893cae65f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/aaron-gordon.html": {
-   "hash": "c816bbd982be05f5d08719e524fccfbc81227ec476d1ba398c96ca3027d1b4f0",
-   "lastmod": "2026-12-22",
+   "hash": "780d361ae8b74e1c45475233a770aab51e28ccb344674b891d50c0c506d2b71c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/aaron-jackson.html": {
@@ -442,8 +442,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/aaron-nesmith.html": {
-   "hash": "c13fbb1aa5e2d2a1a2d94e57e6d81ede5bba0c70ef59ee9e8c4edc4506a74ddc",
-   "lastmod": "2026-12-22",
+   "hash": "e6789c5c22dd64d651566660288d888b68c66694386e082ef1ce028195090542",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/aaron-wiggins.html": {
@@ -457,18 +457,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ace-bailey.html": {
-   "hash": "a938397d9d478b8f68c06199cb9520ac20e49e6e05ff89eea54f724d124ee214",
-   "lastmod": "2026-12-21",
+   "hash": "71490dcc68f32cba474573c76d777c693502cea59312ae2c100e86c6e96725db",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/aday-mara.html": {
-   "hash": "288c5e1e45632e4515333468818b9b2641cc9aceb3cd3f38dd8693a76b924b90",
-   "lastmod": "2026-12-23",
+   "hash": "5d41387a7282451a51dba1a7a0c4e18b8a553a3ab75b5fb09e0afdaf8b5be067",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/adem-bona.html": {
-   "hash": "ffc24904b85139ecbbc577ac8a6adb92c41116a5f845395ef18f808f34a2a3b3",
-   "lastmod": "2026-12-22",
+   "hash": "d8023895984edc73a8c6395555ded5f2ca1d8e9251f25e2e556e41a452c6826b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/admiral-schofield.html": {
@@ -477,18 +477,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/adou-thiero.html": {
-   "hash": "9aee371d9b5cfeb0ca397de1129c9ceab12d05d23376764483fb58c8e12cf856",
-   "lastmod": "2026-12-19",
+   "hash": "9a8602ecb9ca2b0c2d11d22cac446981ee7245e7eb8ea78e31b3640831d4a0ca",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/aj-dybantsa.html": {
-   "hash": "38a5ad58381dc288eb3ac19928341fb25e8895404c21e1850e123b445832e57b",
-   "lastmod": "2026-12-23",
+   "hash": "562739a8c60b812cc912f4de904c367207564d34089b9d34c061bcfdc692edcb",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/aj-green.html": {
-   "hash": "35feeba2598e9190c0af3dbb56dd60f87ace5227963a71f37e5e3297371a3320",
-   "lastmod": "2026-12-22",
+   "hash": "0497381d09257bb203b89beadf492ed0cbf3cae80844353d18522e35776a6d88",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/aj-johnson.html": {
@@ -507,8 +507,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/al-horford.html": {
-   "hash": "ca0801ed8cdf79b1f2345beb9b560d10e2133f49f7c3212e743c6f612e895a55",
-   "lastmod": "2026-12-21",
+   "hash": "14cde90ab333a39712904e9cff45848878b3c95ca02ae1dd47b8895ee1e01347",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/alex-caruso.html": {
@@ -532,8 +532,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/alex-sarr.html": {
-   "hash": "06eb9abfb24c29a8a373dea99a072a901183b6902f559f66ae51f6136cca87ec",
-   "lastmod": "2026-12-23",
+   "hash": "1d2b96e10919926290013ac8ae31619d1bd39c167fc24e776bb1312dfdb5a9e2",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/alfonzo-mckinnie.html": {
@@ -542,23 +542,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/alijah-martin.html": {
-   "hash": "06004d19a373b281a41779c9b3f10f67baf6b095fb49fa83c562ef942ea61202",
-   "lastmod": "2026-12-23",
+   "hash": "d2d98288361348635090a545a3a36760b610ff7423d7ea3cc9d184576ee6cfa6",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/allen-graves.html": {
-   "hash": "283207337cb78db2db713891cb661484d1a766a22cea24593443525c6e321b10",
-   "lastmod": "2026-12-23",
+   "hash": "fcf6ff7ec5dc0e57735d0adcb6a47a1324050d5849c827426549564a1d3d3478",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/alperen-sengun.html": {
-   "hash": "a2e402e064a231088059bd9de496780c0630dba7998459160ee03ed30e112cfd",
-   "lastmod": "2026-12-21",
+   "hash": "3c42e7a684794a3f0e0a9339a091856bdf56544c79dae3c5abb744422a025740",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/alpha-diallo.html": {
-   "hash": "820c7fce6ad574ab02de99d760db50869f0f82defd1c49962c68b26e88d3cffd",
-   "lastmod": "2026-12-22",
+   "hash": "7b9982de6dcef1c8304bd0faf4c29657a394572e1384fa4f59d90059d3fbe40c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/amari-williams.html": {
@@ -567,8 +567,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/amen-thompson.html": {
-   "hash": "f5471ff0377bcbd8cd4e50a3dcf87fc0310ec3bcf6c3889b8df928be49b10864",
-   "lastmod": "2026-12-21",
+   "hash": "a4aab4f604e2628d5cc3b657848b674f06fe93c7f7f955cb41158c4876c30e02",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/amida-brimah.html": {
@@ -592,8 +592,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/andrew-nembhard.html": {
-   "hash": "ee0686a3ea0eec344a4c21d26753732eb5b315bed830a7a8d7418c2283181fda",
-   "lastmod": "2026-12-22",
+   "hash": "991a7b0dac2d83d590cf6c084baf9e0028b5c0df360e451621a1b01bcf954f8b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/andrew-nicholson.html": {
@@ -602,18 +602,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/andrew-wiggins.html": {
-   "hash": "131e79954eec9752048ddf53e27ea3bb108640b4fa147a684fe322bf26aabde0",
-   "lastmod": "2026-12-22",
+   "hash": "acfb0ac30e04ff8cd6a06ffb2c86719b7c382b860cb1619d6959583f47f9f7f0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/anfernee-simons.html": {
-   "hash": "d40e6e08ce7d5c2d45813da22b34e43f4c503228e85b37ce559ea48f165bf4e3",
-   "lastmod": "2026-12-22",
+   "hash": "8ff068e08f2d0d74d9df51db83fda6ef8d0df402d5f005c39fce3828e732c86f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/anthony-black.html": {
-   "hash": "dca80919f5a7b8bb64f83131f08257c2b966199c21ccd91b0f2ccd3e8d6f1476",
-   "lastmod": "2026-12-22",
+   "hash": "a767912a3e1cac5114e06556f5b276def1de663780eca7c22321acfa5608d79f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/anthony-davis.html": {
@@ -667,33 +667,33 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ausar-thompson.html": {
-   "hash": "ae1e975f2061726a3e6d5e709b443bba3bfb7b43713dbeac1f7daf6b0dfa0cc1",
-   "lastmod": "2026-12-23",
+   "hash": "dfe2e3f3f6082c70a7052a8db5971fbdd973efa1c8ef232de4ab0e09f338bbe2",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/austin-reaves.html": {
-   "hash": "e0ccd766018aa091841c385ba855503092d313d2c9adef0b1de96a2eea392411",
-   "lastmod": "2026-12-22",
+   "hash": "686910ae7138c4733abef7fdc56c988b0cc5125ad51f2a47b67fdb17c221a00d",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ayo-dosunmu.html": {
-   "hash": "b781dd910372f15be6095f2dfe8c2bf3db50c49273a41ae92a8e95380010c8da",
-   "lastmod": "2026-12-22",
+   "hash": "d032d8b5c072b2db2d6e6c9986a503f3536b3d62bc2da86688e765e82cce3d3c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/baba-miller.html": {
-   "hash": "41312c4a43d727e389d5d64b9e35a5b142b87a6cc658f9ed07517cdad766720c",
-   "lastmod": "2026-12-22",
+   "hash": "f233728bd01e838a411ac22b74865b85762e59336a53171c62d9def6c9fdd901",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bam-adebayo.html": {
-   "hash": "5301d880962d535724ba73539e6f3a35505a93ac9f8145d9885a88898e922eb7",
-   "lastmod": "2026-12-22",
+   "hash": "92a3f066ba0cab7a6193389caf3c0522acda1f64016e87cd674d65414855cdf3",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/baylor-scheierman.html": {
-   "hash": "94afc896d1b739b4e6e05ba5c40d304a9d9727965e50e55d11784f0f483a2417",
-   "lastmod": "2026-12-21",
+   "hash": "6ea3f556cf00c665e112e52aa582c32a866d3ad6cc3f0fd5d2b70107e9d7d542",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ben-saraf.html": {
@@ -717,8 +717,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bennett-stirtz.html": {
-   "hash": "9138d07dd592692bb3723a50c69f716528b0c5611c1a8bd90d35f59329dd1123",
-   "lastmod": "2026-12-23",
+   "hash": "ec480daf6a5de04a3d8311d786f8ffecf296937d20ba6d1935fecf9352a9cf31",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/beno-udrih.html": {
@@ -727,8 +727,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bilal-coulibaly.html": {
-   "hash": "8ad68c493b62df2fd0017adcb7d7c2687c7ad1f5ef6247cb4e0eccc0a6c9958b",
-   "lastmod": "2026-12-23",
+   "hash": "af059ede2b02fd3141d2865cef44e2364e2f962a4f81b44374624570599e4fe3",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/blake-griffin.html": {
@@ -737,23 +737,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/blake-wesley.html": {
-   "hash": "6d8b40bce43756b960640446f38ce3d5c92cec4d10e8c17a1d985c1625a92caf",
-   "lastmod": "2026-12-22",
+   "hash": "b38c123aa66d80ef38c20b12238a5bd9b8687fa9ef0041546fea58e3f77e4a68",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bobby-portis.html": {
-   "hash": "309b1cee2983e611f05e90c28826ed4722e37310e4411291ef584abd569fede0",
-   "lastmod": "2026-12-22",
+   "hash": "7557222a33b1526bf649f37c928fc07e1ea7f03f4692ab2b8c8ab0e53762a613",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bogdan-bogdanovic.html": {
-   "hash": "b5db087057a897d0420d23c3fab5536244091d775f7705ba191a7b4d1591ea3a",
-   "lastmod": "2026-12-17",
+   "hash": "062b2573ac79c1552aa27a578296c47ad071146e69b1a61349f7cb35b376ab40",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bogoljub-markovic.html": {
-   "hash": "6b68c7909d70827a78cf7f850ff6eb63aefbdccb7e10a4e85f7e16530f8236e8",
-   "lastmod": "2026-12-22",
+   "hash": "534f033e3d9220d7cc146cf77c52438341079c733232167595ca1b1793e34b94",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bol-bol.html": {
@@ -762,8 +762,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bones-hyland.html": {
-   "hash": "421a2db9bada1946fbccb0f18db7f4c5576842d17ad0d8ca5ece22502894acec",
-   "lastmod": "2026-12-19",
+   "hash": "8ce5467cfc71720d82f7cb4d94289ecb343e53f1a866a3b7541a6c20946de22f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/braden-smith.html": {
@@ -782,8 +782,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/brandin-podziemski.html": {
-   "hash": "6d96765aa80c5be2cb06f5040c355fdd02f1eb1d78a8095264ab00d3149f4fb0",
-   "lastmod": "2026-12-23",
+   "hash": "917877246e8aeb048f3fac821742437a95fb87fab66b324b30f79c8a61a8d217",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/brandon-goodwin.html": {
@@ -792,18 +792,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/brandon-ingram.html": {
-   "hash": "c4a310d0af589325531cd2996c8715dfe66ee0bac55ba15f710ad6000016a64b",
-   "lastmod": "2026-12-22",
+   "hash": "ec18d51f6fad9e03ba855c11e1c9f88904394cd01a8eb65269b4f89e0ae38e8a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/brandon-miller.html": {
-   "hash": "da080c1e9d7054eb1f4233c035399c0b771f1958f1035d2e07bf2da29488b67f",
-   "lastmod": "2026-12-22",
+   "hash": "1f88b0562174b83a5c03bb837e48239ff90ce1dc696ca766e5f45bbe94ac5ea2",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/brandon-williams.html": {
-   "hash": "cd9ccf913811cb7153e90505fcf7609df4c4bc3e4d36aecf97257b5958df8cb6",
-   "lastmod": "2026-12-23",
+   "hash": "940415fe43baad2631a7130083a6f5f3b956dc23526673c6796beff73c4b68db",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/braxton-key.html": {
@@ -812,8 +812,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/brayden-burries.html": {
-   "hash": "62978b8e67eb7e01159d176db7e7f48d550e68192e4a332db25fa1994591ebcc",
-   "lastmod": "2026-12-22",
+   "hash": "4b6d2f04b38d051b2a219ccd237e355d1e0caae6bac115353616d873adb1e785",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/brice-johnson.html": {
@@ -822,8 +822,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/brice-sensabaugh.html": {
-   "hash": "773971f47268391c511a3e7778f4f102eb7747924b2ce4c63639d3ef6120611e",
-   "lastmod": "2026-12-21",
+   "hash": "edd93c11759accab442ab334d92ae7d6a1fcbabbd0fabac1dfee6ac0f2f09eea",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bronny-james.html": {
@@ -832,8 +832,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/brook-lopez.html": {
-   "hash": "25251123742a460ffd91ee97f7364da7a53b2e75d4c1ec5cc683d8b85b67755d",
-   "lastmod": "2026-12-22",
+   "hash": "f2a4bb2ab743897fc7231359fd573c96e6a6fa442c8eadfda7b962e732ad55c0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/brooks-barnhizer.html": {
@@ -842,8 +842,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bruce-thornton.html": {
-   "hash": "189f310b4945ca4956adcd2470d9d3ac8a9c8682c585268ddc8921fc9f977bae",
-   "lastmod": "2026-12-17",
+   "hash": "e0cca7a4eec5227b56613eb3ce5f5030fecf67d346f1afd8c0c2d4e1f9b6ecb1",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bryce-hopkins.html": {
@@ -852,18 +852,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bryce-mcgowens.html": {
-   "hash": "94a5d7c2d83c8b8b3a614bf87e84ff7b879994564e126fdc68692d6ccab0a06f",
-   "lastmod": "2026-12-22",
+   "hash": "b18c357a44986be0a0ebd7395c23e155d28916ba8f85168f73939bb8c159b6db",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/bub-carrington.html": {
-   "hash": "6cdecf9a8bf42d49e947a2ac2dd477ab150bcf1e00172bf3ca7c90833e90578b",
-   "lastmod": "2026-12-23",
+   "hash": "22aafecb5e309243fde0aadc3943a978c84498e8d5ab76b8183af1b502f07ca1",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/buddy-hield.html": {
-   "hash": "8e56cc7af7c8b289ef7a1fc3afea8a285108c4cafa7006aa422b5ed4edd850fa",
-   "lastmod": "2026-12-22",
+   "hash": "bf9c06e93d2c29332f222f16c15f51bb4901424330d9a6f59b9da98e4303f87b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/c-j-watson.html": {
@@ -882,8 +882,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/caleb-martin.html": {
-   "hash": "00c1b17a10782ebfde56a9b3fe09f755f4115efde45c936334ffccda59b14de6",
-   "lastmod": "2026-12-23",
+   "hash": "9d939cada8ed400abc7f7b01da7024c0582d00f6c43ee37a1205e068f5d637f3",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/caleb-wilson.html": {
@@ -892,18 +892,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cam-christie.html": {
-   "hash": "122dd07f587ffce9ca6bc862033ee3caa381a3c99ac72132806cd07a8d23c282",
-   "lastmod": "2026-12-22",
+   "hash": "426b97f3466d856b15f54982d9cfd66ee5b7eec8ef208c912038258a919053f7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cam-spencer.html": {
-   "hash": "6eb309d1d813e0b0800f74f00005fde148ad01548d43946548b3532aad80b9a3",
-   "lastmod": "2026-12-22",
+   "hash": "620d23a791fba2128d2052eb0f7cf0fc1f2bf5b1fa72b0acc6ff45e503750c78",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cam-thomas.html": {
-   "hash": "8bc4768b0e51d822f2f1aa5dde822ebe180ab59ed32e5219e4a3df809dcfe36b",
-   "lastmod": "2026-12-21",
+   "hash": "9575d6cf8d0f09a7e6e14864f57838d71ea6643a890f27324c35b98fafcf93b0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cam-whitmore.html": {
@@ -912,18 +912,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cameron-boozer.html": {
-   "hash": "80f7538a10c8f263e0a5bd052643eeed4b415e56e13fca74f6268c699ff9455b",
-   "lastmod": "2026-12-22",
+   "hash": "a24717eea3adfeba0b425502d8c09ade9eca8e86d68edc8f77e1e93c0cca586f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cameron-carr.html": {
-   "hash": "04914fb1e6f2128b4a42b178563809fc9ed9bc1e2379b5aa47ee95f915fce577",
-   "lastmod": "2026-12-20",
+   "hash": "c0e8af7eced8054cc7cf714b5986176f07a5090ed80e13c739926f4ebba62f36",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cameron-johnson.html": {
-   "hash": "afa25ee094eb7bdf9e63a1ac0832ca037d5e3d3bc59269b07db611b408aad88a",
-   "lastmod": "2026-12-22",
+   "hash": "1e8e3507e9550b99452443280db6f39fb18f02680476c625091d7e02a797b601",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/caris-levert.html": {
@@ -942,8 +942,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/carter-bryant.html": {
-   "hash": "f4eb404f90bbe1fa640e979b1126bab4da4834b583a6dc92f63dd79eca6f6017",
-   "lastmod": "2026-12-22",
+   "hash": "613a8c513250b23732427d3d46b64e59d888e11a7e46d4a89b00803431f47332",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cason-wallace.html": {
@@ -957,8 +957,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cedric-coward.html": {
-   "hash": "de9aef979824ebcb9f166148cb390276b67c1ff74cc8c6a0f56069f6748075e5",
-   "lastmod": "2026-12-22",
+   "hash": "0f05a3d102c8c9e1b02ead743510e531b345b228475b7655a14b1d048dc420d2",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/chaney-johnson.html": {
@@ -967,8 +967,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/charles-bassey.html": {
-   "hash": "fad48f8863513e7cb1fb9ebd93c084864c0614a5b5d9360bbe53050b443a02cc",
-   "lastmod": "2026-12-23",
+   "hash": "4e3a222df71dc78c4c644b405947bd1abf9445cba14dd8c40b7368283035da45",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/charlie-brown-jr.html": {
@@ -977,8 +977,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/chaz-lanier.html": {
-   "hash": "e87e30fac6a2c7f6fd2f8d0f39aecac0cb7e1255bb791af474143ec5c710d816",
-   "lastmod": "2026-12-19",
+   "hash": "57e1b9147fd16fd1233a4409d1f3e6558aae285ea354bf73fafbef4dd9ee015d",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/chet-holmgren.html": {
@@ -1012,13 +1012,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/christian-anderson.html": {
-   "hash": "3f3cdfd7bf34443ffa630ec7e6a6776c29897f4b2fe7bfe2daed981707d51628",
-   "lastmod": "2026-12-22",
+   "hash": "77b6dfe6351b7b5a0dcacf3e1b1a906c4e36bca61c125ae573c7f93608b6dd9d",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/christian-braun.html": {
-   "hash": "b4c7b4f6894f6cc242747eb2a78e43a3e68c2746928a7b3bf9f95f6f6813f3e6",
-   "lastmod": "2026-12-22",
+   "hash": "bc6b1db048460bed627712f46aa5be30c7e9fd34421671f2f80c2dd54dcc1620",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cj-mccollum.html": {
@@ -1032,8 +1032,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/coby-white.html": {
-   "hash": "f225d549c37d01f8cb04dff53e17b2b70e749fbf2ebe605913c15127804bbeee",
-   "lastmod": "2026-12-22",
+   "hash": "4daa9265fb0c298471e9613aa788560f472199ee8b4f03cb9aeb7b4063d334e7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cody-martin.html": {
@@ -1047,8 +1047,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/colin-castleton.html": {
-   "hash": "8d6c86fa431eddd57c994ef2f374dddcb6a832616356e7f6293aa6197ff100af",
-   "lastmod": "2026-12-22",
+   "hash": "44e1b4ce767189c8569e832ec599e9b857e2133bbc0cc3cca3ea47a7047cbedf",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/collin-gillespie.html": {
@@ -1057,23 +1057,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/collin-murray-boyles.html": {
-   "hash": "a9850384131bc23035beea100fd78c85d4a67d8792e3d4e703193fb8fe114f74",
-   "lastmod": "2026-12-23",
+   "hash": "c601650a33c51136ceab47c9b0e3e387d2b85e508a70071cff2439b012ce74fb",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/collin-sexton.html": {
-   "hash": "ed0e455b2d82c83bc9a3948d79c0937a2bf7007c480475378f9911d15d0b4c3a",
-   "lastmod": "2026-12-22",
+   "hash": "b6dc64c593f9211ad5bfe187666cf7e2a5c5029b86e48688aa83d86c292005a1",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cooper-flagg.html": {
-   "hash": "49d464bcfc85e72cd9f93bb4783aa8318bf3950cbfaee12d0ba4d48adb0c0bab",
-   "lastmod": "2026-12-23",
+   "hash": "5e51daa697396dfb6c3a1389d5075ded33335289b7c295168e23569d40af279b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/corey-kispert.html": {
-   "hash": "d324ef964cce43af472da997bc8d60001100b6deb662de367ad4511dfc326454",
-   "lastmod": "2026-12-21",
+   "hash": "c5cb4d235e3b2cf0021a33e756a38415054c8c3a2314f640c74fd3a2f9cee801",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/cormac-ryan.html": {
@@ -1087,8 +1087,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/craig-porter-jr.html": {
-   "hash": "19ccc05ad476c4d46d4840d19d3bfcec69b7fc766f0b3121ecc21885ab93cd2e",
-   "lastmod": "2026-12-22",
+   "hash": "973c2a3a472d1de47fb552f68743c20dfb84ccdcffde6326ef79df10a59ba867",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/d-angelo-russell.html": {
@@ -1102,8 +1102,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/daeqwon-plowden.html": {
-   "hash": "0f57d7624ad0d3bf962fd6b045d2400de02d0003bbdfb5556194234619894412",
-   "lastmod": "2026-12-22",
+   "hash": "0c33516fbb3e6ba5512b611b6d7107749ac26460bbee0bc6c08cd258e06da862",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dahntay-jones.html": {
@@ -1112,8 +1112,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dailyn-swain.html": {
-   "hash": "f5d0977f3c6b6cc481f027637266d1d1ac63f10927fcd6cc267487ec9e12d241",
-   "lastmod": "2026-12-20",
+   "hash": "0b1b1076a17b01fbc0116b50adb84b8c4e7e2c4c06ff0c024447f1c562697a4c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/daishen-nix.html": {
@@ -1142,8 +1142,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/daniel-gafford.html": {
-   "hash": "d8088bb55675b9e90821a52536aa9df90dc722b9ee7b00ef2aa87d75ca8dad6c",
-   "lastmod": "2026-12-23",
+   "hash": "fade74ba833a097103379689e7472bacfe1c729f977e8f1d458bbcea3158f562",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/daniel-hamilton.html": {
@@ -1157,8 +1157,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/daniss-jenkins.html": {
-   "hash": "61b897ca20e97e4e498587d751f6ab3dc08dddad7a1b8cbc1274690adadd87e3",
-   "lastmod": "2026-12-23",
+   "hash": "680209038b83e7fe24e4265add5a9fa7f286902aeeb96fcfd795a1d17dbf95fc",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/danny-green.html": {
@@ -1167,23 +1167,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/danny-wolf.html": {
-   "hash": "d02da58ea87097b10c9e45212f8f4f516302afd18b05edce0deffd47604d32b6",
-   "lastmod": "2026-12-22",
+   "hash": "b0c0bff0b849b4cf17beb53f83366f79580bf9e235db1c9680ae976167ec791d",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/darius-acuff-jr.html": {
-   "hash": "5f75231cb4d2fbba50654d6f19ba5ae51acdffa02e2cb980a5a85f9827b73148",
-   "lastmod": "2026-12-22",
+   "hash": "190c4f823c70b8a36edd865ef5201f92d870a3c4ff4661f8756ba0456d3c91f2",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/darius-garland.html": {
-   "hash": "ea8ca9d1fb535047e7ee8513408073b5ef3c23f01300d2e9dcdda2a283e7f18e",
-   "lastmod": "2026-12-21",
+   "hash": "f8b05be31f7fd2dff771ed83661486ea2f67f5dc21693a8d817f078019d22cc7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/daron-holmes-ii.html": {
-   "hash": "c95248840cd7af30e87db0f5ef90f7ab34888ffb995d3fcafdc5a11e0391c485",
-   "lastmod": "2026-12-01",
+   "hash": "b5f74d6898d52e093f10686ec6577669b373ccb64912290c7f182249db7e36a9",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/darren-collison.html": {
@@ -1202,8 +1202,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/davion-mitchell.html": {
-   "hash": "4e1bfeb2639556c40b01d06907c8a79a9892b9112ff232b67a13369f15c404f4",
-   "lastmod": "2026-12-22",
+   "hash": "c8083fa2f709dbb3a855f926f2c7a7f6985ba89e419946ac66f8d86e1117f1c8",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/davon-reed.html": {
@@ -1212,8 +1212,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/day-ron-sharpe.html": {
-   "hash": "1748cc75d53066e225a303b64524440c6e2b6de8dc6a395d1585fe34e246f5b1",
-   "lastmod": "2026-12-21",
+   "hash": "81e27608b7ec594bc836e4ae5710f6f9af4f5b9d89fff8db5977dbe168503350",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/de-aaron-fox.html": {
@@ -1222,8 +1222,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/de-andre-hunter.html": {
-   "hash": "f1affed9e149943d242b4d8125f16ac93c768196bb8de96a2318781241620150",
-   "lastmod": "2026-12-22",
+   "hash": "fc7bef44bdcc2ed6bbf2a010fad0e8a37e73e51ef3782c69bdbc3c08dd873acd",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/de-anthony-melton.html": {
@@ -1232,13 +1232,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dean-wade.html": {
-   "hash": "e7d32a21c7037b3bbee5526aeb1069a14388c9945b0955ebac69f043867ae758",
-   "lastmod": "2026-12-22",
+   "hash": "52eecae9509b9570decae9593ed5066fb9e84c31f6f7abd9a0b5a6bbbd8abf4a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/deandre-ayton.html": {
-   "hash": "9803af961c2498426dd516d6467a0914e237d63c0c866e8cfba3676850a344ce",
-   "lastmod": "2026-12-19",
+   "hash": "c5929b9b1b884a4828733ae2f3a05ca794330771555fa9d02ff596a8db3f203b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/deandre-bembry.html": {
@@ -1252,13 +1252,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dejounte-murray.html": {
-   "hash": "3d5570e0eecd9cabb4c77d75793dfa41cf627226e180c7b866c197d75cceb97b",
-   "lastmod": "2026-12-22",
+   "hash": "a62cb120582920e3f1ba4e68f5ca6b16709313ba49f1bf7f615b354fcfb6faa0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/demar-derozan.html": {
-   "hash": "62be78a121ebc4a4a954790db8b82fd43f26c806b73b971f455d418aad774881",
-   "lastmod": "2026-12-22",
+   "hash": "4d9fa2f6b0eb87392fa0cddc9daea54c47d74f60f9a02609085c1fa4259dcbbd",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/demarcus-cousins.html": {
@@ -1267,13 +1267,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/deni-avdija.html": {
-   "hash": "4ad523b25dccba6b3f4be8b747a2a72baca6bc106e2223063cda27a76e3c746f",
-   "lastmod": "2026-12-22",
+   "hash": "63728ce02ab7baca1d85197b391dbacad41ba2697c586ac6f0f93dcd5c3eb851",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dennis-schroder.html": {
-   "hash": "5720d139fe9322c40b65f21382fd986b8874994f9d2b1117ab6066b87d4854dd",
-   "lastmod": "2026-12-22",
+   "hash": "6bbe363d9b265e5d522317b4a63a0704a55e5745744f3fb506a1bac75459e8d0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dereck-lively-ii.html": {
@@ -1282,13 +1282,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/derik-queen.html": {
-   "hash": "455d64c5e5da1b5fb1f16e98b0153ff89a6ab4be1b12abe0ef8aa68428414bcb",
-   "lastmod": "2026-12-22",
+   "hash": "4862891cb96405bd63cc3169cb7cb3cefc1f02d4fee237678efa9b90c1779063",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/derrick-jones-jr.html": {
-   "hash": "bee6d9adffc5f7627f4623f8189c85dac378b3c7e32d8da39e7e6802054c17aa",
-   "lastmod": "2026-12-22",
+   "hash": "8b18046088d484af148a5ff56e181e28ee17630703233297fac3d4ff1c160585",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/derrick-walton-jr.html": {
@@ -1297,18 +1297,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/derrick-white.html": {
-   "hash": "171865126a792b51d6be6d94e997fe3a757d591f42f538e174af6dd48904099e",
-   "lastmod": "2026-12-21",
+   "hash": "91d37138fc6d52d67dd7fcd9a8f39b452310b0eb20ba19dcc7037f2a271cfc01",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/desmond-bane.html": {
-   "hash": "a905471ebc51fee9dd9fb0fdee5b02011a377dbf55ca058af71d009237f3f1e2",
-   "lastmod": "2026-12-22",
+   "hash": "192826472158188ec260b1229340c658f6506602f7629b25ca221424ad417afb",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/devin-booker.html": {
-   "hash": "109760b255fa6d10a01f2cb825549da1444503af0fcd225a78c990025b69c5a3",
-   "lastmod": "2026-12-22",
+   "hash": "add53d2a4757695d2cde11265b0d5b504eb2d2ceddfdff4fad65c9dc509bd353",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/devin-carter.html": {
@@ -1317,8 +1317,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/devin-vassell.html": {
-   "hash": "126e3c36f4c51d9e2e836a6ab08450adb35624d39b115d25226f0eebf97567fc",
-   "lastmod": "2026-12-21",
+   "hash": "6b716cf31afca91c25c1160899f6d387fb722f9de75be98e9a1176581cbe7fc9",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/diamond-stone.html": {
@@ -1342,23 +1342,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/domantas-sabonis.html": {
-   "hash": "17badc7c2cc9ed3ae70485600cf00e6cf06849bf67f1c4388ce58290280139ef",
-   "lastmod": "2026-12-22",
+   "hash": "aaccfc1fda57639fd49e862901fa4473e4898dab4fbbca6e9466b246ccb54974",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dominick-barlow.html": {
-   "hash": "8141146bd9864918f270f84d58ba3ad74e2306423bbf52c274a216acc2865b1d",
-   "lastmod": "2026-12-22",
+   "hash": "2a2a02f465886394b8efb7663eb4cd29dd1b2ed6c233e37a789eecd251e13970",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/donovan-clingan.html": {
-   "hash": "4b3bab8a15b99619dc5462b61d5f6e02f047951bb1a2b2015c3c257c6062b5ba",
-   "lastmod": "2026-12-22",
+   "hash": "3c606cb74f31a11c142368ea02fa7dc4ef2a2e51a074e5b35acad95c9a24653c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/donovan-mitchell.html": {
-   "hash": "4e092caa7ff45785a976a7ce2f57ad20eba8dff70f28a4fb273fa97f1a5074bf",
-   "lastmod": "2026-12-22",
+   "hash": "30b3cbc681c489af220817a665d489fa0a40c2062159592bbb8682a3df11200e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/donte-divincenzo.html": {
@@ -1377,13 +1377,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/draymond-green.html": {
-   "hash": "58d4a179193a4432d88954925f5a99e1aafc91ef8d38ccbb4d6d061af59e53be",
-   "lastmod": "2026-12-17",
+   "hash": "dfd4bb7e2c985562f1bd6d7378042d886d3c0f2fd9b44bfb8ea71ab2d10cd4c5",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/drew-peterson.html": {
-   "hash": "494f809f14f7d8f58333aa37e4cd50d2459823a8ef5c8bfafad0e47ae602bb5d",
-   "lastmod": "2026-12-17",
+   "hash": "547027a7c459a8d5f1df1d3f89454a711bc65de0c666da4f3db3ef2ba4316cbd",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/drew-timme.html": {
@@ -1392,18 +1392,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dru-smith.html": {
-   "hash": "c13e301fd8743ed918bb2eb9df3ae4f80b843e928a5ddc8b7f61a8d3f1bd73ae",
-   "lastmod": "2026-12-19",
+   "hash": "3c8449d9f8efcd66f6df895584b38fd9e4931cd8728f5d551753876e2d98546e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/duncan-robinson.html": {
-   "hash": "810f2dd577732a06940f8d5a7bdfcfc26c953ab59e1cce1189bbfe2709f65d42",
-   "lastmod": "2026-12-23",
+   "hash": "c3f1eb2ccba2f81a7712f7fe6accbaf4c4dc926be19f3a232cade9c3847f7d16",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/duop-reath.html": {
-   "hash": "a203483b4e5ee641e3deb9a1ddcd2ee61f12ac23d081fa413d04d3b67948714d",
-   "lastmod": "2026-12-17",
+   "hash": "2bb7fff1c825bc19fcb0a2a0710aabdea9fdab746ae38796082e85874ea2eb09",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dwight-powell.html": {
@@ -1417,8 +1417,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dylan-harper.html": {
-   "hash": "08190cf77f2a10cdacd27244254b686c03c17f8bdfc14960c95e457a1b1cea44",
-   "lastmod": "2026-12-22",
+   "hash": "ef957eb159944f6d7de3244683a1789b65f819d621b978f82b41dfbf2b68bc24",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dylan-windler.html": {
@@ -1427,18 +1427,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/dyson-daniels.html": {
-   "hash": "f18ab4b929f02b9a56d9f4980de4bd1fe381dc9121b87bba84addb80d6401835",
-   "lastmod": "2026-12-21",
+   "hash": "7b2082ab70b37611baffa69d108f095f0e43f9f9df979a679ebd81c24ef7cd98",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ebuka-okorie.html": {
-   "hash": "1f6601a2d6c722433302e0d35d65f5047dd931a93825c071bd8931733419ea46",
-   "lastmod": "2026-12-23",
+   "hash": "4152163461b6dbe8552eadc3709f7d62020b5d4aaba16209d26117c4eee20a03",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/egor-demin.html": {
-   "hash": "ead81b83868736c1a217783b9eed22ce806a3e9055dccef3c741c5a9cd72afe4",
-   "lastmod": "2026-12-22",
+   "hash": "1d74f91ab746a8d6ba6b547b9978d7b684575a7309f9b1525791696e7831ba5d",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/elie-okobo.html": {
@@ -1447,13 +1447,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/elijah-harkless.html": {
-   "hash": "8dd3ddc54dafd6e3c638f886a92fe4a423011e2095f258d78c88d9c723fad415",
-   "lastmod": "2026-12-09",
+   "hash": "ed3fd446cd7c70e6739c1122dd048ed28a3717b71f0f4eedb9055857ccb2da4b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/emanuel-sharp.html": {
-   "hash": "cd0660feda1c5926080e6d60161065ba2a478b07c2c3faa415cc3dbea878631b",
-   "lastmod": "2026-12-22",
+   "hash": "2d53574493f9e4cebccd2b3ed7e7fedebc45b0fc63bd89b7a9fc42d8de288807",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/eric-bledsoe.html": {
@@ -1472,8 +1472,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/evan-mobley.html": {
-   "hash": "64cab4360f5a85a8aed9e2916c0035137c31041e9f190a303cdf3f408d7beb4b",
-   "lastmod": "2026-12-22",
+   "hash": "7fe105e983e2e5d00c2172d913bd251dd58361cea87203332bb2e54acf401007",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/facundo-campazzo.html": {
@@ -1492,8 +1492,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/fred-vanvleet.html": {
-   "hash": "e3fc93748eef572f30613050ac91d2864c5071638a9313e9acc4ab6318c5bb4c",
-   "lastmod": "2026-12-21",
+   "hash": "6ddd7de380386597e8744d5e32b2ebb9db382a0c2384c0c980cd7f344276eab3",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/freddie-gillespie.html": {
@@ -1507,8 +1507,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/gabe-vincent.html": {
-   "hash": "d66bb45f6a277bf78816701debfb1f33422bb0386b8aa567d02717a315cce7b6",
-   "lastmod": "2026-12-22",
+   "hash": "ad4406d2ea56e16a4cf7cd4ae8988925ce8a63c744e0a467199e2255d990d746",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/gary-neal.html": {
@@ -1517,8 +1517,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/gary-payton-ii.html": {
-   "hash": "26032bb2e8bc150a2635bee57643b39aceacff47edc432e683277f3dfd158fdc",
-   "lastmod": "2026-12-23",
+   "hash": "06505a452f270c779fb8d1fff18bfd01d1142dbca14da3c47b3dfc805b127b2a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/gary-trent-jr.html": {
@@ -1527,8 +1527,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/georges-niang.html": {
-   "hash": "40bc07373ef4f47304d7c5b1a33250e9f6f4711f7ce0cc368fdc8b0af8f6e350",
-   "lastmod": "2026-12-23",
+   "hash": "e1eced75049158228cc3a936190e78bca081132e798e9b97aec8781390349787",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/gerald-green.html": {
@@ -1547,8 +1547,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/giannis-antetokounmpo.html": {
-   "hash": "a32222a565a8fce2aa4d0f9b94187687967294d6b53bc87fd2dbc2b0c3918a13",
-   "lastmod": "2026-12-22",
+   "hash": "4bd70fca4ee144ae0b5e31d4bf74b0d51747712606101585ee0990664cda8ebf",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/goga-bitadze.html": {
@@ -1567,8 +1567,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/gradey-dick.html": {
-   "hash": "cf7013e06925d02329cd727898c4282c4aeebdf8d001a87c8097c2d099aeb05a",
-   "lastmod": "2026-12-22",
+   "hash": "09b308616082e4a6200bc76068beec290ccf05d4af05c3dbea83dea1f6b16cf7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/graham-ike.html": {
@@ -1577,18 +1577,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/grant-nelson.html": {
-   "hash": "f4597fce061355f688f3e96e55ffaa90ac32a3c3604fd4afacb52a0882f2da34",
-   "lastmod": "2026-12-22",
+   "hash": "1d18e74f244ac2e29a0375abd289d305bb7307c01b5fa435bf7b683db8ee15a5",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/grant-williams.html": {
-   "hash": "47ef79db2dafe89c74609c46e8c9cbb2c3a04289b6291e717a88c2485a673ecd",
-   "lastmod": "2026-12-22",
+   "hash": "a6dcad6acc11b3b5d87014287cce1253595bfbc3ac6edbd3a35deb393099e143",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/grayson-allen.html": {
-   "hash": "de0c1f6811e08eb850a11e1c839875e97cea3db6cf2751048f40459343d19370",
-   "lastmod": "2026-12-22",
+   "hash": "153fa80a4a238c9d0f8002927a44f9e6f5e2b0fdf8392b9aeb76c5158039b902",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/greg-whittington.html": {
@@ -1602,18 +1602,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/gui-santos.html": {
-   "hash": "893b5a7d777b9ba747acd06095071807670aa067b40bac434fc55c32b60c8094",
-   "lastmod": "2026-12-23",
+   "hash": "077e5054991966de7ad757039ebd5590e813ec498d0a57ce8eee37c96b0de5f0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/hannes-steinbach.html": {
-   "hash": "7f375c142728ffdaa0c830328a74962f28de93ed819f7d1d533a0f0460fffa2d",
-   "lastmod": "2026-12-01",
+   "hash": "3cf3393c7fa819a8405940c653ba23f7acff345afbd4b1453fd8e5ed3ee85dc8",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/harrison-barnes.html": {
-   "hash": "621a8b2e7ca06183df1763e61e10ebcd4477ee4cb77b5bae95737db77895e157",
-   "lastmod": "2026-12-22",
+   "hash": "e468d88707b9ac0e8058a3e0bbe3358bba7d579947c962b0f22fcf904fd626d3",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/harrison-ingram.html": {
@@ -1627,23 +1627,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/herbert-jones.html": {
-   "hash": "f5a161163627ae0c850191daec6f20b9362e200f475ae3abaf4abf589665e8da",
-   "lastmod": "2026-12-22",
+   "hash": "ec34eb0d801d53385beeb4ccaa65551f852a2af5c974774b785f6b04d352045e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/hugo-gonzalez.html": {
-   "hash": "8a3d32debd10055347ce866fe6bd70894e05557d4246694dbec0ed4c426c8806",
-   "lastmod": "2026-12-21",
+   "hash": "98f3ea117b811e4ef06ac8324f96a565d0750d0037f29483cbc5496a4c236110",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/immanuel-quickley.html": {
-   "hash": "5b939c1d28fcfff0fd8db60422c13b2497701857b178bd5260306cd1909b369d",
-   "lastmod": "2026-12-23",
+   "hash": "1d4621b2022898b100a3bbf79e7305d0455981739d98334021f640af7f36556d",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/index.html": {
-   "hash": "13e7edc1ea09011de3e728dfde49692505c86cd334c548fe791e5874c812f4e5",
-   "lastmod": "2026-12-23",
+   "hash": "a3e60f7f1b1c59532cf7b21a473279205d675f9090a6da213dec841bac8948d2",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaac-jones.html": {
@@ -1652,8 +1652,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaac-okoro.html": {
-   "hash": "2ca8dbfa8ec39601c5265910fe03af1e897d9dcd7c6fa1302a5e254d46469aaa",
-   "lastmod": "2026-12-22",
+   "hash": "4003bc61c1477891cef1a2c76927e1e1201ba295d846e1c277a3e994dff929b0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaiah-collier.html": {
@@ -1662,8 +1662,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaiah-crawford.html": {
-   "hash": "b3190839e62bec8d0ba99ca24c8dd424e79a4350b092e91f747ffa01ce7a311a",
-   "lastmod": "2026-12-19",
+   "hash": "91bac5b0dbe52ecd27021319102053e7becea2d30018d567bd3d03d4f05af9b9",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaiah-evans.html": {
@@ -1672,8 +1672,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaiah-hartenstein.html": {
-   "hash": "968d78882dacf50f726f435e724a508cd5cdd7b4e95840f3f01442a317f0bd9d",
-   "lastmod": "2026-12-23",
+   "hash": "556d9e252c01f172cb7b8f1f203a994898171d7bd30a4212bd3c08157e101be5",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaiah-jackson.html": {
@@ -1682,8 +1682,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaiah-joe.html": {
-   "hash": "7c2c888742b81d64899866d11390379141b005867b4f49cbf300b24249c213a8",
-   "lastmod": "2026-12-23",
+   "hash": "2e9ce5f5fed485c50b21c2ffec33c2226796ec20012ec0a10e25e3f52bc276fd",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaiah-mobley.html": {
@@ -1692,8 +1692,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaiah-stewart.html": {
-   "hash": "95ce99a8b946265d150fac706f933c5385e4658e48ea375c3536aa4590b7a75d",
-   "lastmod": "2026-12-22",
+   "hash": "f0cf50eb502c74aa69944903152a99f029f12ce4ecfe3f083efaa5eaba43d04c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/isaiah-thomas.html": {
@@ -1707,18 +1707,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ivica-zubac.html": {
-   "hash": "9564df30dd826e87672e1f0c46b67306653ddb3839e3aeb96eac604c3390fe9c",
-   "lastmod": "2026-12-22",
+   "hash": "cebe430900c45fc115794dcc7b8256a1131456045f1013c403f2d7af3203b477",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ja-kobe-walter.html": {
-   "hash": "e9ef61fe10a11fce246f908bbd4c05ce1edb9e03a0df09268050e671a0e76346",
-   "lastmod": "2026-12-23",
+   "hash": "0cf087c1f2e198a2cc7b8d29ffcf9fbab6d0750a378c27f7ca13bd343549484a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ja-kobi-gillespie.html": {
-   "hash": "1d2f256a4af5c94584597068d5ab7a38d503c9c96f752fb7bd627f50cddeefec",
-   "lastmod": "2026-12-22",
+   "hash": "d30e7fe8f2fa1b834fde7e65aa2f048fafa90942e3fb6c58e6b8d0ac23e41430",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ja-morant.html": {
@@ -1737,8 +1737,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jabari-walker.html": {
-   "hash": "e2cc23a83ca0805a63e83fadebd962d08bdfe99a517c3aeed5734769d0e137b4",
-   "lastmod": "2026-12-22",
+   "hash": "29b4d666826f19c45dcd6510321d9f86471a6e2bd76aee2f6df13406d44788a0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaden-akins.html": {
@@ -1752,18 +1752,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaden-hardy.html": {
-   "hash": "2a9d22d2f46cf41a4112231b9071cc5bf86dc28d9f616ab7c6cc6d61cdf467d3",
-   "lastmod": "2026-12-01",
+   "hash": "607fded1ba2d1d3d39a097626f0731ce2a7e5e2e9c27c8bee231370533ea0352",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaden-mcdaniels.html": {
-   "hash": "875676628c6c71acb4897b8aee437ec4946f098122aa88a83491a48ab8e44b38",
-   "lastmod": "2026-12-22",
+   "hash": "12e5dec6eaa3f374df51a37579520c607dd2f8e48f9d9b6728124575f1c113cf",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jae-sean-tate.html": {
-   "hash": "46f089b4f247421fcad9d9bb752d97d060972231e974d1a967b3a16a1ec7203e",
-   "lastmod": "2026-12-21",
+   "hash": "504e639634b335cdb5c396e6991a7b85ec6ffd3cdaf2260785ddc7ccb5dafc98",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jahlil-okafor.html": {
@@ -1787,8 +1787,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jake-laravia.html": {
-   "hash": "2d990a0639b153b6b7d329b9585af4142049610fdb86a468f105fad1e2a1267f",
-   "lastmod": "2026-12-22",
+   "hash": "7b461d8ee9846f5d1c3d4bb3343a5503d8923354fb0128e6a62fbf1dac8dac62",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jakob-poeltl.html": {
@@ -1797,8 +1797,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jalen-brunson.html": {
-   "hash": "16aebc04b0c00c97adb39b0edf34bed783c65a4bba65ba31dc48ccede7a01b2d",
-   "lastmod": "2026-12-19",
+   "hash": "1073438e65e6484890648733dcf9a53c2f8e476ae1dc2d3cba2daece8de800f0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jalen-duren.html": {
@@ -1807,8 +1807,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jalen-green.html": {
-   "hash": "af4a274cee6ae251fe701e752081087d4d0d0d6ad6872bdcdd8921a5988348e7",
-   "lastmod": "2026-12-22",
+   "hash": "56f13f0ba6133fbd88a18ef7743497362ed8ff49fdf0c5234a53b2c60565b189",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jalen-harris.html": {
@@ -1827,13 +1827,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jalen-pickett.html": {
-   "hash": "4e725d15e727c5f83f1b96e9a0ca46027f08077db5441eea85b915e9446a745a",
-   "lastmod": "2026-12-22",
+   "hash": "0a94ca36ebe022460a15c1641e52022dd7797a43087abb2907222aa3eae3bfca",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jalen-slawson.html": {
-   "hash": "68ba9064e410454ab19dee01fbf2d79ab85e5bc84291dcf165008eba7b782951",
-   "lastmod": "2026-12-22",
+   "hash": "204d402fa14511ecdf51fb49a0a44e6437d0e19336dd8fd00ea9a86f449da222",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jalen-smith.html": {
@@ -1842,8 +1842,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jalen-suggs.html": {
-   "hash": "288f914727cf8fbcbad7bc2f9d64740a5aae6fbd79e10f47065b48fb61ab97ef",
-   "lastmod": "2026-12-22",
+   "hash": "5164e363a01a0cde38ea120bd96503ae52a5e3681fff8c4337e1d36b60be33d8",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jalen-williams.html": {
@@ -1852,13 +1852,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jalen-wilson.html": {
-   "hash": "489dbf8071e18ef1146bc509c1c07582cc3eb26610a35ee149c416f327e6d272",
-   "lastmod": "2026-12-20",
+   "hash": "e77bc4b4718066e5b1439f1b18df18373458c7a148d72c07b34c3bf1be999d81",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jamal-cain.html": {
-   "hash": "c3681a48f7be6c5806afa898f3df0178dd0427c946206c7c592f225effe6fef0",
-   "lastmod": "2026-12-22",
+   "hash": "b2f22fc17c785302bf67ce1db34165a35116801dda9e86a53bed2a92d3816f0b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jamal-crawford.html": {
@@ -1867,18 +1867,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jamal-murray.html": {
-   "hash": "c863e7d69cd3939a56056c0c75ff7defdc3e7c64d917f45f2c68fd963ed6cfe3",
-   "lastmod": "2026-12-22",
+   "hash": "0cf2aac9452b642ab61123316f18c00d291c22e7516d17b430a30e1b56441784",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jamal-shead.html": {
-   "hash": "813c2451f6241c83f93b05942d230fbf79e89deab4d821c8de21a8509ad8c66a",
-   "lastmod": "2026-12-23",
+   "hash": "89efc94c46bbe82d90fa608da66800a998f5d4f774c1698c1b05da24f77b4703",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jamaree-bouyea.html": {
-   "hash": "2f024eefa3b277b59c78a1187b4c5bc9dd44e4bf114a768b5e4616bf2a53529c",
-   "lastmod": "2026-12-22",
+   "hash": "89f58dbc13725d1018f6dd5dc73680a2d0571ba7c69ff743f6d61b023a758e45",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jameer-nelson.html": {
@@ -1892,8 +1892,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/james-harden.html": {
-   "hash": "0fe1f67390725e8c3cf8bf3bfed36f5a8a9b046367bc9e927da9e40dbc232ad1",
-   "lastmod": "2026-12-22",
+   "hash": "aa2d80299ebfb14c08892a47ae259babdd570a98b0674f36acd3020b9f5eaa0b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/james-nunnally.html": {
@@ -1902,8 +1902,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/james-wiseman.html": {
-   "hash": "a83886143e05c89b4effe638394e55a995ecb2de7d8ec2e046a84473a5811738",
-   "lastmod": "2026-12-22",
+   "hash": "3fd99c54774470871ce303c0f354779bc2fee2a652174c76456f8c745d07b882",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jamir-watkins.html": {
@@ -1917,13 +1917,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jarace-walker.html": {
-   "hash": "b2331296a407d560cd0814af80ff7d9ca7c334c916c3827649b298bc5819889a",
-   "lastmod": "2026-12-17",
+   "hash": "f44d33590db7057a56405f92bff6466dfc35de06bf67470eb20f721bfb7d0307",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jared-mccain.html": {
-   "hash": "ccab88b705fee531becc2a2e15cb74dfe87ab03ba699821be91c2a8ac677be15",
-   "lastmod": "2026-12-23",
+   "hash": "acb9a7fac9f3bc6ac94197aeee2db7a93ad4b62e094b3e80783a4b3702e00a3c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jared-terrell.html": {
@@ -1937,8 +1937,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaren-jackson-jr.html": {
-   "hash": "6235b4eccbb44e681f44b8c0b06c8d0774bcfd9cdcd0838b840e6ac59fd80dfc",
-   "lastmod": "2026-12-21",
+   "hash": "904f62f172bc8c16fa4ab7096f6355d8af32f8b21cdbcbcf11ca20ef58a60ddf",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaron-pierre-jr.html": {
@@ -1947,13 +1947,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jarred-vanderbilt.html": {
-   "hash": "723c7d2696a823680f6f7b21f527ce5208ab6cdc81675a96eae4c4c9ce6605d2",
-   "lastmod": "2026-12-22",
+   "hash": "81cfe2004d3d24ad7e1ded1e6633649d092fa798206c86253b504203626b5eec",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jarrett-allen.html": {
-   "hash": "42c7d7822b1d77aa990156183c13980c7f129a0da63c006bfc9f915b411dfccf",
-   "lastmod": "2026-12-22",
+   "hash": "8c067de4cefbf9c1d681c22bdc8aada3bb4e0b4d73352dfc4f9d24a1e1870e62",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jase-richardson.html": {
@@ -1967,23 +1967,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/javon-small.html": {
-   "hash": "8fc82d3d8f55fced5e19d200802f791da99527e17d765e67dda5a9153ab952a0",
-   "lastmod": "2026-12-22",
+   "hash": "0bf528e61738ddeff952099712ca5ad7754a738ff8ff7ea8a3e5db7290276c9e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/javonte-green.html": {
-   "hash": "4b354e5378f0fdb48d4aef776f435a8680fdcdb588a1f6783e5878069df81f4d",
-   "lastmod": "2026-12-23",
+   "hash": "7138b62a319001393ef541164e33e9323640eb871dc42409eec55980134eb0f4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaxson-hayes.html": {
-   "hash": "6fc0c86841866d52542b9285f364df1bf9b48f12d6daa8100ea91b896f2a9dcd",
-   "lastmod": "2026-12-21",
+   "hash": "f8be3d0225866feff3031d2312702723f6874316228df57968d67e63d9e63370",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jay-huff.html": {
-   "hash": "3ff4f518e444c676aaf1b8d22cd80c330215d5bfc743400b29105a0766dc2de1",
-   "lastmod": "2026-12-22",
+   "hash": "aafdf68e26fc0f9613529c62ed80a54b19e482e7eb99bb5362b770ce8a93ed8e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jay-scrubb.html": {
@@ -1992,13 +1992,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaylen-brown.html": {
-   "hash": "92f8547e3ce72f5c32a42adf477895e585bad3fafca475c0804e912dc1b2d073",
-   "lastmod": "2026-12-22",
+   "hash": "0f2d6afad22ddc596f8b2fd2ea752da306775328192cc3d8aac0ee1500c27d74",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaylen-clark.html": {
-   "hash": "b2988dd52f3ba2ad26e104a06d0a449991871a6f39104e77eed7603cee6a403e",
-   "lastmod": "2026-12-22",
+   "hash": "c650cfc17bb807cc0f4b966914612b3bbabaaa3d4e00b07f82bd3f8f2791e61a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaylen-hoard.html": {
@@ -2007,13 +2007,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaylen-wells.html": {
-   "hash": "e6634dc6ebb950248ef1acd8d925da973d4578ffd6a56cd164417ce33d53e03c",
-   "lastmod": "2026-12-22",
+   "hash": "3ed6eca3eda8de10c96dba1d5685706c756e8cdcae2f7e63d2c8b9d708a54c4c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaylin-sellers.html": {
-   "hash": "a83e1be12110f4ca7add3adc8b65ccdfff7b5f80baba194d3fa9590e76ec86bb",
-   "lastmod": "2026-12-09",
+   "hash": "08a74d32b49957d66c1baf6d444497349443374609bb44f54d7b81d10e3245c0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jaylin-williams.html": {
@@ -2027,23 +2027,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jayson-kent.html": {
-   "hash": "369225a81dfb88355805dabd97f8d2a261b82c95ef7fd8478f49faaa98bd491f",
-   "lastmod": "2026-12-22",
+   "hash": "d8f5bf2a1e4cfbd8e0e09f930e1b82b6832140459e619c0b8304b73be249f133",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jayson-tatum.html": {
-   "hash": "34a7d4d0a095fb08bf1eac48b07a4c6a7df12e9b388b24fe75401caa4fadb110",
-   "lastmod": "2026-12-21",
+   "hash": "805e551cd04d60e77244cc3c099d66ee045f3ecd00c37f47d00112ffdc30e0a7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jerami-grant.html": {
-   "hash": "fb8dda5019cf9cd1e1e3e1981546acb12219783efef9e32608293e7a068b9b83",
-   "lastmod": "2026-12-22",
+   "hash": "a37b2e326b2876cf5b7f02230cdd164ef75cfcef6b14694c9ca2b3dfb0d07635",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jeremiah-fears.html": {
-   "hash": "758432a5508da00a16cd7d03dd15000b0fbc1cb12b885a1c738e7bd2d569e3f1",
-   "lastmod": "2026-12-22",
+   "hash": "8d8ffa7aa66851f905cfa153a0d14fc22b3eb9088fe84ec40cc758abbbe05e53",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jeremiah-robinson-earl.html": {
@@ -2052,8 +2052,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jericho-sims.html": {
-   "hash": "ca13f2f46cca5e1cb02b999d4d11bc98cf517ea6c78edbeb6f6d9e88cfea5852",
-   "lastmod": "2026-12-22",
+   "hash": "e60c2d9318581cda4d6ce94afe56ca9bbe18ac9439b5f465bda81bba406e6456",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jerome-robinson.html": {
@@ -2067,8 +2067,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jevon-carter.html": {
-   "hash": "9aeafd3345ec6bcaa73ec394342520ec55b1954e20f01950fa21199ea6a3bdf0",
-   "lastmod": "2026-12-22",
+   "hash": "309e1481969e8971677e678cfc7913cd981deac9cad6b509a637c0506a60af97",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jimmy-butler-iii.html": {
@@ -2087,8 +2087,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jock-landale.html": {
-   "hash": "ee0346d94a38649a26d720d7fe640ac08b068169aaea3e27d2bf84ccb980cb39",
-   "lastmod": "2026-12-21",
+   "hash": "94ac15dd112214a68db1270f04fe2f3183ae3fbeae9eb0b735b3efdd9d92b1e4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/joe-harris.html": {
@@ -2112,8 +2112,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/john-collins.html": {
-   "hash": "44fb535471c2bfea0f0d6671c8929a09dcc8204cddd180b716714382148fc874",
-   "lastmod": "2026-12-23",
+   "hash": "f26cbd9fa773f9a61c3503b5d0eec88e67160a446177a64f37616faf4205a2b9",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/john-holland.html": {
@@ -2147,8 +2147,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/johnny-furphy.html": {
-   "hash": "a13a3dd0e82c8802feb18afe454d05e2b433381d546c691c5c7250af14f89d44",
-   "lastmod": "2026-12-22",
+   "hash": "d93539ff99d45c694c2dc10e62734a9a07d17255a89b851701bbfd0e726ef0f4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jonas-aidoo.html": {
@@ -2162,8 +2162,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jonathan-kuminga.html": {
-   "hash": "04fc45bf2088d88870b8c5a0008aefe175124734cb9bfe5e3b617c66b411edb0",
-   "lastmod": "2026-12-22",
+   "hash": "c3f34fbfc4b1462d3492dd8323c98788632c234e49fb3a506ccb00d02cd8ce8e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jonathan-mogbo.html": {
@@ -2177,18 +2177,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jordan-goodwin.html": {
-   "hash": "2030ef301192e868f765a26f464e20a0cf222b10ca86076e3b1a4fd465895268",
-   "lastmod": "2026-12-22",
+   "hash": "8fb1892305f47f67cc2f6ebf6a37b08b29e1384533d758a48503bda0fcfef180",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jordan-hawkins.html": {
-   "hash": "e05865cf974ea0c6a98f8405723aa59308a48bc36aaa6d3385bd22962a44852a",
-   "lastmod": "2026-12-20",
+   "hash": "4ebb3eb22d47cb381160a6eef069413f60c2a57aa90b7992091b3ad92f517016",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jordan-mclaughlin.html": {
-   "hash": "43a5669a5ce0f06f5b917faec05a54c75fe31547fbce883d71977259d766d2ea",
-   "lastmod": "2026-12-22",
+   "hash": "5b33cfbc77d96bdad83bca7ace03d32de2756cebbc4a5d98ba4726a4ddbf14a7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jordan-mcrae.html": {
@@ -2207,28 +2207,28 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jordan-poole.html": {
-   "hash": "677ffd1787671d7019cd1a602865b7f0e1d68155e0ab6f0b628cdfafe492441b",
-   "lastmod": "2026-12-22",
+   "hash": "6e167c8057b12fb92c7a74ea29ff3416126562786082fd0e5f6d9201c195b645",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jordan-walsh.html": {
-   "hash": "de117a9b22689e522d8707653791343562fec2e51f492a232d5bef1d31d44227",
-   "lastmod": "2026-12-21",
+   "hash": "a65df8a41cad630cc2f52f5c3939a257b649318d0dbcf3e66a85f2d5295782b9",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jose-alvarado.html": {
-   "hash": "ad6d08095620a2e42044ecf98618d30ac1fb29b00c75052a5dc3f0b9a4e078b2",
-   "lastmod": "2026-12-22",
+   "hash": "b2907e3a917e344bb9b356a1d358f8744ec568a8beff0b7c2fd407856a1bfa6c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/josh-dix.html": {
-   "hash": "42f0204a2fcac5b547900b9bf78d81e94b8d4673db9b6fec22aaccbbfe00dc4a",
-   "lastmod": "2026-12-23",
+   "hash": "8a199bae90b2d2e4311184087aaf354a34aa62aaed219d7acb131fe09f334ca5",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/josh-giddey.html": {
-   "hash": "a47a6a7197f1571825bb5c2017cfcdfae2024b771e0e7cb3b54e161527fac423",
-   "lastmod": "2026-12-22",
+   "hash": "6a67a51b51a2b212fc7812fb744da83a77a972fb8bc0d6645eadff7ae6e70610",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/josh-green.html": {
@@ -2237,8 +2237,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/josh-hart.html": {
-   "hash": "b369361a483f603500926a5e2db8807079e2e32b6c30841f0973f89ca1798f07",
-   "lastmod": "2026-12-22",
+   "hash": "259b24cc46cc8674e3faa9ccb7d12339c43e64658fa728280b5f7a027395d84c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/josh-minott.html": {
@@ -2247,28 +2247,28 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/josh-okogie.html": {
-   "hash": "22328f9d9cf9aab48c4946417cdbbfee606cf13d790b3da3129467d299b129b0",
-   "lastmod": "2026-12-21",
+   "hash": "6c8f4e02f2ad440214865cc94eb08736894c425b92932381845b3061602a9e35",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/joshua-jefferson.html": {
-   "hash": "bf6e100f0288b0c3964c4d74cf19bb9cd84d9b264ec6e062b04c97ba1b712ade",
-   "lastmod": "2026-12-22",
+   "hash": "637adefb2ac58d7ba2bd0bfbf622e23b4d17a6ad7b902c2de6805f150ba816c7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jrue-holiday.html": {
-   "hash": "9b0351458b6137f21713077803f5c5a9ab6c6f367e38d8d15038eb773b739e4c",
-   "lastmod": "2026-12-22",
+   "hash": "a1142a881d5b5c1675d4574c34a9d2d30ac4f395d4ce431833e8f0dfd1d03d35",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/julian-champagnie.html": {
-   "hash": "7c3a5089715429dd8516c028b658b7ad03ea99cf3c25d1a2f1b81bbe2119f2bd",
-   "lastmod": "2026-12-22",
+   "hash": "82b92809fdebb29b3746e9dae5ade423bf8a82679d61eebedfbf7f34fd905d78",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/julian-phillips.html": {
-   "hash": "80e63134c2c813221c91f4b5ebb60696b3cc356bb0c30bb49629f1694952da30",
-   "lastmod": "2026-12-01",
+   "hash": "8b2b7242b448d6f4f2fa1268f7cf3760ffd98a854d7f53ab2c562e3f41a12ab8",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/julian-reese.html": {
@@ -2277,8 +2277,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/julian-strawther.html": {
-   "hash": "5067a3c5a82fb9d8517bd8adb19a17154f7d0478889f74f51c9d34e1a83962c1",
-   "lastmod": "2026-12-22",
+   "hash": "8f88821337bf764aab858f5cbd5a71ccc86047b06ebe5985c9f2dac1fc73c566",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/julian-washburn.html": {
@@ -2287,8 +2287,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/julius-randle.html": {
-   "hash": "fab3683846cffd1da75ae89a22479f35112ea933b66628a5ec28d4a97ffa946c",
-   "lastmod": "2026-12-22",
+   "hash": "229a99bfad9ff98428324ab3bbb28760e6ffba5098fde4af5d46c74507ad4692",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/justin-champagnie.html": {
@@ -2297,8 +2297,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/justin-edwards.html": {
-   "hash": "787ae1d4b0ae946f330f543ca7681fd87b86bfc09c9df0542ed311eac220c3b5",
-   "lastmod": "2026-12-15",
+   "hash": "2c3b121c803c4be7bd9009e3b9f47d578ce46bcb39a40e7d207076039545a770",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/justin-harper.html": {
@@ -2317,8 +2317,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/jusuf-nurkic.html": {
-   "hash": "ce07cd565cb701e7bab9aaca249a71a8441a462bbab2448e80607c50a5bff9fc",
-   "lastmod": "2026-12-21",
+   "hash": "52392fddd8360a9d23703d67556828e41d7dc14347e03dd398d69d87533c15b4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/juwan-morgan.html": {
@@ -2337,8 +2337,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/karl-anthony-towns.html": {
-   "hash": "1e289d24d78b7ebaa754b40079a3d28f3b7e442919a1a7b761eb4007cec3fb2f",
-   "lastmod": "2026-12-22",
+   "hash": "bb6a34a142a5d1388f08144d8c2b4d38fe8c72d6d877992b609cffc0f52e6355",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/karlo-matkovic.html": {
@@ -2367,8 +2367,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kel-el-ware.html": {
-   "hash": "0d71485e478ffecf4a276c18b4b205874d86edb75398e064f2e34c6b2da756e7",
-   "lastmod": "2026-12-22",
+   "hash": "25aedd50b9f42d1e894782b2050cbb9deab0b5190d4b293cefa86d8a5a523c47",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/keldon-johnson.html": {
@@ -2387,8 +2387,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kelly-oubre-jr.html": {
-   "hash": "f355085faab89c78c2e234e6239608dd2cdf512b2a62ed37deac4a7fb3c9e1a9",
-   "lastmod": "2026-12-22",
+   "hash": "2be7cc802e267727b71f82c1e7229eb3c3e94d4e749274427c1a544867d69bc6",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kemba-walker.html": {
@@ -2397,13 +2397,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kenrich-williams.html": {
-   "hash": "0c68c2d6613236b96245c3f7e0c3cea02816a9c65bc518c758f7c4c0cf6acb24",
-   "lastmod": "2026-12-23",
+   "hash": "615a6e55db9f0369ff55b76ad47d73607ae9478f3789d6821b8f59d8c439129a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kentavious-caldwell-pope.html": {
-   "hash": "d339621b5f35d2dd9e3caaf6e19622a8eb1376d1156042cc55e9b631d498cc3c",
-   "lastmod": "2026-12-22",
+   "hash": "f1a4bd73dc5de91f04e37ba12aac5a17b7837674a83999b574c9972fe19562a4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/keon-ellis.html": {
@@ -2427,8 +2427,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kevin-durant.html": {
-   "hash": "64ddcc2e12b65e7c5ffd3c0c3b439c4976cc667b4f8545513096c09bb29c6df0",
-   "lastmod": "2026-12-21",
+   "hash": "c1399f103e609f37af91be44172d63d77238d5a5a8884024e7f1dcae53a44e30",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kevin-hervey.html": {
@@ -2437,8 +2437,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kevin-huerter.html": {
-   "hash": "d083b2115cc806cd4f90a9ce84445c8254cfe352fab70596b53c0b476a1d5352",
-   "lastmod": "2026-12-23",
+   "hash": "c75f005b7d47a109614cc537ae9b05e90cac844d8714f7deec42c626c6156fcd",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kevin-love.html": {
@@ -2447,8 +2447,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kevin-porter-jr.html": {
-   "hash": "cc4bcd50ece72707d4420db1a1f6ff227588d604c50e8afe1d2d2bf668629ebc",
-   "lastmod": "2026-12-22",
+   "hash": "8e18dd0caa95ff3e75feedb9787a40658cb3fa3a151250370d7f88adaf59a815",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kevon-harris.html": {
@@ -2457,13 +2457,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kevon-looney.html": {
-   "hash": "49f06606855248a575adf1ce97ad57d3b277882dd2a2ef748004a44df74f5f22",
-   "lastmod": "2026-12-01",
+   "hash": "19d5b59bf962988a745aef4cab2f86a13232acfa591077370078296069a26e8a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/keyonte-george.html": {
-   "hash": "56eff1067a7fe84d1d65829fe3117a21384db35bef66c9972ed3f6c367363f3f",
-   "lastmod": "2026-12-21",
+   "hash": "7e8b169ecce88195305c3ecd248ed0df1dfdb6ce46c9c13c3e787d793bd9404a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/khalifa-diop.html": {
@@ -2472,23 +2472,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/khaman-maluach.html": {
-   "hash": "b378b8e042cc0a065123ee8d92f6434493fdd136c9d2bd2a3ddf6f3471b77529",
-   "lastmod": "2026-12-22",
+   "hash": "94326da1f90303a603bafbe5a6f2145beeba8152fd966810e77e163b8dda8cd1",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/khris-middleton.html": {
-   "hash": "a6cea7d18447610fa0683f98c78594f99cfb9e303541ab3b880246a46858d481",
-   "lastmod": "2026-12-23",
+   "hash": "e778ed80cfdb2273b78a5931ab5dbc42bcc64710d00125a33cb06201e10ba08e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kingston-flemings.html": {
-   "hash": "eced645973e6a34215a0e234fa5aa28e2b4b88cca85896a006b34c58a6af0210",
-   "lastmod": "2026-12-21",
+   "hash": "fcc5f30f76a29ac1a51af683c7fb8483148b831221fb9253859236438372e93e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/klay-thompson.html": {
-   "hash": "601f9f2bc94f7fb532f9fec89e3ecae45433bf1730fd16e3e82b905012d57b0e",
-   "lastmod": "2026-12-22",
+   "hash": "e510b844c69c45e2e3aa0bbe4e72c8753409728547f35bd09804b1db0843ec44",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/koa-peat.html": {
@@ -2507,8 +2507,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kobe-sanders.html": {
-   "hash": "c513b8c9c329fe2b665d0f716d8f4798cdc851b4fcb9a613b6eecdfdc5161109",
-   "lastmod": "2026-12-22",
+   "hash": "588f9f76384997a1de3f5b45b7c6a46044e4204a983b536a935bc4c27d86dc2d",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kon-knueppel.html": {
@@ -2517,13 +2517,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kris-dunn.html": {
-   "hash": "b8ab05b864ec04206158cf5b1fe599efff902e6ae61c0f28de55528ea65aa0f0",
-   "lastmod": "2026-12-22",
+   "hash": "ec4b83ddbead5cf3c70947eaf4f5e7e7c343c01374fc2926d13afc19bc4745fe",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kris-murray.html": {
-   "hash": "b01b5cd4e78ea297a005bd51e13c594ed853a735ee0b231dce540152cd7e1747",
-   "lastmod": "2026-12-22",
+   "hash": "41a8a0d7ec45b98b26f6faa407a9f1cf920b752385a69f891eedb0f9b3225353",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kristaps-porzingis.html": {
@@ -2532,8 +2532,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kyle-anderson.html": {
-   "hash": "43a622a7c22da00629d9de5afb756345985691e2952e6c49747433f9b8e50859",
-   "lastmod": "2026-12-19",
+   "hash": "cfa5b3b7f651e3877b0d0a095f1ca379fe3ae9ff747bf20e14747a0e48243622",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kyle-filipowski.html": {
@@ -2542,8 +2542,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kyle-kuzma.html": {
-   "hash": "aba10d0616695b5bc7adaa2db9068455847fcea8eaf262b5b0eb1bb12bbf6510",
-   "lastmod": "2026-12-21",
+   "hash": "a9993b9a826b65a4c45a267a98d671fca578124aba79b7eba8d09bb11cc4522c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kyle-lowry.html": {
@@ -2557,8 +2557,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kyshawn-george.html": {
-   "hash": "820e96e570e2e26d636801b28d6ae1fd5024ec8aeaf5e30f1dd5f6b4140b8b18",
-   "lastmod": "2026-12-23",
+   "hash": "3fecafe20b20a09ea58cb670335047c167708e9de36af193b9782e38806826c4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/kz-okpala.html": {
@@ -2567,13 +2567,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/labaron-philon-jr.html": {
-   "hash": "4b8ca406c9c36bbc7c05cb8e262f1798dc66b1d62a32f27be456b3c69044fbe2",
-   "lastmod": "2026-12-15",
+   "hash": "318fff36b2c0d095e8bec7121489b04ff2ef4f30faf6265c25622e6bf18795bf",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/lamelo-ball.html": {
-   "hash": "1ab0ea292572f467ce3ce45673cc9e3c11aaecf9218dcc8a71b24fd8eec118e3",
-   "lastmod": "2026-12-22",
+   "hash": "7cb1d3efc3556f4fbacd8f937630c03c57bccebb69098f03dd5423bfdc9b525d",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/lance-thomas.html": {
@@ -2592,13 +2592,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/larry-nance-jr.html": {
-   "hash": "483d815cd64c78ac7d4a15cd86926444d203e3f547b6f79cdba7c7d7a6e7e663",
-   "lastmod": "2026-12-22",
+   "hash": "8e1af9ad4a404115de8afd9553d20b58d8f22662ddb41aa92598fb5e26d5a56f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/lauri-markkanen.html": {
-   "hash": "73e9b7213d19fbfc45f5dea9b58c05085c57497a0fc923e18c3f763c148e0941",
-   "lastmod": "2026-12-21",
+   "hash": "6fbb62bd916b139d31ad6db6c57d2ee69e2e43b28ee4f1f614072d36c0fab376",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/lawson-lovering.html": {
@@ -2617,8 +2617,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/leonard-miller.html": {
-   "hash": "2b771d122c2461ef85429f8f3c62316dcc2e7dc5848889ca1df33602562c693c",
-   "lastmod": "2026-12-22",
+   "hash": "772385dfc224e830ac071f04492f3f78d54f97d2f3f05b7b2631ef17dd397b91",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/lester-quinones.html": {
@@ -2637,13 +2637,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/luguentz-dort.html": {
-   "hash": "4839bca6e58e5c8645e24a6eca4fb5b7ff7ad2304362ef907f228761013bc8c9",
-   "lastmod": "2026-12-21",
+   "hash": "ab9aa64651248022e25040342517a3bd75ccefeb2920c0977af28cfb13f19fe5",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/luka-doncic.html": {
-   "hash": "6f781a2b8917cdc9c8d16e8dc6d9e235e75de58d10eb760c0e9b980f508e61c2",
-   "lastmod": "2026-12-22",
+   "hash": "e07dfdf476f5fb099d91cb041c4a11b2eab42ed8fb06dab803c48e4852da1f20",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/luka-garza.html": {
@@ -2652,18 +2652,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/luke-kennard.html": {
-   "hash": "388b8f0aa6906d10bdb618b6a6cfb5057ef03bd58e8ebb251b675c048b0d93ec",
-   "lastmod": "2026-12-22",
+   "hash": "20458bd415ae230eb81a0d5036296da8bff6082709215c238a29df83628d9cd6",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/luke-kornet.html": {
-   "hash": "d5d4d9c0c6e126df8bc0b4950729e54480fd387b6c2981803e5629212b6f2a20",
-   "lastmod": "2026-12-22",
+   "hash": "02f718315ff68f974e0789966503f89eeec9753ca835748096251a0d5f9b4c94",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/malachi-smith.html": {
-   "hash": "4536ccbf4abc4b8302a1628c9416555f33e166114cb1f724e0c88ba5b2ee3e7a",
-   "lastmod": "2026-12-19",
+   "hash": "65dc00c2f57208c8a79ede9a46d585b3a6c4ae31727d111ffa333a3e3c3f4ca2",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/malevy-leons.html": {
@@ -2677,8 +2677,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/malik-monk.html": {
-   "hash": "12deb12315a404e633d796f5fedc3735c23ba18f63e522d36448d6668a18ab5c",
-   "lastmod": "2026-12-22",
+   "hash": "9788559fb1e31751bc8da7c11f2400d4c262af3d3f44fb115f1d4dceb7d22f0c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/maliq-brown.html": {
@@ -2702,8 +2702,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/marcus-smart.html": {
-   "hash": "6e74eacb4639243b5126bdbbdeb9ceb565940b409ce5680b1d03f9e8e732d93c",
-   "lastmod": "2026-12-21",
+   "hash": "d4925b00f35dbeff00797c649711249bdc6074f415aa5136b96b48929c8a9feb",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/marial-shayok.html": {
@@ -2737,8 +2737,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/marvin-bagley-iii.html": {
-   "hash": "ad1979fc826eb3f11e1718f7d2b3dbc4ab25d61567604f836a311aa53b178dba",
-   "lastmod": "2026-12-22",
+   "hash": "78a421e3b628f594d6d44043340448281af3d1f0f6796a43920ca8fa959f544e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/marvin-williams.html": {
@@ -2752,13 +2752,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/matas-buzelis.html": {
-   "hash": "5ab19322021c11c25edb4796a1540652c1206bea24a7d3551f2edf6f48cc5984",
-   "lastmod": "2026-12-22",
+   "hash": "b4178ac547dcc02bb3e2fb0e890666084fc3f43f62a9934c2751bb66ed51fc61",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/matisse-thybulle.html": {
-   "hash": "78e4efb6f1acfdbfc84a30612e8b8a7bb65041241082955c1398845cbd19c815",
-   "lastmod": "2026-12-22",
+   "hash": "d2fa9487ce7c4de8f0d5a83868ee349273f30e62f687e2e8c16910cd204e8408",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/matt-thomas.html": {
@@ -2767,23 +2767,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/max-christie.html": {
-   "hash": "716018b8ed77b532df0ee0af78878e50d67eb108c01b4cd89328d8fe4cfdb028",
-   "lastmod": "2026-12-23",
+   "hash": "613f8b4637f1600eb906b66990a3fd3baea3a07161280b0597b1aefec348f0af",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/max-strus.html": {
-   "hash": "2bba19d62c3ab962759a5c901671b5bd9dc1077377aa9644e39530d209985eb5",
-   "lastmod": "2026-12-22",
+   "hash": "f1c3c9bda4c0c4283ab1aae7cfd8d04e0aaae2a537ec752b5e5086cde3824b6a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/maxime-raynaud.html": {
-   "hash": "707dda0dbf40a3862e3232235803a11bfdd91b9eb0cf81bf91c28950e71c14f7",
-   "lastmod": "2026-12-22",
+   "hash": "c9dc366d1b38f962f73d860c22bc2c056621784ab5476023c3f490c0b0c6e913",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/meleek-thomas.html": {
-   "hash": "8ce271f1f276e9c13716a116fbb0be63ab2551d414f91f1beb476eb04d769f67",
-   "lastmod": "2026-12-22",
+   "hash": "ccee0664b4b56f74e96d1989a8a86473fd74534db4e74863d4fd1b4479d2df12",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/melvin-frazier-jr.html": {
@@ -2792,23 +2792,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/micah-peavy.html": {
-   "hash": "cbc04deadf747c3a585e4ed0ec427244e6f0bb0d9b9688c3bafee86c9ac5540b",
-   "lastmod": "2026-12-09",
+   "hash": "2a5310983c114a5c664a7fa1c691d9f1dd6b57bf15f5e15a62dd4807b570eed2",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/micah-potter.html": {
-   "hash": "2f47965e87763b47f4d3a7d1c526e87cca27cdbc7fe5fbb26149664af752affb",
-   "lastmod": "2026-12-22",
+   "hash": "8b7e7ebe452126f28a2a409ef55ad0baeb2526f3dbb44aca64f5ae75cbcc13c9",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/michael-porter-jr.html": {
-   "hash": "1cc3a722ca97141c5c4bb0f70b840c2c1e8dde61847777460cb55f36660bab74",
-   "lastmod": "2026-12-22",
+   "hash": "7b9b816e3f2a89aff3fb656876745f510b092a34f33e5df238cd104424234cb7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/mikal-bridges.html": {
-   "hash": "beaa09875b198452a15056807eca5c2a2c62ef33d5dbff86d2b9edc87b9a0518",
-   "lastmod": "2026-12-22",
+   "hash": "59a11b5d51b0fe274f33fdf38593acc59bceb1a18872e15472d7701461c8da68",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/mike-conley.html": {
@@ -2817,13 +2817,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/mikel-brown-jr.html": {
-   "hash": "968f1bc2680a1223c7b8a5e31b574389da0c5ee3d3d2fbed6c792b9a9e53f204",
-   "lastmod": "2026-12-21",
+   "hash": "5e891ca4115304d2f501c1a4888b053c08ec42b5c084ac9f350a4b23c48b8782",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/miles-bridges.html": {
-   "hash": "e0510937affd30b7b1309311f2ec71332a0ed8530f94e9dd568f98fd179ca005",
-   "lastmod": "2026-12-22",
+   "hash": "154a7e710e5493c0c0d634e9f020120e2434eb699ee7b054cd58e9b9eafdb675",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/miles-mcbride.html": {
@@ -2837,8 +2837,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/mitchell-robinson.html": {
-   "hash": "03f8ecfddb38df19e0bd944ef058762ecac54501a5c62ecdec072983b209ea7b",
-   "lastmod": "2026-12-21",
+   "hash": "b176699900253c7d8c84043d78adb01159b1a7c453a85598f683a1f772914036",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/mo-bamba.html": {
@@ -2852,13 +2852,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/morez-johnson-jr.html": {
-   "hash": "02f97e201e1ffb762a607d9ddab54e5921fd2540f85707bae12efc23b614a2e8",
-   "lastmod": "2026-12-23",
+   "hash": "a05fc6ff1fca3c227489e1ad388427d95ef5d77c5cc15c2a76546fedd6e4d46c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/moritz-wagner.html": {
-   "hash": "b77f5755697228adf7b2bcbcef6b410c0a41845a4da2d812924dd512e8d1d450",
-   "lastmod": "2026-12-22",
+   "hash": "0cc25a1e968a23d34dd593b28347893e5a4390b87362a8341b23d7c064f1510a",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/moses-moody.html": {
@@ -2872,8 +2872,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/moussa-cisse.html": {
-   "hash": "bddff7556e6b71894a0ef26dccae725e5b28bc126ed4dbebebed90a3f9f31be9",
-   "lastmod": "2026-12-23",
+   "hash": "c3cb35d3984193fe56e6200068b81906213402c98bfa23a9fafbbdb9a91839b1",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/moussa-diabate.html": {
@@ -2887,8 +2887,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/myron-gardner.html": {
-   "hash": "49d1a4c801bcc129b4afaaa27b5d189b04c79fff5cd5d17319982ba8badca0b5",
-   "lastmod": "2026-12-22",
+   "hash": "da29297515975daf10af0dddc861c8a1f538ee4d8f421b1c7c22e7d03afb000c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nae-qwan-tomlin.html": {
@@ -2907,8 +2907,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nate-bittle.html": {
-   "hash": "1ea20036d4220def1c4533f426fab90c5f6b1732c1c6f37872c57fcc20a0b705",
-   "lastmod": "2026-12-23",
+   "hash": "9f3873b1399290144c576d0fe8a6e4c3b35983bb5775ce101d8d21c0c7852111",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nate-williams.html": {
@@ -2922,18 +2922,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/naz-reid.html": {
-   "hash": "43d52665ac3f4538ab30d63f10352de1c6315ee5b9cad5b8a188df65cf04ce40",
-   "lastmod": "2026-12-22",
+   "hash": "c8b8fcc5f5e3f7cd621263612ac24fab23817a76e9b17cc0634f3b6a729b2f7f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/neemias-queta.html": {
-   "hash": "28076b9b7b02d67742c07146cf49703951813dbf94df1bf3bb2d97429d386246",
-   "lastmod": "2026-12-19",
+   "hash": "1076b47b12642eac9a0fe56709f75d6450407237492f6b3bae28f3a1f13533a4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nic-claxton.html": {
-   "hash": "b59549d3cdfb167303277b2c1b1edfcec5cdb166adb0fef3de768997859df261",
-   "lastmod": "2026-12-22",
+   "hash": "706a5a50fe82b85f3a0d40b101e65c907677927d486af02cb961815c220656dd",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nick-martinelli.html": {
@@ -2942,13 +2942,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nick-richards.html": {
-   "hash": "89bc9d84c637407c88a81006d67840246fa772280f2522b5fccf18beab1e1350",
-   "lastmod": "2026-12-11",
+   "hash": "a3bc9e0b37fb9d0ae511e4565c42aad164924c8ac31b61920103c0a1c6728bce",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nickeil-alexander-walker.html": {
-   "hash": "7e2926e212b04df75b16dd2ed04ebdd29edf87f08b08476d45f2dcfcff4cdcb9",
-   "lastmod": "2026-12-21",
+   "hash": "4ead058e16ed75c34831cf7166b1ff66cfeef5475c6d79809843616c990aa4b7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nigel-hayes-davis.html": {
@@ -2957,28 +2957,28 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nikola-jokic.html": {
-   "hash": "15c9b0d993bd4aa2b838b3f91773bed91c1fd6fe4b0c7fb196b7d6d5d4c0a0b9",
-   "lastmod": "2026-12-22",
+   "hash": "20d892ff2bcb458ba092336848dabf81badf9907bb53f4531cb2438b10c870f7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nikola-jovic.html": {
-   "hash": "a3ab426843b31fda18d072c0ae99e7ddfc08fabf4b809abd492daf2222ff1218",
-   "lastmod": "2026-12-22",
+   "hash": "8061df9a00ebb95dd7f895dc1937df5207030b7f016a711c5fefc3934a578ba7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nikola-topic.html": {
-   "hash": "3f8c6635b72fb85b55ff74a033320ac5321b20e265aebeb48cd42fa794c1e8f5",
-   "lastmod": "2026-12-23",
+   "hash": "cc3dc21a49120db5140cf1638c9481423e891460990dfa3110d516ca1eabf919",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nikola-vucevic.html": {
-   "hash": "848200e696748308e2da5d0074bdc704ff6a32fc6c7f0e8d95df4ab0193991cb",
-   "lastmod": "2026-12-22",
+   "hash": "653733a752a3fb040a5f60a544f9c63b36fe4e6be6103c18b0b9db0cf8fb49d0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/nique-clifford.html": {
-   "hash": "06fb4188ad15e09d68e1996b44e6a5adc74b1d8c4e5528b1130a124b3960ebd1",
-   "lastmod": "2026-12-23",
+   "hash": "183bb81a016006bf0a9740e8c7d2842bf80809be94af4aa0d6fb7097bdb9ee41",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/noa-essengue.html": {
@@ -2987,8 +2987,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/noah-clowney.html": {
-   "hash": "70632b67282783844a363844553a9fafcb8d4e950a47fd8a934c3ebc6d765700",
-   "lastmod": "2026-12-22",
+   "hash": "2766d0fb4c6e8f9ea02a4f09584d6640de39d31a3d6568e4ea6bab832e61a4c0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/noah-penda.html": {
@@ -3007,18 +3007,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/norman-powell.html": {
-   "hash": "a1c747436e31277829c80dbd2024266da98a136e784069a72439e87616024be8",
-   "lastmod": "2026-12-22",
+   "hash": "b0c7970bbae80a81b01616947806c81b32db164c957a3508a9c74d0ec02882ac",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/obi-toppin.html": {
-   "hash": "7074a0c53534d7b40d0dd27051c240c9c8222e444f99ccc44624ceb20f83bfaa",
-   "lastmod": "2026-12-22",
+   "hash": "0e04d080c10f519e03c5d14b71b8b14fa671c87c467dbea0eefb5ea53a2e4e84",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/og-anunoby.html": {
-   "hash": "874f244e716b56f752cdd32620d14fe78e39d1124e39d195a0ec7424fd8be087",
-   "lastmod": "2026-12-22",
+   "hash": "aeb5f0403090a7972a94d99315a1c9b6c2c4d72eabd84a92b44db962d8efaeb2",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/olivier-maxence-prosper.html": {
@@ -3042,8 +3042,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/onyeka-okongwu.html": {
-   "hash": "6e2d4cc57944b7ff7465e038c8d807f4408ab87dc5cf35eb051894cd03c04aba",
-   "lastmod": "2026-12-21",
+   "hash": "8471d507cadfcd852aaee7488ed567c8e1e14b52406d47459ee1093aa82f33ac",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/oscar-tshiebwe.html": {
@@ -3052,8 +3052,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/oso-ighodaro.html": {
-   "hash": "8228852d283ef970b6fc4bc55054435fbd2e699b785baca13ed469b3233a6465",
-   "lastmod": "2026-12-22",
+   "hash": "f9d95261dccc86c4e10004731d798f848eb36342e239acd51b2f8274435c2cdd",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/otto-porter-jr.html": {
@@ -3062,8 +3062,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ousmane-dieng.html": {
-   "hash": "331ddce3844d0056a30e342c0feb6acd5be16a61bb4aafefd336ecdab0c84096",
-   "lastmod": "2026-12-22",
+   "hash": "3dd3251fece345e6f85c65c055f5e911bfdc9c481b751746e8ac444eb1fcfd33",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/p-j-tucker.html": {
@@ -3077,8 +3077,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/pacome-dadiet.html": {
-   "hash": "4e95d78b0b8ab7f93abce1bfbb951f7d438bc22a7a8e901afc5469cee6d98a21",
-   "lastmod": "2026-12-22",
+   "hash": "2cffa430bf60ee04190643e27cd758044b0170db01b72d9159c8fabdf944fade",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/paolo-banchero.html": {
@@ -3092,13 +3092,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/pascal-siakam.html": {
-   "hash": "01c77f7e950b52aa42197ce4e05d7deb1b29e19b4fd2c7645dee47a980605215",
-   "lastmod": "2026-12-22",
+   "hash": "b767a27095b4802648655012de7d4daa671b6eaf12a08f1c76772c84f29224e8",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/pat-spencer.html": {
-   "hash": "6e3d88acc5e4bab0b6e2177420efeafb31a74d7a53321c2a2c6e7944093f1eba",
-   "lastmod": "2026-12-17",
+   "hash": "13520f20708b44b4dbed0de78fbc907eeafbd3b7e2f4359c909bb7317cf6e951",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/patrick-williams.html": {
@@ -3112,8 +3112,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/paul-george.html": {
-   "hash": "8633147a7456717b12b1e4dc6ad86e5dd46b8f32e612c1bee64c9cee797b4fa8",
-   "lastmod": "2026-12-21",
+   "hash": "4bb451ac9240226251ed051c6348151e6f7709465ec6701f4a02176cfb2ccb21",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/paul-millsap.html": {
@@ -3122,8 +3122,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/paul-reed.html": {
-   "hash": "e129eb2cd05c4a1a443e08c54888606c079d1aa2632ca0b866711a7105d8de3d",
-   "lastmod": "2026-12-23",
+   "hash": "85ac35be4b0aee837ed1a9653ca65ea5eb3b46327a4ad1dc3e792098e59479fe",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/paul-watson.html": {
@@ -3132,23 +3132,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/payton-pritchard.html": {
-   "hash": "3697e15b2a75d4dac81d9b8f44e774910a6eaab68766b0f456a9556b11e65eeb",
-   "lastmod": "2026-12-21",
+   "hash": "36c2864902220d8795fd661ccc0c6e81377a62e7e07c502f3914f053e4279937",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/pelle-larsson.html": {
-   "hash": "2187a3b119480179349b8ba0c12eebb8eb56c8ada67fdaa3b7e3a4e2cf336f63",
-   "lastmod": "2026-12-22",
+   "hash": "268f7be125323f8bf9556ee0bd04c546b050f8ccab0699fc04d25f4c5356dacf",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/pete-nance.html": {
-   "hash": "29bc43c818fa719ff79aee2400480a18ec851561ecffed4e64c00020b775832f",
-   "lastmod": "2026-12-22",
+   "hash": "7e9337cbc3d83a71dd2357f5154c652f43fcced37ffe2c106e95e3fdef817cc7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/peyton-watson.html": {
-   "hash": "7de0fa2cb0580a14cb78b0bfa419d88bc522b1fc56e2441a13ad6811953e8b77",
-   "lastmod": "2026-12-21",
+   "hash": "8bd2ba882bdc3b7830eea3b2d836de8de18ec1e0090368fe67354ad7245fc33b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/pj-hall.html": {
@@ -3157,13 +3157,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/precious-achiuwa.html": {
-   "hash": "f7fa6aa88f2d4b67e77e3cfa86276170e2dbec4536ae32bd70eb6b6037445126",
-   "lastmod": "2026-12-22",
+   "hash": "2b59dbab413e858b429ea7c16caf59a5273ebb4c2ead6b7e065c4152faf1b172",
+   "lastmod": "2026-12-24",
+   "v": 2
+  },
+  "https://hoopsmatic.com/garbage-time/p/quadir-copeland.html": {
+   "hash": "ab7313a13e3c0a9dc575961d65aea97ebbee9ae982a789090aaeb87a51392cf9",
+   "lastmod": "2026-12-23",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/quentin-grimes.html": {
-   "hash": "e77ff32452fdbe149148fc3e9dc6cf59f034cc587ae846db43b7bcf35a1e1b01",
-   "lastmod": "2026-12-22",
+   "hash": "7f67c4d1b14a1b5b6750ddfb38b533e6d28288c12890f99d3c93ad4277350739",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/quenton-jackson.html": {
@@ -3187,23 +3192,23 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/rasheer-fleming.html": {
-   "hash": "472fe6c4c135387df5a55bef783e7cebbe118bf9dd9696f0b30505c6e4fac2b6",
-   "lastmod": "2026-12-22",
+   "hash": "3c4817efa8fbfbc0cc66c74d9d0c25159f4eb4cac372ab9f920a5e401160a44c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/rayan-rupert.html": {
-   "hash": "98e1ccd5dc6e1cfa9418ea6f1311ff7785558aac11db7c40bf0f3e5e2ac4d44d",
-   "lastmod": "2026-12-03",
+   "hash": "7e8cb1dff9b1053be3f5b9c30422916b81b265063a8609abeccf6398824b3ab5",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/rayj-dennis.html": {
-   "hash": "d3a13c9b0af7ec5e621176c7015d652a231bd7b439cbd0371287328d8d2446b4",
-   "lastmod": "2026-12-21",
+   "hash": "8e21b3ec5711b70f3fe1aa71af610a8bd6f9c88a50963d5118eef7635f1dc159",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/reed-sheppard.html": {
-   "hash": "910f2a86028693deea3c305218d9164e26d91642e228d3aa17aaf64ab9c66674",
-   "lastmod": "2026-12-21",
+   "hash": "87a7a03c50b399afece4e7cbbc233c851e1833aaffa39b2f980c17588965c676",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/reggie-bullock-jr.html": {
@@ -3222,8 +3227,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/rj-barrett.html": {
-   "hash": "e031944593b56f7cf68d4245e7358a67913edcdc8a21cd09a27e83507f18939d",
-   "lastmod": "2026-12-23",
+   "hash": "598f9e379facc2d96d159c1839b7b4d9e460b95510957061dfaf625cb8d86df8",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/rob-dillingham.html": {
@@ -3232,8 +3237,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/robert-williams-iii.html": {
-   "hash": "4b10f5489dd15438a485b124a57b393a1065a6cda6be9b2151e19be4894971e5",
-   "lastmod": "2026-12-22",
+   "hash": "59266ba0ae098852240f916500e4682cf4da7b436d75ceaa1bc0d15d56f874e4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/rocco-zikarsky.html": {
@@ -3262,8 +3267,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ronald-holland-ii.html": {
-   "hash": "c18c97ddb6720034eb9aa9e6891f65a9765ccfe906edf328629458c98864755c",
-   "lastmod": "2026-12-23",
+   "hash": "290b2240ddf72b25fc0ce1c4d6bc5686b84fdb198636ae8c0bdc1b04bf2e70b1",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/royce-o-neale.html": {
@@ -3272,13 +3277,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/rudy-gobert.html": {
-   "hash": "33ef2513db42adc73e093ea0a60eb5ff269f867c7696bb89ab2841146aa0729c",
-   "lastmod": "2026-12-22",
+   "hash": "13d24351c8b60f16cb662bae888193b9d88dbb491f600c908a09de4255939283",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/rui-hachimura.html": {
-   "hash": "887190746b6a6ae0711c93402cdbf11013bea5c703f757efea2efc3a188ff6f9",
-   "lastmod": "2026-12-22",
+   "hash": "e3e8302d3a5c6bb1f9a4224df75c6ba0c8fdabaefdcb7dcd7e3e643e0a256d42",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/russell-westbrook.html": {
@@ -3287,28 +3292,28 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ryan-conwell.html": {
-   "hash": "4daecfc80c2544b3cdac4d49611b0b7b34d2a9363b75fc80a705adda4cd6629d",
-   "lastmod": "2026-12-22",
+   "hash": "ef3fca1409c92dba604783eebb3ea7aa29c9ddf4b1471902590277d92c16adf7",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ryan-dunn.html": {
-   "hash": "3438e0e41104ff6b7e062b7111a89d53aac93ac8b3b7a7f0bd8297a2c8c07c27",
-   "lastmod": "2026-12-22",
+   "hash": "7083ecb240d51a890ef34df3ac30ce09ee8015174459cf5ad4d4cff8417c5a88",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ryan-kalkbrenner.html": {
-   "hash": "0c1f46938c6fbcc247277149a18fda39aa0209542ef6401d84c63fcef86b7c61",
-   "lastmod": "2026-12-22",
+   "hash": "3fbaaafe8c6437d3e2a21434ba5efa72b1bfeaed5a021cbcaeaa39b423339e01",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ryan-nembhard.html": {
-   "hash": "a00e18b1e71dba990e93769baa98dd45e73d0b621d6839a2f9581ccaf6f6a7d4",
-   "lastmod": "2026-12-22",
+   "hash": "681aef199c2c76802c166df4b421fea2abb70d1a7704f3c00e6378718f746334",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ryan-rollins.html": {
-   "hash": "aa7cdbf777e246e642ba3a45974aa8d2fda791750347424a5e8938ffdcb32a74",
-   "lastmod": "2026-12-22",
+   "hash": "c940a4643703dccda55be275c7a4a45c65933dce140804b1fcea4eb12d83f3d8",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/saben-lee.html": {
@@ -3317,28 +3322,28 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/saddiq-bey.html": {
-   "hash": "5493b6af5fcc257a0492b31078d32b0b166bac9b4b5bc012f9cd1f541c6bcf9e",
-   "lastmod": "2026-12-22",
+   "hash": "cbf36d1527ec9058582b928cb8ab2dfa9fb8868b2cd91659ddfca856979284df",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sam-hauser.html": {
-   "hash": "383e874e2b01ca6d2430981d5840236498b94f946aaa4b9c63b7dda0ba4e99e3",
-   "lastmod": "2026-12-21",
+   "hash": "5708c70d6a12750f83f4afd4b2caa61b2da1425e0cd229fc23324caf40cdc6c4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sam-merrill.html": {
-   "hash": "711dabd90fda709e23d57e4129cd40d0cf49533688886102e0cab25d48ce93c1",
-   "lastmod": "2026-12-22",
+   "hash": "e39e97c80aa548aec9ed13970e2d366faea70afbe2f2bf95828823c5f793ba52",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sandro-mamukelashvili.html": {
-   "hash": "99948aab8219f158e67f3423b4bbd53d60b6563d11adef1f1c85b3a34b490e28",
-   "lastmod": "2026-12-22",
+   "hash": "0cff37a9c8ac52539fc5284c4ad49e31f9c9050450009dd29b5ec7bda8959b06",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/santi-aldama.html": {
-   "hash": "bd5c5d265f1e349676f15e22ca3969233f0425c46774c5639bb158d27364f75d",
-   "lastmod": "2026-12-23",
+   "hash": "a403d684b01963774e90fac7cac0d7bb267d03ffc3e348a44117dd2e83f53067",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sasha-vujacic.html": {
@@ -3347,8 +3352,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/scoot-henderson.html": {
-   "hash": "e3e1362e6ef54845a7a5eb91234ef8fa0184d51dcf614305518434372d416222",
-   "lastmod": "2026-12-22",
+   "hash": "52baaf389e233d38e73a26edfcb97f90e99ab255045a1824bc9140874b8fae77",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/scottie-barnes.html": {
@@ -3362,8 +3367,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/scotty-pippen-jr.html": {
-   "hash": "9c90802dc18f27b2f707feb767c85ffb330ef00f1f076a0576ffefd91d9ac27e",
-   "lastmod": "2026-12-22",
+   "hash": "0d7c6f4f4d44b984691e45dfbed505650cd4806e10711069752f9501a26e1fff",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sean-pedulla.html": {
@@ -3372,8 +3377,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sergio-de-larrea.html": {
-   "hash": "75ec0e4a6b6349821cb0560bc65bbdbafb89851853921fd95fd12e2e55a96ba4",
-   "lastmod": "2026-12-01",
+   "hash": "ea7e839f252d92a0f7f545d71e14c56b7062830b5f5658ba6f09b08317ade1c3",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sergio-rodriguez.html": {
@@ -3387,8 +3392,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/shai-gilgeous-alexander.html": {
-   "hash": "47eefb50a3b11d6ef5763a9d4553e57a34521af91f002b4ae20f0cc7640def1f",
-   "lastmod": "2026-12-23",
+   "hash": "0b26652b25187c154da7f0ea73c8ce03905191465e40565e17212862e7118e5c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/shamorie-ponds.html": {
@@ -3402,13 +3407,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sidy-cissoko.html": {
-   "hash": "276e768f03fea8e75316ea45b860a21725bbceb6e22c79fb74bb3f62b1e1ef0a",
-   "lastmod": "2026-12-22",
+   "hash": "5d422d77794c3c246f7e2e39c88d66a5e9e8529a3cc7ca01bede8d624aabb46d",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/simone-fontecchio.html": {
-   "hash": "e1172e9688579c71c17ce6b69e5c921335c64e464619b1ae86608c514479f050",
-   "lastmod": "2026-12-19",
+   "hash": "f214381ff1e1b036fff2b73034fd83db816bf4e5086e6237c600918b74559c08",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sindarius-thornwell.html": {
@@ -3417,8 +3422,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sion-james.html": {
-   "hash": "e0a133433d7e95b4b90983e1faffab8f2e93bfb645e4992df2314c552240fe64",
-   "lastmod": "2026-12-19",
+   "hash": "4a494f19f45866b3f5b2b97704268f50218346507a9baf5878fc00bf11b1ca7c",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/skal-labissiere.html": {
@@ -3432,8 +3437,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/spencer-jones.html": {
-   "hash": "d84c7e0ac7feb1106d79dd52b5f499f1d56226ba57505aecc74bb0466724d2c2",
-   "lastmod": "2026-12-22",
+   "hash": "4ab1f80d1371fb9ba9929197ec57c0eed0d007727f76bda6d5551cb95f512199",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/stanley-umude.html": {
@@ -3442,13 +3447,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/stephen-curry.html": {
-   "hash": "1055a39c9ce1d69b84f19faaa9805625d08883f45e54d05b40e7a6d6e200a4cf",
-   "lastmod": "2026-12-21",
+   "hash": "a832343329d28a4c07626acd65b92c71b22621c483f40a3034097b9757ffbc3e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/stephon-castle.html": {
-   "hash": "2dc85061ac133d62a4e8bad85bf3740caa45eafd745f7c16b74a4aaf3ff061ff",
-   "lastmod": "2026-12-22",
+   "hash": "85d71ab135d2f96c10e3969bae8c5a28b10fdf9b6f4c86d7af6314b1d6795739",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/sterling-brown.html": {
@@ -3457,33 +3462,33 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/steven-adams.html": {
-   "hash": "233bb9ea8d8145725773417b2b82caaf375754bd89b30f92a518201c94bc3274",
-   "lastmod": "2026-12-17",
+   "hash": "8e7b8adc9997efdcd7326cc9d372ea17dc05ca7d60f344a95683d9aab9ff204e",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/svi-mykhailiuk.html": {
-   "hash": "73d0c92b425a8311b2ed980a109ae2446950a33f06521e5f78fdc5c177b569ce",
-   "lastmod": "2026-12-21",
+   "hash": "e6c8e25ccedc30b91c6afbcdb083eb52403bff8e3c1236523085ffe9227e01b0",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/t-j-mcconnell.html": {
-   "hash": "20f84b3ce4078339957a0f0f58031759c8cb42136e9d9222631b12d1399e1bfb",
-   "lastmod": "2026-12-21",
+   "hash": "dc07fb0a9acc4a14f8994a7b1a93f90225d7994847bde788dd4d50fb5e66d57d",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tacko-fall.html": {
-   "hash": "d0b1fe6666588a70a426b5c5a0690c60d0f3ba9d1d4d93beca1e002ec74dc30c",
-   "lastmod": "2026-12-15",
+   "hash": "56b21a6c2093d2def08ed6576eb1397ec4f7eacc4ffd553ded03fd0663463c1f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tari-eason.html": {
-   "hash": "7be3647aca3b7ae3a9ae8efe8d377e533a65bd4d7bc136f0efc5868c6cc04b29",
-   "lastmod": "2026-12-21",
+   "hash": "e73b48bb8f8cbb94f6fec0b02122792acd3f59d251ee972214006bbab5853765",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tarris-reed-jr.html": {
-   "hash": "410f29cca79258e3b8720de06be9f4903179dc6545bbef9a2dacc64e0f16fb15",
-   "lastmod": "2026-12-22",
+   "hash": "bcd7296201db6941a9f1b43d4d4a7b21a475ba5bf7cd455c6aa3831d39dd6925",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/taurean-prince.html": {
@@ -3492,8 +3497,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/taylor-hendricks.html": {
-   "hash": "00d07862a3a21c419129970f2c17c8154ae641541b200a0e3a43603fdb9c0921",
-   "lastmod": "2026-12-22",
+   "hash": "61005d29c82a93d5ee8acb1229054301bd5b3353f3f1be08d3cfb090006c5ea9",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/terance-mann.html": {
@@ -3527,8 +3532,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/thomas-bryant.html": {
-   "hash": "fb16ffc6bb531b802e1320d063910368882a219ce25b9c0e19d6f6f65466bd5b",
-   "lastmod": "2026-12-22",
+   "hash": "b25ddf4660979569ff279e93530fdd1808b8eca18c0e5495b4289d5a7f1dd403",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/thomas-robinson.html": {
@@ -3537,13 +3542,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tidjane-salaun.html": {
-   "hash": "35983e0555580e5b5ca27f10fd24b0dc366de333b6549908f92dc79d97dbee90",
-   "lastmod": "2026-12-22",
+   "hash": "764a236e795546c92176149263109aa857c1310a5722a9a30c2574538fd39cd5",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tim-hardaway-jr.html": {
-   "hash": "7b4a0b80c72d0f1eb5f180ade23cfb3c751fb020a695b03ab1a88ac988ea9dbe",
-   "lastmod": "2026-12-21",
+   "hash": "b0bb9a602b16254d2002afa11493b5f56105ae8a9379ad17d417c1e0121a9df6",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tim-quarterman.html": {
@@ -3557,8 +3562,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tobe-awaka.html": {
-   "hash": "7c20f7d4aba56294588ff0f4406b266843f7a662583990fc5e75f8ebf2f1f3b6",
-   "lastmod": "2026-12-01",
+   "hash": "f4f9b24531b80b36f8e8c04df865a6938d5910be97fea02bf9ecb9d4c8208d9f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tobi-lawal.html": {
@@ -3567,13 +3572,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tobias-harris.html": {
-   "hash": "6f21aed62c22c8b1c34422a5742edd736d2cefdf2628b8e2839fa64911001963",
-   "lastmod": "2026-12-22",
+   "hash": "17f6b0237565c3506290c9a90ed64f7889f714612386d00a17982fd0c655eb5f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tolu-smith.html": {
-   "hash": "6d7c95147f4629265737b41253de8714f148e6f05616a0dce0d39a234752354f",
-   "lastmod": "2026-12-19",
+   "hash": "eea9c75f20369817fe4552c315946ccc3b7aaf99517e4ad419c11c277d91ef57",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tony-bradley.html": {
@@ -3582,13 +3587,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/toumani-camara.html": {
-   "hash": "828ddcff8a824b8b3041428315462cbfe6af894fd8a65986de111c3c312e79c7",
-   "lastmod": "2026-12-22",
+   "hash": "3ab5e485756208b50b6d49e1a351c03e620ba6e682c99b978a2f57610248707b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/trae-young.html": {
-   "hash": "7df092c1f72cf522269e4fad7672a45f756fcf55c8f13032a0256b99809512c6",
-   "lastmod": "2026-12-23",
+   "hash": "5404ecdf65b2dcf0987a696821f92682f59254dbb8f35a8821840d3f6cb51d01",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/trayce-jackson-davis.html": {
@@ -3602,13 +3607,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tre-johnson.html": {
-   "hash": "ef9087d4f66b50054890313228f34dd239523c35329aa23ff558f5c8aa7172ca",
-   "lastmod": "2026-12-23",
+   "hash": "0b9a33d2fb658d1ee1c8fa5b00b3fddfe64f083b0ce4b3bae2288cfbba3cb34b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tre-jones.html": {
-   "hash": "ece7de53b3a24ef73d70d9f8c60e2c5536c774dca413c03fb043bbaa315b1370",
-   "lastmod": "2026-12-22",
+   "hash": "bd9ac37e79477f7dea9b1dde6eef3d03418b7f82be831b7a876a9fe5aea94a10",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tre-mann.html": {
@@ -3622,8 +3627,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/trendon-watford.html": {
-   "hash": "ca09d275def1a39e56a5f076596d6fcfe912aeddec01e2e2311f3e7eadb2167e",
-   "lastmod": "2026-12-22",
+   "hash": "870bff3dce8f7f7dc31cb61320112acb6a9803ce1735105793b2916313804bb4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/trevelin-queen.html": {
@@ -3647,18 +3652,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/trey-lyles.html": {
-   "hash": "087e289d35ee60ee0ab38b6d78702908608c8b45ebf54c658997ec58590422c6",
-   "lastmod": "2026-12-22",
+   "hash": "bfdc0b8fda0762f05fe55e99203fdb9e4913ec460600349149cc45763681bb86",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/trey-murphy-iii.html": {
-   "hash": "8b729a2718a110dd24723cca2ade05fd3e2f0849b78669943314baa81f108edb",
-   "lastmod": "2026-12-21",
+   "hash": "25075af878b3caefb01a86fddbad029080b2fbe251439a0d41975d3eadba9126",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tristan-da-silva.html": {
-   "hash": "56f070b3603a85d1d65c8237989797865604f32d39713c84dff833ee9ea3ab96",
-   "lastmod": "2026-12-22",
+   "hash": "b720ebe9385a29c75a9b230f00d83163c69d5e1489b4e3bc60d942007b150140",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tristan-enaruna.html": {
@@ -3677,8 +3682,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tyler-bilodeau.html": {
-   "hash": "6828bf9ee84defe4bab0ab286d97758978335e9ccf92c09c6e54f6dcaafc4e31",
-   "lastmod": "2026-12-22",
+   "hash": "d569fa59818aa8c715f0b21e4ff0a46fcb0a8366fec11c939ed025673d68499b",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tyler-burton.html": {
@@ -3697,13 +3702,18 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tyler-kolek.html": {
-   "hash": "cf224ab1815f2914d4727c280db2248c6bfcbc641fcdef53e45906f11095ac67",
-   "lastmod": "2026-12-22",
+   "hash": "69b5e825db95c0368b8150ee37923fb7332d863f4767c212bae81818b5647293",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tyler-nickel.html": {
    "hash": "8ad7cef9eaa236d30c71212aa25ee15af8703cc0e7692ca6a11ba57aebfa3ebd",
    "lastmod": "2026-12-09",
+   "v": 2
+  },
+  "https://hoopsmatic.com/garbage-time/p/tyreke-key.html": {
+   "hash": "df0a717fc50b551f2596a20acbad6a86d69e789128f2358bf64b6138b2c169d8",
+   "lastmod": "2026-12-23",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tyrese-haliburton.html": {
@@ -3712,8 +3722,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tyrese-maxey.html": {
-   "hash": "b9c9a2e07c90a36b6edc110f4e9e7e31751e98ce2caa6a9b1388a2fb1598ebc5",
-   "lastmod": "2026-12-22",
+   "hash": "d1995f8f281c9578c839e99c65c61bd168828076169624e496e5d30daa2ab9ca",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tyrese-proctor.html": {
@@ -3722,8 +3732,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/tyus-jones.html": {
-   "hash": "8a51ff51855b6b97421fc8c37b10983aada808357317f763727e761ee353bda8",
-   "lastmod": "2026-12-22",
+   "hash": "e67697f713e3c82bb812257c41b8f62b7ddd1ee03febd9ab3d4383db47dfacef",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/victor-oladipo.html": {
@@ -3732,8 +3742,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/victor-wembanyama.html": {
-   "hash": "1515c1763c69aa1429ae83e7ccbeb4c81fd60e3b3af660f35950ec99c61b0adc",
-   "lastmod": "2026-12-21",
+   "hash": "2adf92ba16322315d22facc024f996048003f4d5f72144eddb38eb6a18706fe6",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/vit-krejci.html": {
@@ -3742,8 +3752,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/vj-edgecombe.html": {
-   "hash": "02539ed842685804b7dae7e7c79ab197dd2c026adf1a0e7b00cdbb147894486a",
-   "lastmod": "2026-12-22",
+   "hash": "f99e5edb5835ed22b8fa788456d31c895f3d8fc195cc5a8006c02ebdb780be37",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/vladislav-goldin.html": {
@@ -3752,13 +3762,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/walker-kessler.html": {
-   "hash": "dc1a7b0913f593005bd712a4cdb6f37d1e367a08aeb999dacd5c8da3a3e35d09",
-   "lastmod": "2026-12-22",
+   "hash": "e762087b6b22764fbdd8ba270bb9f66d000f6e5d9d058c3bd54fd3294aa16f98",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/walter-clayton-jr.html": {
-   "hash": "14ce3d8de9094ece410e4711bb0b60a691b437a1fa80ede6da0d881d3eedd724",
-   "lastmod": "2026-12-23",
+   "hash": "3cb43141003abdaa2c16d735f8b479487eabe298f81d66235629c4412f158f94",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/wayne-ellington.html": {
@@ -3767,8 +3777,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/wendell-carter-jr.html": {
-   "hash": "aaa53bdce501f999a1afeacac5ab662057a8cee05ac645107c9d8ef6c72b5ec1",
-   "lastmod": "2026-12-22",
+   "hash": "810af2d929b9ffc038655c5cc6e5923c7ecc960788b31c8dc2de83632aa1f70f",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/wendell-moore-jr.html": {
@@ -3782,13 +3792,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/will-richard.html": {
-   "hash": "45e3c787a7f91c06968205c33f46ec358c63b7a4a4aed9b043c06185cb379e8f",
-   "lastmod": "2026-12-23",
+   "hash": "e2ffef92c283297dee7d1194a8d6de84a7feda595d34a7bd453b046755c30ea4",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/will-riley.html": {
-   "hash": "c35d6e4f0a6d1bd027d5c009a00b47b0bd2335377fb81ce803dba76b36cd89df",
-   "lastmod": "2026-12-23",
+   "hash": "6cf0b6d95606a6e70e2910bde84c044d57d9771ab102309286a5d1a0ad644cdc",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/yang-hansen.html": {
@@ -3797,38 +3807,38 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/yanic-konan-niederhauser.html": {
-   "hash": "f29bea16cb67958f3ebe6a3b1ce1f7d064298513543048f1fa32aeb8db3110cb",
-   "lastmod": "2026-12-22",
+   "hash": "690d8e08fb3bb6e521fda0077d22a3ff85e2bab36439f5152954f4cd60c5c717",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/yaxel-lendeborg.html": {
-   "hash": "7fe743762f71aaeec9fa411b526f8bdcf169ef8084830d621a483a2ef9afb894",
-   "lastmod": "2026-12-23",
+   "hash": "f78b96299987ee9574ee9ba43d5874f49b58fed71bea2156e6847296bb09b2b2",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/yves-missi.html": {
-   "hash": "deb96ad78a60db961189ecba57fdb34e4c604584fa5ee4880559104b41698f9a",
-   "lastmod": "2026-12-22",
+   "hash": "1d6a03599057092d6f03afb1b8e8a4cebe522371d49961e0e5784c13c0040e85",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/zaccharie-risacher.html": {
-   "hash": "99e6f45542554da4dfd375435b058dd3b570c7a2b215e851332a8e9caccb43eb",
-   "lastmod": "2026-12-23",
+   "hash": "517848ce0c5732d1a09a28cf65149378bcfa1eb52f359ee991c38bf7616122d5",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/zach-collins.html": {
-   "hash": "0600351da34bc0f7df49b84d6236facbb8624c33f57f490529751b919ae7a08c",
-   "lastmod": "2026-12-22",
+   "hash": "3cd632a7278708d635cbba89b05e0aadc290153d815b3a8932c522ee236ff089",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/zach-edey.html": {
-   "hash": "3e5bd61f1a4a96f555a3d68907d71c46e89ed925d5f62c84e0a90c854dabf435",
-   "lastmod": "2026-12-22",
+   "hash": "bc1208f59f140b3ba9560f103af1996a0edb10abb249044023690fe9f695c876",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/zach-lavine.html": {
-   "hash": "e0b3e7a9fbd14c55bf678d7126e65c1f1bd55d31577acae40d602f48e9821e57",
-   "lastmod": "2026-12-22",
+   "hash": "46845134dd49a2999d4e90c532d926aff36d5e1b08f35a800988c8b52eed73da",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/zach-norvell-jr.html": {
@@ -3847,8 +3857,8 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/ziaire-williams.html": {
-   "hash": "7c5398f1e6b15d48ca667924821958b86a2402c22836a7bda014a77eb4ed1882",
-   "lastmod": "2026-12-22",
+   "hash": "98aa6eb9a0755a8f8c2322bd2ff09897da0266d0f0381bbe83c8babc6e35ecc6",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/zion-williamson.html": {
@@ -3857,13 +3867,13 @@
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/zuby-ejiofor.html": {
-   "hash": "84507b236f236a14922cd17ea73d0b15ecb35ec2bcf9b8e8b4644282f2bcf0cd",
-   "lastmod": "2026-12-21",
+   "hash": "f012fd346b93bfd37ec362c9de859d60ff20a1a8826368a1b4bbbbde22ff73af",
+   "lastmod": "2026-12-24",
    "v": 2
   },
   "https://hoopsmatic.com/garbage-time/p/zyon-pullin.html": {
-   "hash": "bb430aede7a980ba6780413816c73ec30509788e8157e6a55d17473ea1059907",
-   "lastmod": "2026-12-22",
+   "hash": "d56ae8cc157c0768785cf283baa51e7c5fe9e646f0857d9a2d8add0326226b88",
+   "lastmod": "2026-12-24",
    "v": 2
   }
  }

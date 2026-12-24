@@ -1,6 +1,6 @@
 {
  "_about": "Index keep rule per player page (build_pages.py): kept pages are in the sitemap; the rest carry noindex, follow. Reasons: visits (1+ visit), all-star, roster (NBA roster this season).",
- "kept": 686,
+ "kept": 688,
  "pruned": 850,
  "pages": [
   {
@@ -6044,6 +6044,11 @@
    "reason": "roster"
   },
   {
+   "url": "https://hoopsmatic.com/garbage-time/p/quadir-copeland.html",
+   "kept": true,
+   "reason": "roster"
+  },
+  {
    "url": "https://hoopsmatic.com/garbage-time/p/quentin-grimes.html",
    "kept": true,
    "reason": "roster"
@@ -7257,6 +7262,11 @@
    "url": "https://hoopsmatic.com/garbage-time/p/tyreke-evans.html",
    "kept": false,
    "reason": "none"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/tyreke-key.html",
+   "kept": true,
+   "reason": "roster"
   },
   {
    "url": "https://hoopsmatic.com/garbage-time/p/tyrell-terry.html",
