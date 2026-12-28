@@ -1,6 +1,6 @@
 {
  "_about": "Index keep rule per player page (build_pages.py): kept pages are in the sitemap; the rest carry noindex, follow. Reasons: visits (1+ visit), all-star, roster (NBA roster this season).",
- "kept": 689,
+ "kept": 690,
  "pruned": 849,
  "pages": [
   {
@@ -6092,6 +6092,11 @@
    "url": "https://hoopsmatic.com/garbage-time/p/r-j-hampton.html",
    "kept": true,
    "reason": "visits"
+  },
+  {
+   "url": "https://hoopsmatic.com/garbage-time/p/rafael-castro.html",
+   "kept": true,
+   "reason": "roster"
   },
   {
    "url": "https://hoopsmatic.com/garbage-time/p/raiquan-gray.html",
