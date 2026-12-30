@@ -1083,7 +1083,7 @@ def render_players_index(players, slug_of, gpct_by_id, updated):
                             gpn, off, gar_pg, garbage_pct_color(share), share))
         parts.append("</tbody></table></div>")
     parts.append(SORT_SCRIPT)
-    parts.append(page_foot(updated))
+    parts.append(ALL_PLAYERS_TAG + page_foot(updated))
     return "\n".join(parts)
 
 
@@ -1138,11 +1138,17 @@ FACE_MARKUP = re.compile(
     rb'<span class="hs(?: eimg)?"(?: data-ini="[^"]*")?>(?:<img [^>]*>|[^<]*)</span>')
 
 
+# The phone layout of the All Players page (one list, 50 at a time). Layout, not
+# content: page_hash leaves the tag out, so adding or changing it moves no <lastmod>.
+ALL_PLAYERS_TAG = '<script src="../all-players.js?v=1" defer></script>\n'
+ALL_PLAYERS_TAG_RE = re.compile(rb'<script src="\.\./all-players\.js[^"]*" defer></script>\n')
+
+
 HASH_VERSION = 2  # 2: the page's own content only (no other players' blocks)
 
 
 def page_hash(url, version=HASH_VERSION):
-    """sha256 of the page without headshot markup and, from version 2, without
+    """sha256 of the page without headshot markup, the All Players layout tag and, from version 2, without
     the blocks that only show other players' numbers. version 1 is the old
     hash (those blocks included), used once to carry dates over (write_sitemap)."""
     with open(page_file_for(url), "rb") as f:
@@ -1151,6 +1157,7 @@ def page_hash(url, version=HASH_VERSION):
         data = OTHERS_BLOCK.sub(b"", data)
     else:
         data = OTHERS_MARKERS.sub(b"", data)
+    data = ALL_PLAYERS_TAG_RE.sub(b"", data)
     return hashlib.sha256(FACE_MARKUP.sub(b"", data)).hexdigest()
 
 
